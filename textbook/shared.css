@@ -792,3 +792,31 @@ table.data tr.hi td { background: var(--bg-key); }
 #sidebar-home:hover { background: #22304a; color: #fff; }
 #sidebar-home:focus-visible { outline: 2px solid #4a9eff; outline-offset: -3px; }
 #sidebar-home svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+.vlinks { display: inline-flex; flex-wrap: wrap; gap: .35em; vertical-align: middle; margin-left: .5em; white-space: nowrap; }
+.chapter-container a.vlink {
+  font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .75rem; font-weight: 500; color: var(--text-secondary);
+  background: var(--bg-light); border: 1px solid var(--border-light); border-radius: 999px; padding: .1em .7em; text-decoration: none; white-space: normal;
+}
+.chapter-container a.vlink:hover, .chapter-container a.vlink:focus, .chapter-container a.vlink[aria-expanded="true"] {
+  color: #fff; background: var(--primary-light); border-color: var(--primary-light);
+}
+.vplayer {
+  margin: .9rem 0 1.4rem; background: var(--bg-white); border: 1px solid var(--border-section); border-radius: var(--radius);
+  box-shadow: var(--shadow-sm); overflow: hidden; scroll-margin-top: 1rem;
+  font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .85rem; font-weight: 400; line-height: 1.5;
+}
+.vplayer:focus { outline: none; }
+.vplayer:focus-visible { outline: 3px solid var(--primary-light); outline-offset: 3px; }
+@media (max-width: 1099px) { .vplayer { scroll-margin-top: 3.2rem; } }
+.vplayer-head {
+  display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .5rem .8rem; color: var(--primary); font-weight: 600;
+}
+.vplayer-head button {
+  flex: none; font: inherit; font-weight: 500; color: var(--primary-light); background: var(--bg-white);
+  border: 1px solid var(--primary-light); border-radius: 999px; padding: .15em .8em; cursor: pointer;
+}
+.vplayer-head button:hover, .vplayer-head button:focus-visible { color: var(--bg-white); background: var(--primary-light); }
+.vplayer iframe { display: block; width: 100%; aspect-ratio: 16 / 10; border: 0; background: #000; }
+.vplayer .vplayer-foot { margin: 0; padding: .45rem .8rem; color: var(--text-secondary); }
+@media print { .vplayer, .vlink { display: none; } }
