@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACCT 3312 Intermediate Accounting II, Spring 2027</title>
+<meta name="description" content="Course page of ACCT 3312 Intermediate Accounting II at Augusta University, Spring 2027: this week, schedule, due dates, exams, syllabus.">
+<style>
+:root{--ink:#10233b;--navy:#1a3a5c;--blue:#2b579a;--gold:#d9ac4c;--gold-ink:#7a5600;--paper:#f5f7fa;--text:#22303f;--soft:#526272;--line:#d7dee7;
+  --ui:system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;--book:Georgia,"Times New Roman",serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1rem/1.55 var(--ui);color:var(--text);background:var(--paper)}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blue)}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.hero a:focus-visible,footer a:focus-visible{outline-color:var(--gold)}
+.in{max-width:1200px;margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:.6rem 1rem}
+h2{font:700 1.75rem/1.2 var(--book);color:var(--navy);text-wrap:balance}
+p{text-wrap:pretty}
+section>.in>p{color:var(--soft);margin-top:6px;max-width:46rem}
+
+.school{background:#fff}
+.school .in{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:14px;padding-bottom:14px}
+.school img{width:282px}
+.school span{font:700 1.05rem/1 var(--ui);color:var(--navy);white-space:nowrap}
+.hero{color:#fff;background:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 34px),var(--ink)}
+.hero .in{padding-top:26px;padding-bottom:34px}
+.title{display:flex;justify-content:space-between;align-items:baseline;gap:.2rem 2rem;flex-wrap:wrap;margin-top:4px;padding-bottom:16px;border-bottom:4px solid var(--gold)}
+.title h1{font:700 clamp(2rem,4.3vw,3.3rem)/1.08 var(--book);letter-spacing:-.01em;text-wrap:balance}
+.title p{font:400 clamp(1.4rem,2.7vw,2.1rem)/1.1 var(--book);color:var(--gold);white-space:nowrap}
+.t{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.left{border-right:4px solid var(--gold);padding:10px 36px 6px 0;display:flex;flex-direction:column}
+.right{padding:22px 0 6px 36px;min-width:0}
+.entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.entries a{display:block;height:100%;padding:19px 0 18px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.17)}
+.entries b{display:block;font:700 1.22rem/1.3 var(--ui)}
+.entries span{font-size:.95rem;color:#c3d0df}
+.entries a:hover b{color:var(--gold)}
+.who{margin-top:auto;padding-top:16px;font-size:.9rem;color:#c3d0df}
+
+/* this week: a copy of the week's row below, made by the script; without it the dates to keep stay */
+.right h2{color:#fff;font-size:1.55rem}
+.right h3{font:600 .95rem/1.4 var(--ui);color:var(--gold);margin:2px 0 8px}
+.right h3 span{color:#c3d0df;font-weight:400;margin-left:.3rem}
+.right .lead{color:#dfe7f0}
+.right a{color:#fff;text-decoration-color:var(--gold);text-underline-offset:3px}
+.right a:hover{color:var(--gold)}
+.ses li{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:0 14px;padding:9px 0}
+.ses time{display:block;white-space:nowrap;font-weight:600;color:var(--soft);font-variant-numeric:tabular-nums}
+.ses span{font-weight:600}
+.ses small{display:block;font:400 .9rem/1.45 var(--ui);color:var(--soft)}
+.ses .exam span{color:#a61b1b}
+.ses .off span{color:var(--soft);font-weight:400}
+.do li{display:flex;gap:12px;padding:6px 0;font-size:.975rem}
+.do .tag{flex:none;align-self:flex-start;width:5.6rem;text-align:center;font:700 .76rem/1.55rem var(--ui);border-radius:4px;background:#e6ecf4;color:var(--navy)}
+.do .due{background:var(--gold);color:var(--ink)}
+.right .ses li{border-bottom:1px solid rgba(255,255,255,.17)}
+.right .ses time{color:var(--gold)}
+.right .ses small,.right .ses .off span{color:#c3d0df}
+.right .ses .exam span{color:#fff}
+.right .do{margin-top:8px}
+.right .do .tag{background:rgba(255,255,255,.16);color:#fff}
+.right .do .due{background:var(--gold);color:var(--ink)}
+.dates{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.3);font-size:.95rem}
+.dates b{color:var(--gold);font-weight:600}
+.dates li{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:0 14px;padding:3px 0;color:#dfe7f0}
+.dates time{font-variant-numeric:tabular-nums}
+.dates .past{display:none}
+
+main>section{padding:52px 0 8px}
+.weeks{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.wk{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:4px 24px;padding:16px 24px}
+.wk+.wk{border-top:1px solid var(--line)}
+.wk h3{font:700 1.1rem/1.35 var(--book);color:var(--navy);padding-top:9px}
+.wk h3 span{display:block;font:400 .925rem/1.4 var(--ui);color:var(--soft)}
+.wk>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:4px 30px}
+.wk .do{padding-top:3px}
+.wk.now{background:#fdf6e4;box-shadow:inset 6px 0 0 var(--gold)}
+
+.scale{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:20px;font-variant-numeric:tabular-nums}
+.scale b{font:700 1.2rem/1.3 var(--book);color:var(--navy);margin-right:5px}
+.syl{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px;padding-bottom:50px!important}
+.head{display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--navy);color:#fff;font-weight:600;text-decoration:none;border-radius:7px;padding:11px 18px}
+.btn:hover{background:var(--blue)}
+.bar{display:grid;grid-template-columns:1fr 1fr 2fr 2fr 4fr;gap:3px;margin-top:22px}
+.bar li{border-top:12px solid var(--c);padding:10px 10px 0 2px;font-weight:600;line-height:1.35}
+.bar li b{display:block;font:700 1.35rem/1.3 var(--book);color:var(--navy)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 34px;margin-top:34px}
+.facts li{border-top:3px solid var(--line);padding-top:12px}
+.facts .must{border-top-color:#c0392b}
+.facts h3{font:700 1.1rem/1.3 var(--book);color:var(--navy);margin-bottom:4px}
+
+footer{background:var(--ink);color:#c3d0df;margin-top:60px;font-size:.925rem}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 30px;padding-top:30px;padding-bottom:34px}
+footer b{color:#fff;font-size:1rem}
+footer a{color:#fff;text-underline-offset:3px}
+
+@media (max-width:960px){
+  .t{grid-template-columns:1fr}
+  .right{order:-1;padding:18px 0 22px;border-bottom:4px solid var(--gold)}
+  .left{border-right:0;padding:4px 0 0}
+  .wk{grid-template-columns:1fr}
+  .wk h3{padding-top:0}
+  .wk h3 span{display:inline;margin-left:.4rem}
+  .wk>div{grid-template-columns:1fr}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .in{padding:0 18px}
+  .school img{width:196px}
+  .entries{grid-template-columns:1fr}
+  .entries a{padding:12px 0}
+  .facts{grid-template-columns:1fr}
+  .wk{padding:16px 18px}
+  .ses li,.dates li{grid-template-columns:1fr}
+  .do li{display:block}
+  .do .tag{display:inline-block;margin:0 8px 2px 0}
+  .bar{grid-template-columns:1fr;gap:8px}
+  .bar li{border-top:0;border-left:12px solid var(--c);padding:2px 0 2px 12px}
+  .bar li b{display:inline;margin-right:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.hero,footer{background:#fff;color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header>
+  <div class="school"><div class="in"><img src="images/hull-logo.png" width="923" height="170" alt="Augusta University, James M. Hull College of Business"><span>ACCT 3312</span></div></div>
+  <div class="hero"><div class="in">
+    <div class="title"><h1>Intermediate Accounting II</h1><p>Spring 2027</p></div>
+    <div class="t">
+      <nav class="left" aria-label="Course pages">
+        <ul class="entries" role="list">
+          <li><a href="#schedule"><b>Schedule</b><span>Every class, exam, and due date</span></a></li>
+          <li><a href="https://augusta.simplesyllabus.com/en-US/doc/l0e93cizx"><b>Syllabus</b><span>Grading, exams, and policies</span></a></li>
+          <li><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644"><b>Lecture Notes</b><span>On D2L, all 26 lectures in one ZIP file</span></a></li>
+          <li><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646"><b>In-Class Exercises</b><span>On D2L, one file for each chapter, with answers</span></a></li>
+          <li><a href="https://lms.augusta.edu/d2l/home/560106"><b>D2L</b><span>Exams, grades, and announcements</span></a></li>
+          <li><a href="https://www.wileyplus.com/go/login"><b>WileyPLUS</b><span>The online assignments. Course Section ID C75493</span></a></li>
+        </ul>
+        <p class="who">Monday and Wednesday, 1:00–2:15 pm, Allgood Hall N234</p>
+      </nav>
+      <div class="right">
+        <div id="now" hidden><h2>This week</h2><div id="now-body"></div></div>
+        <div class="dates"><b>Dates to keep</b><ul role="list"><li data-day="2027-02-21"><time datetime="2027-02-21">Sun, Feb 21</time><span>WileyPLUS Chapters 12 and 13 due, 11:59 PM</span></li><li data-day="2027-02-22"><time datetime="2027-02-22">Mon, Feb 22</time><span>Exam #1</span></li><li data-day="2027-03-21"><time datetime="2027-03-21">Sun, Mar 21</time><span>WileyPLUS Chapters 14 and 15 due, 11:59 PM</span></li><li data-day="2027-03-22"><time datetime="2027-03-22">Mon, Mar 22</time><span>Exam #2</span></li><li data-day="2027-03-24"><time datetime="2027-03-24">Wed, Mar 24</time><span>Last day to withdraw with a W</span></li><li data-day="2027-05-02"><time datetime="2027-05-02">Sun, May 2</time><span>WileyPLUS Chapters 16 and 18 due, 11:59 PM</span></li><li data-day="2027-05-03"><time datetime="2027-05-03">Mon, May 3</time><span>Final exam, 1:30 pm – 4:00 pm</span></li></ul></div>
+      </div>
+    </div>
+  </div></div>
+</header>
+<main id="main">
+  <section id="schedule"><div class="in">
+    <h2>Schedule</h2>
+    <p>A lecture name opens the Lecture Notes on D2L. The schedule may change with our progress. Changes are announced in class and on D2L.</p>
+    <ol class="weeks" role="list" data-first="2027-01-13">
+<li class="wk" data-start="2027-01-11" data-end="2027-01-17"><h3>Week 1 <span>Jan 11 – 17</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Wed, Jan 13</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 1: Accounts and Notes Payable</a><small>Chapter 12. Current Liabilities and Contingencies</small></span></li></ul><ul class="do" role="list"><li><b class="tag try">Do now</b><span>Enroll in <a href="https://www.wileyplus.com/go/login">WileyPLUS</a> with the Course Section ID C75493.</span></li></ul></div></li>
+<li class="wk" data-start="2027-01-18" data-end="2027-01-24"><h3>Week 2 <span>Jan 18 – 24</span></h3><div><ul class="ses" role="list"><li class="off"><time>Mon, Jan 18</time><span>No class<small>Martin Luther King Jr. Day Observance</small></span></li><li class="plain"><time>Wed, Jan 20</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 2: Taxes, Payroll, and Paid Absences</a><small>Chapter 12. Current Liabilities and Contingencies</small></span></li></ul><ul class="do" role="list"><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 2: Chapter 12, no. 3</span></li></ul></div></li>
+<li class="wk" data-start="2027-01-25" data-end="2027-01-31"><h3>Week 3 <span>Jan 25 – 31</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Jan 25</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 3: Vacation Pay, Unearned Revenue, Contingencies</a><small>Chapter 12. Current Liabilities and Contingencies</small></span></li><li class="plain"><time>Wed, Jan 27</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 4: Warranties, Premiums, and Liquidity</a><small>Chapter 12. Current Liabilities and Contingencies</small></span></li></ul><ul class="do" role="list"><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 3: Chapter 12, no. 1, 2 and 5</span></li><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 4: Chapter 12, no. 7 and 8</span></li></ul></div></li>
+<li class="wk" data-start="2027-02-01" data-end="2027-02-07"><h3>Week 4 <span>Feb 1 – 7</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Feb 1</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 5: Bonds: Price, Discount, and Premium</a><small>Chapter 13. Long-Term Liabilities</small></span></li><li class="plain"><time>Wed, Feb 3</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 6: Straight-Line and Effective Interest</a><small>Chapter 13. Long-Term Liabilities</small></span></li></ul></div></li>
+<li class="wk" data-start="2027-02-08" data-end="2027-02-14"><h3>Week 5 <span>Feb 8 – 14</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Feb 8</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 7: Between Interest Dates; Fair Value Option</a><small>Chapter 13. Long-Term Liabilities</small></span></li><li class="plain"><time>Wed, Feb 10</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 8: Retirement of Bonds</a><small>Chapter 13. Long-Term Liabilities</small></span></li></ul><ul class="do" role="list"><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 7: Chapter 13, no. 1</span></li><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 8: Chapter 13, no. 2, 3 and 4</span></li></ul></div></li>
+<li class="wk" data-start="2027-02-15" data-end="2027-02-21"><h3>Week 6 <span>Feb 15 – 21</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Feb 15</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 9: Notes Payable and Mortgages</a><small>Chapter 13. Long-Term Liabilities</small></span></li><li class="plain"><time>Wed, Feb 17</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 10: Debt Ratios and Restructuring</a><small>Chapter 13. Long-Term Liabilities</small></span></li></ul><ul class="do" role="list"><li><b class="tag due">Due</b><span>Sun, Feb 21, 11:59 PM: WileyPLUS assignments of Chapters 12 and 13</span></li><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 9: Chapter 13, no. 5</span></li><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 10: Chapter 13, no. 6; Chapter 12, no. 4 and 6</span></li></ul></div></li>
+<li class="wk" data-start="2027-02-22" data-end="2027-02-28"><h3>Week 7 <span>Feb 22 – 28</span></h3><div><ul class="ses" role="list"><li class="exam"><time>Mon, Feb 22</time><span>Exam #1<small>Chapters 12 and 13. In class, on D2L</small></span></li><li class="plain"><time>Wed, Feb 24</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 11: Issuing Stock and Preferred Stock</a><small>Chapter 14. Stockholders’ Equity</small></span></li></ul><ul class="do" role="list"><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 11: Chapter 14, no. 1</span></li></ul></div></li>
+<li class="wk" data-start="2027-03-01" data-end="2027-03-07"><h3>Week 8 <span>Mar 1 – 7</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Mar 1</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 12: Treasury Stock and Dividends</a><small>Chapter 14. Stockholders’ Equity</small></span></li><li class="plain"><time>Wed, Mar 3</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 13: Equity Ratios and Preferred Dividends</a><small>Chapter 14. Stockholders’ Equity</small></span></li></ul><ul class="do" role="list"><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 12: Chapter 14, no. 2 and 3</span></li><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 13: Chapter 14, no. 4, 5 and 6</span></li></ul></div></li>
+<li class="wk" data-start="2027-03-08" data-end="2027-03-14"><h3>Week 9 <span>Mar 8 – 14</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Mar 8</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 14: Convertibles, Warrants, and Options</a><small>Chapter 15. Dilutive Securities and Earnings per Share</small></span></li><li class="plain"><time>Wed, Mar 10</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 15: Stock Compensation and Basic EPS</a><small>Chapter 15. Dilutive Securities and Earnings per Share</small></span></li></ul><ul class="do" role="list"><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 14: Chapter 15, no. 1 and 2</span></li></ul></div></li>
+<li class="wk" data-start="2027-03-15" data-end="2027-03-21"><h3>Week 10 <span>Mar 15 – 21</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Mar 15</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 16: Diluted Earnings per Share</a><small>Chapter 15. Dilutive Securities and Earnings per Share</small></span></li><li class="plain"><time>Wed, Mar 17</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 17: Diluted EPS Step by Step</a><small>Chapter 15. Dilutive Securities and Earnings per Share</small></span></li></ul><ul class="do" role="list"><li><b class="tag due">Due</b><span>Sun, Mar 21, 11:59 PM: WileyPLUS assignments of Chapters 14 and 15</span></li><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 17: Chapter 15, no. 3, 4 and 5</span></li></ul></div></li>
+<li class="wk" data-start="2027-03-22" data-end="2027-03-28"><h3>Week 11 <span>Mar 22 – 28</span></h3><div><ul class="ses" role="list"><li class="exam"><time>Mon, Mar 22</time><span>Exam #2<small>Chapters 14 and 15. In class, on D2L</small></span></li><li class="plain"><time>Wed, Mar 24</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 18: Investments and Held-to-Maturity Bonds</a><small>Chapter 16. Investments</small></span></li></ul><ul class="do" role="list"><li><b class="tag date">Date</b><span>Wed, Mar 24: last day to withdraw with a W</span></li></ul></div></li>
+<li class="wk" data-start="2027-03-29" data-end="2027-04-04"><h3>Week 12 <span>Mar 29 – Apr 4</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Mar 29</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 19: Fair Value Adjustment and Equity Method</a><small>Chapter 16. Investments</small></span></li><li class="plain"><time>Wed, Mar 31</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 20: Investment Exercises, Income Tax Preview</a><small>Chapter 16. Investments</small></span></li></ul><ul class="do" role="list"><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 20: Chapter 16, no. 1, 2, 3, 4 and 5</span></li></ul></div></li>
+<li class="wk" data-start="2027-04-05" data-end="2027-04-11"><h3>Week 13 <span>Apr 5 – 11</span></h3><div><ul class="ses" role="list"><li class="off"><time>Mon, Apr 5</time><span>No class<small>Spring Break</small></span></li><li class="off"><time>Wed, Apr 7</time><span>No class<small>Spring Break</small></span></li></ul></div></li>
+<li class="wk" data-start="2027-04-12" data-end="2027-04-18"><h3>Week 14 <span>Apr 12 – 18</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Apr 12</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 21: Permanent and Temporary Differences</a><small>Chapter 18. Accounting for Income Taxes</small></span></li><li class="plain"><time>Wed, Apr 14</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 22: Deferred Taxes, Effective Tax Rate</a><small>Chapter 18. Accounting for Income Taxes</small></span></li></ul></div></li>
+<li class="wk" data-start="2027-04-19" data-end="2027-04-25"><h3>Week 15 <span>Apr 19 – 25</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Apr 19</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 23: Two Tax Rates, Installment Sales</a><small>Chapter 18. Accounting for Income Taxes</small></span></li><li class="plain"><time>Wed, Apr 21</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 24: Loss Carryforward, Valuation Allowance</a><small>Chapter 18. Accounting for Income Taxes</small></span></li></ul></div></li>
+<li class="wk" data-start="2027-04-26" data-end="2027-05-02"><h3>Week 16 <span>Apr 26 – May 2</span></h3><div><ul class="ses" role="list"><li class="plain"><time>Mon, Apr 26</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 25: Income Tax Exercises</a><small>Chapter 18. Accounting for Income Taxes</small></span></li><li class="plain"><time>Wed, Apr 28</time><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644">Lecture 26: Highlights of the Whole Course</a><small>Review for the final exam</small></span></li></ul><ul class="do" role="list"><li><b class="tag due">Due</b><span>Sun, May 2, 11:59 PM: WileyPLUS assignments of Chapters 16 and 18</span></li><li><b class="tag try">Try first</b><span><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">In-class exercises</a> of Lecture 25: Chapter 18, no. 1, 2, 3, 4 and 5</span></li></ul></div></li>
+<li class="wk" data-start="2027-05-03" data-end="2027-05-09"><h3>Week 17 <span>May 3 – 9</span></h3><div><ul class="ses" role="list"><li class="final"><time>Mon, May 3</time><span>Final Exam<small>All chapters. 1:30 pm – 4:00 pm</small></span></li></ul></div></li>
+    </ol>
+  </div></section>
+
+  <section class="syl" id="syllabus"><div class="in">
+    <div class="head"><h2>The syllabus in one minute</h2><a class="btn" href="https://augusta.simplesyllabus.com/en-US/doc/l0e93cizx">Open the full syllabus</a></div>
+    <ul class="bar" role="list" aria-label="1,000 points">
+      <li style="--c:#5f8f86"><b>100</b> Class participation</li>
+      <li style="--c:#d9ac4c"><b>100</b> WileyPLUS assignments</li>
+      <li style="--c:#2b579a"><b>200</b> Exam #1</li>
+      <li style="--c:#2b579a"><b>200</b> Exam #2</li>
+      <li style="--c:#1a3a5c"><b>400</b> Final exam</li>
+    </ul>
+    <ul class="scale" role="list" aria-label="Points needed for each grade"><li><b>A</b> 900</li><li><b>B</b> 800</li><li><b>C</b> 700</li><li><b>D</b> 600</li><li>of 1,000 points. No curve, and no rounding up.</li></ul>
+    <ul class="facts" role="list">
+      <li class="must"><h3>The exams</h3><p>Exam #1: Monday, February 22. Exam #2: Monday, March 22. Final: Monday, May 3, 1:30 pm. If you miss an exam without an approved emergency, the score is zero.</p></li>
+      <li><h3>What is on an exam</h3><p>The multiple-choice questions come from the WileyPLUS assignments. The short-answer questions come from the “Short Answer - Exercise Problems” (the <a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646">in-class exercises</a>), with the same numbers. Show your work: a final answer alone earns no credit.</p></li>
+      <li><h3>Taking an exam</h3><p>In our classroom, on D2L, with LockDown Browser and no webcam. Bring your laptop and a basic calculator. Before Exam #1, take the quiz “Install Lockdown Browser” on D2L. No cheat sheet.</p></li>
+      <li><h3>WileyPLUS assignments</h3><p>Due at 11:59 PM on the day before the exam that covers the chapter. You have three attempts for each question.</p></li>
+      <li><h3>Class participation</h3><p>Answer the <a href="https://www.socrative.com/">Socrative</a> questions in class: room ACCT3312A, with your Student ID. An answer counts, right or wrong. If you cannot come, e-mail me before class.</p></li>
+      <li><h3>The grade you need</h3><p>Accounting majors, accounting minors, and students who plan to take other upper-level accounting courses need a C or better. The last day to withdraw with a W is Wednesday, March 24.</p></li>
+    </ul>
+  </div></section>
+</main>
+<footer><div class="in">
+  <p><b>Sang Hyun (Sam) Park, Ph.D., EA</b><br>Professor of Accounting, Knox School of Accountancy</p>
+  <p>Allgood Hall, E144<br>(706) 729-2172<br><a href="mailto:sapark@augusta.edu">sapark@augusta.edu</a></p>
+  <p><a href="https://augusta.simplesyllabus.com/en-US/doc/l0e93cizx">Syllabus</a><br><a href="https://lms.augusta.edu/d2l/home/560106">D2L</a></p>
+</div></footer>
+<script>
+/* Copies the row of today's week (in Augusta) into the hero and marks it in the list; asks again every minute and when the tab comes back. */
+(function () {
+  var list = document.querySelector(".weeks"), now = document.getElementById("now"), body = document.getElementById("now-body"), shown = null;
+  if (!list || !window.Intl || !Intl.DateTimeFormat.prototype.formatToParts) return;
+  function today() {
+    var o = {};
+    new Intl.DateTimeFormat("en-US", {timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit"})
+      .formatToParts(new Date()).forEach(function (p) { o[p.type] = p.value; });
+    return o.year + "-" + o.month + "-" + o.day;
+  }
+  function tick() {
+    var t = today(), rows = [].slice.call(list.children), row = null, title = "This week", lead = "";
+    if (t === shown) return;
+    shown = t;
+    rows.forEach(function (r) {
+      var here = r.getAttribute("data-start") <= t && t <= r.getAttribute("data-end");
+      r.classList.toggle("now", here);
+      if (here) row = r;
+    });
+    [].forEach.call(document.querySelectorAll(".dates li"), function (d) { d.classList.toggle("past", d.getAttribute("data-day") < t); });
+    document.querySelector(".dates").hidden = !document.querySelector(".dates li:not(.past)");
+    if (!row && t < list.getAttribute("data-first")) { row = rows[0]; title = "Classes start on Wednesday, January 13"; }
+    if (t > rows[rows.length - 1].getAttribute("data-end")) { title = "Spring 2027 is over"; lead = "Have a good summer."; }
+    now.querySelector("h2").textContent = title;
+    body.innerHTML = lead ? '<p class="lead">' + lead + "</p>" : row.innerHTML;
+    now.hidden = false;
+  }
+  tick();
+  setInterval(tick, 60000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) tick(); });
+})();
+</script>
+</body>
+</html>
