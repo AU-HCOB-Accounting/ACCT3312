@@ -1,0 +1,1299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 15 – Dilutive Securities and Earnings per Share</title>
+<link rel="stylesheet" href="shared.css">
+<script src="nav.js" defer></script>
+<script src="quiz.js" defer></script>
+</head>
+<body class="has-sidebar">
+<div class="chapter-container">
+
+<header class="chapter-header">
+<div class="chapter-label">Chapter 15</div>
+<h1 class="chapter-title">Dilutive Securities and Earnings per Share</h1>
+<p class="chapter-subtitle">What Can Become Common Stock, and What It Does to Each Share</p>
+</header>
+
+<div class="learning-objectives">
+<h2>Learning Objectives</h2>
+<ol>
+<li>Say what dilution is, and find the securities that can become common stock.</li>
+<li>Record convertible bonds and convertible preferred stock: the issue and the conversion, and a sweetener for bondholders.</li>
+<li>Divide the price of a bond with detachable warrants between the bond and the warrants.</li>
+<li>Explain what an option is worth: intrinsic value and time value.</li>
+<li>Record stock options for employees from the grant to the exercise or the expiration.</li>
+<li>Record restricted stock awards and units, and decide when a stock-purchase plan brings an expense.</li>
+<li>Calculate basic EPS, and subtract the right preferred dividend.</li>
+<li>Calculate the weighted-average number of shares, also with a stock split or a stock dividend.</li>
+<li>Find the per share effect of each security with the if-converted method and the treasury stock method.</li>
+<li>Calculate diluted EPS step by step, and know where to stop.</li>
+</ol>
+</div>
+
+<h2 class="section-title" id="sec-dilution">1. Securities That Can Become Common Stock</h2>
+<h3 class="subsection-title">1.1 One Number at the End of the Income Statement</h3>
+<p>Look at the end of the income statement of a public company. The last thing that you see there is <strong>earnings per share (EPS)</strong>. Analysts and investors use this number all the time. You know the formula from Chapter 14.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Basic earnings per share</div>
+<p class="eq"><span class="frac"><span>Net income − Preferred dividends</span><span>Weighted-average number of common shares outstanding</span></span></p>
+</div>
+<p>Now look at the number at the bottom. It counts <em>common</em> shares, not preferred shares. So the number of common shares is really important. But some items in the liabilities and in stockholders’ equity can change it. They are not common stock today. But one day they can become common stock.</p>
+<p>There are two groups. The first group is the <strong>convertibles</strong>: convertible bonds and convertible preferred stock. If you see the word <em>convertible</em> in this chapter, think: this can become common stock. Nothing else. Common stock! The second group is the <strong>warrants</strong>. This is a big word for all rights to buy the stock of the company, and stock options belong here too.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 15-1 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 232" role="img" aria-label="Convertible bonds stand in the liabilities. Convertible preferred stock, warrants and options normally stand in equity. Arrows lead from all of them to common stock: more common shares.">
+<defs><marker id="ar15" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#546e7a"/></marker></defs>
+<text class="b" x="14" y="20">Liabilities</text>
+<rect class="orange" x="14" y="30" width="230" height="38" rx="4"/><text class="b m" x="129" y="54">Convertible bonds</text>
+<text class="b" x="14" y="98">Normally equity</text>
+<rect class="blue" x="14" y="108" width="230" height="38" rx="4"/><text class="w m" x="129" y="132">Convertible preferred stock</text>
+<rect class="blue" x="14" y="154" width="230" height="38" rx="4"/><text class="w m" x="129" y="178">Warrants and stock options</text>
+<path class="ax" d="M250 49 C340 49 380 90 452 104" marker-end="url(#ar15)"/>
+<path class="ax" d="M250 127 H452" marker-end="url(#ar15)"/>
+<path class="ax" d="M250 173 C340 173 380 160 452 148" marker-end="url(#ar15)"/>
+<rect class="navy" x="460" y="92" width="240" height="66" rx="5"/><text class="w m" x="580" y="120">Common stock</text><text class="w m" x="580" y="142">more common shares</text>
+<text class="s m" x="580" y="186">More shares divide</text><text class="s m" x="580" y="204">the income.</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 15-1. Four items that are not common stock today, but can become common stock</figcaption></figure>
+<p>If the holders use their right, what happens to the number of common shares? It goes up. And if the number of shares goes up, what happens to EPS?</p>
+<p>A company has income of $180,000 for its common stockholders and 60,000 common shares. EPS is 180,000 ÷ 60,000 = <strong>$3.00</strong>. Suppose that 15,000 more shares had been there the whole year, and the income were the same. Then EPS would be 180,000 ÷ 75,000 = <strong>$2.40</strong>. (We take a positive income. With a loss, more shares would make the loss <em>per share</em> smaller.)</p>
+<p>Here we kept the income the same. This is right for the options in our examples. But with the convertibles, even the top of the fraction can change, because the company saves the interest or the preferred dividend. We will come back to this in Section 10.</p>
+<p>The drop from $3.00 to $2.40 is <strong>dilution</strong>. In Chapter 14 you saw it from the side of the owner: Ada still had her 100 shares, but her part of the company became smaller. Now you see it in the EPS. And think about the investors. If something like this can happen, they want to know it <em>before</em> it happens. That is why a company with such securities shows a second number, the <strong>diluted EPS</strong>.</p>
+<h3 class="subsection-title">1.2 Three Steps</h3>
+<p>We go through this chapter in three steps.</p>
+<ol>
+  <li><strong>Which securities can dilute EPS, and how do we record them?</strong> (Sections 2 to 7)</li>
+  <li><strong>How do we calculate basic EPS?</strong> (Sections 8 and 9)</li>
+  <li><strong>How do we calculate diluted EPS?</strong> (Sections 10 to 13)</li>
+</ol>
+<p>The third step needs the first two. So take your time with them.</p>
+<div class="callout quick-check" id="qc-15-01" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 1</div>
+<p class="qc-q">Which of these gives its holders <em>no</em> way to get common stock of the company?</p>
+<ul class="choices">
+  <li><b>A.</b> Convertible preferred stock</li>
+  <li class="correct"><b>B.</b> Bonds with only one special feature: the company may pay them back early at 102</li>
+  <li><b>C.</b> Stock options of the employees</li>
+  <li><b>D.</b> Warrants that investors received together with a bond</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. Bonds with only one special feature: the company may pay them back early at 102.</b> This is the call feature. It is a right of the company: it can pay the bonds back early, with cash. The holders have no right to common stock.</p>
+<ul class="why">
+  <li><b>A.</b> Its holders can change it into common stock. That is what “convertible” means in this chapter.</li>
+  <li><b>C.</b> An option is a right to buy common stock. If the employee uses it, the company issues new shares.</li>
+  <li><b>D.</b> A warrant is a right to buy common stock too, only for another group of people.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-cb">2. Convertible Bonds</h2>
+<h3 class="subsection-title">2.1 A Bond with One More Right</h3>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Convertible bond</strong> – A bond that the holder may change into common stock. The contract says how many shares, and when.</p>
+</div>
+<p>Basically, this is a bond. It pays interest, and it pays back the principal. It only has one more right. And this right has a value. Let us see what it does to the price.</p>
+<p>A company sells two bonds. Both have a face value of $1,000, a coupon rate of 5%, and four years to maturity. So if you keep them until maturity, the promised cash flows are exactly the same. But one of them is convertible. Which one has the higher price in the market?</p>
+<p>The convertible one! If you keep it, it pays you the same money. But you have one more choice: you can give it up and take common stock instead. If investors think that this right is worth something, more of them want this bond, and its price is higher.</p>
+<p>Now link the price to the interest rate. You remember it from Chapter 13: the price is the present value of the cash flows. A higher discount rate means a lower present value. So if the cash flows are the same and the price is <em>higher</em>, the discount rate must be <em>lower</em>.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The same promised cash flows, two prices (annual interest, four years)"><table class="data"><caption>The same promised cash flows, two prices (annual interest, four years)</caption>
+<thead><tr><th scope="col"></th><th scope="col">Regular bond</th><th scope="col"></th><th scope="col">Convertible bond</th></tr></thead><tbody>
+<tr><td>Promised cash flows</td><td>50 a year + 1,000</td><td>=</td><td>50 a year + 1,000</td></tr>
+<tr><td>Right to convert</td><td>no</td><td></td><td>yes</td></tr>
+<tr><td>Price today</td><td>$900.64</td><td><</td><td>$965.35</td></tr>
+<tr><td>Interest rate (discount rate)</td><td>8%</td><td>></td><td>6%</td></tr>
+</tbody></table></div>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>Do not mix up the interest rate and the coupon rate. The coupon rate is 5% for both bonds. The <strong>interest rate</strong> here is the discount rate that brings the future cash flows down to the price of today. For the company this is the real interest cost. A convertible bond makes it lower.</p>
+</div>
+<h3 class="subsection-title">2.2 Why Issue One, and Why Buy One?</h3>
+<p>Look at the company first. You just saw the first reason: a lower interest cost. The company does not need to attract the investors with a high interest rate.</p>
+<p>The second reason is the <strong>capital structure</strong>. Suppose that a company is short of cash, and it is hard to pay the interest to the bondholders. If these bondholders convert, the liability becomes stockholders’ equity. Then the company does not have to pay the interest and the principal any more. Sounds wonderful, right? But there are always pros and cons. What is the bad side? There are more common stockholders now, so the ownership of the old ones is diluted.</p>
+<p>Now look at the investor. The moment you convert, you give up the interest and the principal. You get common stock, and common stock promises nothing. So when do you convert? When you think that the company has a bright future. If not, you keep the bond. The bond still pays interest and principal, as long as the company can pay. This is why investors like the convertible bond: they can win when the stock goes up, and they have some protection when it goes down. The price for this is the lower interest rate.</p>
+<h3 class="subsection-title">2.3 The Issue: It Is Just a Bond</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Kelbrook Telescopes issues convertible bonds</div>
+<p>On January 1, 2027, Kelbrook Telescopes issues <strong>300</strong> convertible bonds, $1,000 par each, at <strong>103</strong>. They mature in five years. Each bond can be changed into <strong>25</strong> shares of Kelbrook’s <strong>$2</strong> par common stock. The right to convert has a fair value of $150 for each bond.</p>
+<table class="je"><caption>January 1, 2027</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Cash <small>(300 × $1,000 × 103%)</small></td><td class="n">309,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Bonds Payable <small>(300 × $1,000)</small></td><td class="n"></td><td class="n">300,000</td></tr>
+<tr class="cr"><td>Premium on Bonds Payable</td><td class="n"></td><td class="n">9,000</td></tr>
+</tbody></table>
+</div>
+<p>Does something look new here? No! You write the entry as if a normal bond were issued: cash at the price, Bonds Payable at face value, and the difference is the premium.</p>
+<p>And where is the value of the right, 300 × $150 = $45,000? Nowhere. It is already inside the price. Normally the company records the whole amount as a liability and does not split it. (There are two exceptions. Sometimes the right has to be recorded separately as a derivative. And if investors pay a substantial premium for the right to convert, this premium normally goes to paid-in capital. We leave them out.)</p>
+<div class="callout quick-check" id="qc-15-02" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 2</div>
+<p class="qc-q">A company issues 200 convertible bonds, $1,000 par each, at 98. The right to convert has a fair value of $90 for each bond. The normal rule applies. What is the book value of the bonds right after the issue?</p>
+<ul class="choices">
+  <li><b>A.</b> $178,000</li>
+  <li><b>B.</b> $182,000</li>
+  <li class="correct"><b>C.</b> $196,000</li>
+  <li><b>D.</b> $200,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $196,000.</b> 200 × $1,000 × 98% = 196,000. All of the cash belongs to the liability. Bonds Payable is 200,000, and the discount is 4,000.</p>
+<ul class="why">
+  <li><b>A.</b> This takes the value of the right, 18,000, out of the cash. Normally the company does not split a convertible bond.</li>
+  <li><b>B.</b> This takes the value of the right out of the face value.</li>
+  <li><b>D.</b> This is the face value. The bonds were sold at 98, so there is a discount of 4,000.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">2.4 The Conversion: The Book Value Method</h3>
+<p>Two years later, the stock of Kelbrook is doing well. On December 31, 2028, after the interest of the year is recorded, the holders convert all 300 bonds. What is the entry?</p>
+<p>First find the <strong>book value</strong> of the bonds on this day. Kelbrook uses the straight-line method (we assume that the result is close to the effective-interest method). The premium was 9,000 for five years, so 1,800 a year. After two years, 9,000 − 3,600 = 5,400 is left. The book value is 300,000 + 5,400 = <strong>305,400</strong>.</p>
+<p>Some problems call this 5,400 the <em>unamortized</em> premium. Is there an account with this name? No! The account is Premium on Bonds Payable. The part that goes out each year is the amortization. What is still there is the unamortized part. It is the same with a discount.</p>
+<p>Now get rid of every account that belongs to the bonds. What is the normal balance of Bonds Payable? Credit. And of the premium? Credit too. So debit both. On the other side, common stock comes in, as if the company issued new shares. How many? 300 × 25 = 7,500 shares, at a par value of $2.</p>
+<table class="je"><caption>December 31, 2028: all 300 bonds are converted</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Bonds Payable</td><td class="n">300,000</td><td class="n"></td></tr>
+<tr class="dr"><td>Premium on Bonds Payable</td><td class="n">5,400</td><td class="n"></td></tr>
+<tr class="cr"><td>Common Stock <small>(7,500 × $2)</small></td><td class="n"></td><td class="n">15,000</td></tr>
+<tr class="cr"><td>Paid-in Capital in Excess of Par–Common</td><td class="n"></td><td class="n">290,400</td></tr>
+</tbody></table>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Book value method</strong> – Take out the book value of the old security, and put in common stock for the same amount. There is no gain and no loss. (The holders get only the shares that the contract promised.)</p>
+</div>
+<p>Where does the 290,400 come from? It is a plug: 305,400 − 15,000. If we do not want a gain or a loss, something has to make the entry balance. In all our conversions it is the same account: <strong>Paid-in Capital in Excess of Par–Common</strong>.</p>
+<p>On this day, one share of Kelbrook sells for $45 in the market. Do we need this number? No. Kelbrook does not sell anything here. It does what the contract promised in 2027. So the market price does not matter. You just swap the book value of the bond for common stock. (If the company still has bond issue costs that are not amortized, they make the book value smaller.)</p>
+<div class="callout quick-check" id="qc-15-03" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 3</div>
+<p class="qc-q">Convertible bonds with a face value of $400,000 and an unamortized discount of $12,000 are changed into 16,000 shares of $5 par common stock, as the contract promised. The market price of the stock is $30. How much does the company credit to Paid-in Capital in Excess of Par–Common?</p>
+<ul class="choices two">
+  <li class="correct"><b>A.</b> $308,000</li>
+  <li><b>B.</b> $320,000</li>
+  <li><b>C.</b> $332,000</li>
+  <li><b>D.</b> $400,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. $308,000.</b> The book value is 400,000 − 12,000 = 388,000. Less the par value of 16,000 × $5 = 80,000, the plug is 308,000. A discount has a debit balance, so credit it to take it out.</p>
+<ul class="why">
+  <li><b>B.</b> This forgets the discount: 400,000 − 80,000.</li>
+  <li><b>C.</b> This adds the discount as if it were a premium: 412,000 − 80,000.</li>
+  <li><b>D.</b> This uses the market price: 16,000 × $30 − 80,000. The book value method does not need the market price.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">2.5 A Sweetener</h3>
+<p>Sometimes the company wants the holders to convert <em>now</em>. So it offers something extra. This is called a <strong>sweetener</strong>. I do not want to call it bribe money. But it is a little bit like it, right? The company gives the investors money so that they change their bonds into common stock.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Rushmere Solar wants its bonds to go away</div>
+<p>Rushmere Solar has convertible bonds with a face value and a book value of <strong>$600,000</strong>. They can be changed into 24,000 shares of $1 par common stock. To save the interest, Rushmere offers <strong>$50</strong> in cash for each $1,000 bond if the holder converts within 30 days. All holders accept. They get all 24,000 shares and the cash.</p>
+<table class="je"><caption>Rushmere’s entry</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Debt Conversion Expense <small>(600 × $50)</small></td><td class="n">30,000</td><td class="n"></td></tr>
+<tr class="dr"><td>Bonds Payable</td><td class="n">600,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Common Stock <small>(24,000 × $1)</small></td><td class="n"></td><td class="n">24,000</td></tr>
+<tr class="cr"><td>Paid-in Capital in Excess of Par–Common</td><td class="n"></td><td class="n">576,000</td></tr>
+<tr class="cr"><td>Cash</td><td class="n"></td><td class="n">30,000</td></tr>
+</tbody></table>
+</div>
+<p>Look at this entry as two entries in one. The first one is the normal conversion: 600,000 goes out of the bonds and into common stock and paid-in capital. Still no gain or loss. The second one is the sweetener: an <strong>expense</strong> of this period. It does not reduce paid-in capital.</p>
+<p>(This rule for an <em>induced conversion</em> has conditions. The offer is open only for a limited time. The holders still get everything that the contract promised, in the same form. And both at the issue and when the holders accepted the offer, there was a reasonable chance that the bonds would be converted before they mature. The extra is measured at its fair value on the day when they accept.)</p>
+<div class="callout quick-check" id="qc-15-04" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 4</div>
+<p class="qc-q">A company has convertible bonds with a face value of $900,000 and a book value of $915,000. For a short time it offers $20 in cash for each $1,000 bond if the holder converts. All holders convert, and they also get all the shares of the contract. The conditions of an induced conversion are met. What appears on the income statement because of this conversion?</p>
+<ul class="choices">
+  <li><b>A.</b> Nothing</li>
+  <li><b>B.</b> An expense of $3,000</li>
+  <li><b>C.</b> A gain of $15,000</li>
+  <li class="correct"><b>D.</b> An expense of $18,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. An expense of $18,000.</b> 900 bonds × $20 = 18,000 is the sweetener, and it is an expense. The conversion itself brings no gain and no loss.</p>
+<ul class="why">
+  <li><b>A.</b> This is right for the conversion itself. But the company paid something extra, and that is an expense.</li>
+  <li><b>B.</b> This takes the premium of 15,000 as a gain and nets it with the expense. The premium goes into paid-in capital with the conversion.</li>
+  <li><b>C.</b> This treats the premium as a gain. The book value method has no gain. And the sweetener is missing.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">2.6 If Nobody Converts</h3>
+<p>And if the holders never convert? Then the company pays the bonds back, like any other bond. At maturity the book value is equal to the face value, so there is no gain or loss. If it pays them off early with cash, compare the price with the book value, and the difference is a gain or a loss. You already learned this in Chapter 13. That the bond was convertible normally changes nothing here.</p>
+
+<h2 class="section-title" id="sec-cps">3. Convertible Preferred Stock</h2>
+<p><strong>Convertible preferred stock</strong> follows the same logic. The holder may change it into common stock. And it is a lot easier than a convertible bond. Why?</p>
+<p>Think about what happens after the issue. A bond with a premium or a discount is amortized, so its book value changes every period. What about preferred stock? Once you issue it, does its book value change? Not for ordinary preferred stock like ours. So on the day of the conversion you do not calculate anything. You only need the first entry.</p>
+<h3 class="subsection-title">3.1 Turn the First Entry Around</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Wickford Audio converts its preferred stock</div>
+<p>In 2026, Wickford Audio issued <strong>2,000</strong> shares of <strong>$10</strong> par convertible preferred stock for <strong>$45</strong> each. In 2028, all holders convert. Each preferred share becomes <strong>3</strong> shares of <strong>$4</strong> par common stock. The common stock sells for $18 on that day.</p>
+<table class="je"><caption>Wickford’s entries</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The issue in 2026</td></tr>
+<tr class="dr"><td>Cash <small>(2,000 × $45)</small></td><td class="n">90,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Preferred Stock <small>(2,000 × $10)</small></td><td class="n"></td><td class="n">20,000</td></tr>
+<tr class="cr"><td>Paid-in Capital in Excess of Par–Preferred</td><td class="n"></td><td class="n">70,000</td></tr>
+<tr class="why"><td colspan="3">The conversion in 2028</td></tr>
+<tr class="dr"><td>Preferred Stock</td><td class="n">20,000</td><td class="n"></td></tr>
+<tr class="dr"><td>Paid-in Capital in Excess of Par–Preferred</td><td class="n">70,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Common Stock <small>(6,000 × $4)</small></td><td class="n"></td><td class="n">24,000</td></tr>
+<tr class="cr"><td>Paid-in Capital in Excess of Par–Common</td><td class="n"></td><td class="n">66,000</td></tr>
+</tbody></table>
+</div>
+<p>See it? The two credits of the first entry become the two debits of the second one. You just get rid of them. Then credit Common Stock: 2,000 × 3 = 6,000 shares at $4. And the plug is the same account as before: 90,000 − 24,000 = 66,000. The $18 is extra information. You do not need it.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>What happens to <em>total</em> stockholders’ equity in a conversion? With <strong>bonds</strong>, it goes up. The liability goes away, and this amount becomes common stock and paid-in capital. With <strong>preferred stock</strong> that is equity, it does not change. All four accounts of the entry are equity accounts. Only the names change.</p>
+</div>
+<div class="callout quick-check" id="qc-15-05" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 5</div>
+<p class="qc-q">A company issued 5,000 shares of $50 par convertible preferred stock for $58 each. Now all of them are converted. Each one becomes 4 shares of $8 par common stock. The common stock sells for $17. How much does the company credit to Paid-in Capital in Excess of Par–Common?</p>
+<ul class="choices two">
+  <li><b>A.</b> $90,000</li>
+  <li class="correct"><b>B.</b> $130,000</li>
+  <li><b>C.</b> $180,000</li>
+  <li><b>D.</b> $250,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. $130,000.</b> The book value is 5,000 × $58 = 290,000. The par value of the new shares is 5,000 × 4 × $8 = 160,000. The plug is 130,000.</p>
+<ul class="why">
+  <li><b>A.</b> This takes only the par value of the preferred stock, 250,000 − 160,000. The paid-in capital of 40,000 has to go out too.</li>
+  <li><b>C.</b> This uses the market price: 20,000 × $17 = 340,000, less 160,000. The book value method does not need it.</li>
+  <li><b>D.</b> This forgets that each preferred share becomes 4 common shares: 290,000 − 5,000 × $8.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-warrants">4. Warrants</h2>
+<h3 class="subsection-title">4.1 One Big Umbrella</h3>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Warrant</strong> – A right to buy the stock of the company at a fixed price during a specified period. This fixed price is the <strong>strike price</strong> (or exercise price).</p>
+</div>
+<p>Think of the word <em>warrants</em> as a big umbrella. Under it we meet three kinds of rights. What is different? Who gets them, and why.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Three rights under one umbrella"><table class="data"><caption>Three rights under one umbrella</caption>
+<thead><tr><th scope="col">Name</th><th scope="col">Who gets it?</th><th scope="col">Why?</th><th scope="col">Entry on the day of the issue?</th></tr></thead><tbody>
+<tr><td>Stock warrants with a bond</td><td>Investors who buy the bond</td><td>It makes the bond more attractive, so the company can borrow at a lower cost</td><td>It depends: see 4.2</td></tr>
+<tr><td>Stock rights</td><td>The stockholders, in proportion to their shares</td><td>They can keep their part of the company. This is how the preemptive right of Chapter 14 is used</td><td>No entry, only a memo. The price is normally below the market price</td></tr>
+<tr><td>Stock options</td><td>Employees</td><td>A part of their pay</td><td>Not yet: see Section 6</td></tr>
+</tbody></table></div>
+<p>Why do investors like warrants? If the company grows, they can buy its stock at the old fixed price. Or they can sell the warrant to somebody else.</p>
+<h3 class="subsection-title">4.2 Can You Sell It Alone?</h3>
+<p>A company sells a bond and gives a warrant with it. Start with one question: can the warrant live <em>without</em> the bond? So can the investor sell it alone, and use it without giving up the bond?</p>
+<ul>
+  <li><strong>Nondetachable:</strong> No. You can sell it only together with the bond. The value of the right stays inside the bond. If the holder has to give up the bond to get the shares, this is just like a convertible bond. So there is no separate account, and normally all the cash is a liability.</li>
+  <li><strong>Detachable:</strong> Yes. The warrant has its own life and its own price. So it needs its own account.</li>
+</ul>
+<p>What can you do if you own a bond with a detachable warrant? Keep the bond and use the warrant. Or keep the bond and sell the warrant. Or sell the bond and keep the warrant. They are two securities in one package.</p>
+<h3 class="subsection-title">4.3 Both Fair Values Are Known: The Proportional Method</h3>
+<p>Two things are sold for one price. Does it remind you of something? In Chapter 14, Lindmere Optics sold common and preferred stock for a lump sum. We use the same two methods again.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Stavely Greenhouses sells bonds with warrants</div>
+<p>Stavely Greenhouses issues <strong>5,000</strong> bonds, $1,000 par each, at <strong>102</strong>. Each bond comes with one detachable warrant to buy two shares of Stavely’s $1 par common stock at $35 per share. Soon after the issue, the bonds alone sell at <strong>98.8</strong>, and a warrant alone sells for <strong>$52</strong>.</p>
+</div>
+<p>Before you calculate, read the numbers. 98.8 is not $98.80. Bond prices are a percentage of the face value, so it means $988 for each bond. And the $52? Is this the price that you pay for a share? No! To buy a share with the warrant, you pay $35. That is the strike price. The $52 is what the warrant <em>itself</em> costs in the market. We come back to this in Section 5.</p>
+<p>How much cash came in? 5,000 × $1,000 × 102% = 5,100,000. What if Stavely could sell the two things separately?</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Divide the 5,100,000 in the proportion of the fair values"><table class="data"><caption>Divide the 5,100,000 in the proportion of the fair values</caption>
+<thead><tr><th scope="col">Security</th><th scope="col">Fair value alone</th><th class="n" scope="col">Its part of the total</th><th scope="col">Amount for this security</th></tr></thead><tbody>
+<tr><td>Bonds</td><td>5,000 × $988 = 4,940,000</td><td class="n">95%</td><td>95% × 5,100,000 = 4,845,000</td></tr>
+<tr><td>Warrants</td><td>5,000 × $52 = 260,000</td><td class="n">5%</td><td>5% × 5,100,000 = 255,000</td></tr>
+<tr class="tot"><td>Together</td><td>5,200,000</td><td class="n">100%</td><td>5,100,000</td></tr>
+</tbody></table></div>
+<p>Separately: 5,200,000. But it was a package, so Stavely received only 5,100,000. This is the amount that we divide.</p>
+<p>Now the entry. The bonds get 4,845,000. So do you credit Bonds Payable for 4,845,000? Yes or no? <strong>No!</strong> What did we say about Bonds Payable? It is always the face value. If the book value has to be 4,845,000, you need a discount of 5,000,000 − 4,845,000 = 155,000.</p>
+<p>And the warrants? Are they a liability? Stavely does not have to pay any cash for them. It only has to issue a fixed number of its own shares at a fixed price. We assume that it can always do this, and that the other conditions for equity are met. So these warrants belong to stockholders’ equity. (Some warrants are liabilities, for example if the holder can ask for cash.) In equity, what is not par value goes to paid-in capital. This one gets its own name.</p>
+<table class="je"><caption>Stavely’s entry: the proportional method</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Cash</td><td class="n">5,100,000</td><td class="n"></td></tr>
+<tr class="dr"><td>Discount on Bonds Payable</td><td class="n">155,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Bonds Payable</td><td class="n"></td><td class="n">5,000,000</td></tr>
+<tr class="cr"><td>Paid-in Capital–Stock Warrants</td><td class="n"></td><td class="n">255,000</td></tr>
+</tbody></table>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>The package was sold at 102, <em>above</em> face value. And still there is a <strong>discount</strong> on the bonds! Many students want to write a premium here. But the 102 is the price of the package. The bonds alone got only 4,845,000, and that is less than their face value.</p>
+</div>
+<h3 class="subsection-title">4.4 Only One Fair Value Is Known: The Incremental Method</h3>
+<p>What if we know only one of the two fair values? Then it is even easier. Use the value that you know, and the other security gets the rest. (The rule for equity warrants is to divide in the proportion of the two fair values at the issue. So a real company may have to estimate the missing one. In this book, use the incremental method when only one value can be determined.)</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="One entry, three situations"><table class="data"><caption>One entry, three situations</caption>
+<thead><tr><th scope="col">Account</th><th class="n" scope="col">Both values known</th><th class="n" scope="col">Only the warrants: 260,000</th><th class="n" scope="col">Only the bonds: 4,940,000</th></tr></thead><tbody>
+<tr><td>Debit Cash</td><td class="n">5,100,000</td><td class="n">5,100,000</td><td class="n">5,100,000</td></tr>
+<tr><td>Debit Discount on Bonds Payable</td><td class="n">155,000</td><td class="n">160,000</td><td class="n">60,000</td></tr>
+<tr><td>Credit Bonds Payable</td><td class="n">5,000,000</td><td class="n">5,000,000</td><td class="n">5,000,000</td></tr>
+<tr><td>Credit Paid-in Capital–Stock Warrants</td><td class="n">255,000</td><td class="n">260,000</td><td class="n">160,000</td></tr>
+</tbody></table></div>
+<p>What does not change? The cash and Bonds Payable. So write these two lines first, every time. Then only two numbers are left.</p>
+<div class="callout quick-check" id="qc-15-06" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 6</div>
+<p class="qc-q">A company issues 3,000 bonds, $1,000 par each, at face value. Each bond has a detachable warrant that belongs to equity. Soon after, the bonds alone sell at 97.5, and a warrant sells for $65. How much does the company credit to Paid-in Capital–Stock Warrants?</p>
+<ul class="choices two">
+  <li><b>A.</b> $75,000</li>
+  <li><b>B.</b> $120,000</li>
+  <li class="correct"><b>C.</b> $187,500</li>
+  <li><b>D.</b> $195,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $187,500.</b> Fair values: 2,925,000 + 195,000 = 3,120,000. The warrants get 195,000 ÷ 3,120,000 = 6.25% of the 3,000,000 of cash.</p>
+<ul class="why">
+  <li><b>A.</b> This gives the bonds their full 2,925,000 and the warrants the rest. But here we know both fair values, so use the proportional method.</li>
+  <li><b>B.</b> This is the difference between the two fair values together and the cash. It belongs to nobody.</li>
+  <li><b>D.</b> This is the fair value of the warrants alone. But the company received less than the two values together, so each part gets a little less.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-option">5. What Is an Option Worth?</h2>
+<h3 class="subsection-title">5.1 How Much Would You Pay for This Piece of Paper?</h3>
+<p>Before we can record stock options, you have to understand what an option <em>is</em>, and what it is worth.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
+<p><strong>Call option</strong> – The right to <em>buy</em> a share at the strike price. Stock options for employees are call options.</p>
+<p><strong>Put option</strong> – The right to <em>sell</em> a share at the strike price. We do not need it in this chapter.</p>
+</div>
+<p>It is a right, not a duty. And it is not free to use: to get the share, you have to pay the strike price.</p>
+<p>Now let me ask you something. The stock of a company sells for <strong>$32</strong> in the market. I have a piece of paper. It gives you the right to buy one share of this stock for <strong>$25</strong>. You can use it only right now. How much are you willing to pay me for this piece of paper? What is the maximum?</p>
+<p>$32? $25? Think about the cash that goes out and the cash that comes in. You pay for the paper. You pay the strike price of $25. Then you sell the share in the market for $32.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Buy the option, use it at once, and sell the share"><table class="data"><caption>Buy the option, use it at once, and sell the share</caption>
+<thead><tr><th class="n" scope="col">Price of the option</th><th class="n" scope="col">Pay for the option</th><th class="n" scope="col">Pay the strike price</th><th class="n" scope="col">Sell the share</th><th class="n" scope="col">What is left?</th><th scope="col">Would you buy it?</th></tr></thead><tbody>
+<tr><td class="n">$1</td><td class="n">−1</td><td class="n">−25</td><td class="n">+32</td><td class="n">+6</td><td>Sure!</td></tr>
+<tr><td class="n">$6</td><td class="n">−6</td><td class="n">−25</td><td class="n">+32</td><td class="n">+1</td><td>Yes. It is still a free dollar</td></tr>
+<tr class="hi"><td class="n">$7</td><td class="n">−7</td><td class="n">−25</td><td class="n">+32</td><td class="n">0</td><td>It does not matter</td></tr>
+<tr><td class="n">$9</td><td class="n">−9</td><td class="n">−25</td><td class="n">+32</td><td class="n">−2</td><td>No</td></tr>
+</tbody></table></div>
+<p>The answer is <strong>$7</strong>. Below $7 everybody wants this paper, and above $7 nobody buys it. So $7 is the value of this option.</p>
+<p>Remember this, because it will save you in many problems. When you see an option, you always see <strong>two prices</strong>. The <strong>strike price</strong> is what you pay for the <em>share</em>. The <strong>value of the option</strong> is what you pay for the <em>right</em>. Do not mix them up. Each time you see a price in an option problem, ask first: which one is it?</p>
+<div class="tryit" id="try-option">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Would you buy this option?</div>
+<p>The option gives you the right to buy one share for $25, and you can use it only right now. Choose the market price of the share, and the price that somebody asks for the option. When is it a good deal?</p>
+<div class="ctl"><label for="op-m">Market price of the share</label><input type="range" id="op-m" min="18" max="45" step="1" value="32"><output id="op-mo" for="op-m">$32</output></div>
+<div class="ctl"><label for="op-p">Price of the option</label><input type="range" id="op-p" min="1" max="16" step="1" value="4"><output id="op-po" for="op-p">$4</output></div>
+<table><thead><tr><th scope="col" class="n">Pay for the option</th><th scope="col" class="n">Pay the strike price</th><th scope="col" class="n">Sell the share</th><th scope="col" class="n">What is left?</th></tr></thead>
+<tbody><tr><td class="n" id="op-a">−4</td><td class="n" id="op-b">−25</td><td class="n" id="op-c">+32</td><td class="n" id="op-d">+3</td></tr></tbody></table>
+<p class="say" id="op-s" aria-live="polite">A good deal: the option is worth $7 right now, and you pay only $4.</p>
+</div>
+<h3 class="subsection-title">5.2 The Intrinsic Value</h3>
+<p>The difference between the two prices of the <em>share</em> has a name.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Intrinsic value of a call option</div>
+<p class="eq"><strong>Market price of the share − Strike price</strong>, but never below zero</p>
+</div>
+<p>If the strike price is below the market price, the option is <strong>in the money</strong>. Our option is in the money: 32 − 25 = $7. If the strike price is above the market price, it is <strong>out of the money</strong>. What if the share sells for only $20? Is the intrinsic value −$5? No! Nobody forces you to pay $25 for something that costs $20. You do nothing. So the intrinsic value is zero.</p>
+<h3 class="subsection-title">5.3 The Time Value</h3>
+<p>Our piece of paper was good only for one moment. Real options are for the future. You can use them for months or for years. Does this make the option more valuable, or less valuable?</p>
+<p>Usually more! Nobody knows what the price of the share will be next year. If it goes up, you win more. If it ends below the strike price, you do not use the option, and you lose no more than what you paid for it. So time is on your side. This extra value is the <strong>time value</strong>.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Fair value of an option</div>
+<p class="eq"><strong>Intrinsic value + Time value</strong></p>
+<p>Example: strike price $25, market price $32, several years left. If the fair value is $11, then $7 is intrinsic value and $4 is time value.</p>
+</div>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 15-2 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 286" role="img" aria-label="Horizontal axis: market price of the share from 10 to 45 dollars. The intrinsic value is zero up to 25 dollars and then rises one dollar for each dollar. The fair value is a curve above it. At a market price of 32 dollars the intrinsic value is 7 dollars and the fair value is 11 dollars.">
+<path class="ax" d="M60 236 H700 M60 236 V20"/>
+<text class="s e" x="52" y="240">$0</text><text class="s e" x="52" y="155">$10</text><text class="s e" x="52" y="70">$20</text>
+<path class="hair" d="M60 151 H700 M60 66 H700"/>
+<text class="s m" x="60" y="256">$10</text><text class="s m" x="240" y="256">$20</text><text class="s m" x="330" y="256">$25</text><text class="s m" x="456" y="256">$32</text><text class="s m" x="600" y="256">$40</text>
+<text class="s m" x="380" y="278">market price of the share</text>
+<path class="ref" d="M330 236 V206 M456 236 V143"/>
+<path class="lorange" d="M60 236 H330 L690 66"/>
+<polyline class="lblue" points="60,234.8 78,234.1 96,233.0 114,231.6 132,229.9 150,227.9 168,225.4 186,222.6 204,219.4 222,215.8 240,211.8 258,207.6 276,203.0 294,198.1 312,192.9 330,187.4 348,181.7 366,175.7 384,169.5 402,163.2 420,156.6 438,149.9 456,143.0 474,136.0 492,128.8 510,121.6 528,114.2 546,106.7 564,99.1 582,91.5 600,83.8 618,76.0 636,68.1 654,60.2 672,52.2 690,44.2"/>
+<circle class="orange" cx="456" cy="176.5" r="5"/><circle class="blue" cx="456" cy="143" r="5"/>
+<text class="b e" x="444" y="134">fair value $11</text><text class="b" x="468" y="190">intrinsic value $7</text>
+<text class="s m" x="150" y="196">out of the money</text><text class="s m" x="560" y="226">in the money</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 15-2. An example with a strike price of $25 and some years left: the fair value (blue) is above the intrinsic value (orange).</figcaption></figure>
+<p>Look at the left side of the figure. The market price is below the strike price, and the intrinsic value is zero. But the fair value is not zero. Why? Because the price can still rise above $25 before the option ends. As long as time is left, the right is normally worth something. When the option ends, no time is left, and it is worth only its intrinsic value.</p>
+<p>What makes the time value large? A long time. And <strong>volatility</strong>: how much the price of the share moves up and down. Would you like a share that hardly moves, or one that moves a lot? If you <em>own</em> the share, maybe the quiet one. But with an option you may like the wild one! If the price goes up a lot, you win a lot. If it falls below the strike price, you just leave the option alone. So if everything else is equal, more volatility makes the option more valuable.</p>
+<p>How does a company find the fair value? If there is no market price for options like these, it uses a model, for example the <strong>Black-Scholes</strong> model. This is a topic for a finance course. In this book the fair value is given. You only have to know what it means.</p>
+<div class="callout quick-check" id="qc-15-07" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 7</div>
+<p class="qc-q">An option lets you buy one share for $40 at any time in the next two years. The share sells for $52 today, and the option sells for $17. What is the time value of the option?</p>
+<ul class="choices two">
+  <li class="correct"><b>A.</b> $5</li>
+  <li><b>B.</b> $12</li>
+  <li><b>C.</b> $17</li>
+  <li><b>D.</b> $23</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. $5.</b> The intrinsic value is 52 − 40 = $12. The fair value is $17, so the other $5 is time value.</p>
+<ul class="why">
+  <li><b>B.</b> This is the intrinsic value.</li>
+  <li><b>C.</b> This is the whole fair value. A part of it, $12, is intrinsic value.</li>
+  <li><b>D.</b> This subtracts the value of the option from the strike price, 40 − 17. These two prices do not belong together.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-pay">6. Paying People with Stock Options</h2>
+<h3 class="subsection-title">6.1 Debit What, Credit What?</h3>
+<p>A young company often has good ideas and no cash. How can it win and keep talented people? It gives them <strong>stock options</strong> as a part of their pay. If the company does well, the stock price goes up, and the options become valuable. So the success of the company becomes the success of the employee. This is why options can motivate people. But there is no guarantee. Some people wait for years until their company goes public, and then the stock loses 70% of its price. Nobody knows the direction.</p>
+<p>Now you are the accountant. The employee worked this year, and you pay with options. What is the entry?</p>
+<p>Start with something easy. If the company paid in cash, what would you debit? Salaries and Wages Expense. And if it pays with options? The same! The employee did the same work and helped to earn the revenue of this year. Only the way of paying is different. So the debit is an expense. We call it <strong>Compensation Expense</strong>.</p>
+<p>And the credit? Cash? No, no cash goes out. Is it a liability? A liability means that the company has to pay something in the future. But these options only give the employee the right to <em>buy</em> shares. The company will never pay cash for them. So it is stockholders’ equity. Contributed or earned? Nobody earned any income here. So it is contributed capital. And in contributed capital, if it is not par value, everything falls into paid-in capital.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The same work, two ways to pay"><table class="data"><caption>The same work, two ways to pay</caption>
+<thead><tr><th scope="col">Side</th><th scope="col">Paid with cash</th><th scope="col">Paid with stock options</th></tr></thead><tbody>
+<tr><td>Debit</td><td>Compensation Expense</td><td>Compensation Expense</td></tr>
+<tr><td>Credit</td><td>Cash</td><td>Paid-in Capital–Stock Options</td></tr>
+</tbody></table></div>
+<p>That’s it. This is the entry that you need. (It holds for options on ordinary common stock at a fixed price that the company settles with shares. If the employee can ask for cash, the option can be a liability.) Now we need the number: how much, and when?</p>
+<h3 class="subsection-title">6.2 Measure Once, Then Spread</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Hadlow Games gives options to four managers</div>
+<p>Hadlow Games is a young company. On November 15, 2026, its stockholders approve an option plan. On <strong>January 1, 2027</strong>, four managers get options to buy <strong>3,000</strong> shares each of the $1 par common stock. The strike price is <strong>$25</strong>. On this day the stock sells for $32, and by the Black-Scholes model one option is worth <strong>$11</strong>. A manager can use the options only after <strong>three years</strong> of work for Hadlow. The options expire on December 31, 2036.</p>
+</div>
+<p>Be careful with the words here. Some books write “the option price is $25.” This is <em>not</em> what the option is worth. It is the strike price. The option is worth $11.</p>
+<p>How much does Hadlow pay its managers? 4 × 3,000 = 12,000 options, and each one is worth $11. Together this is <strong>$132,000</strong>. Which day do we use for the value? The <strong>grant date</strong>: the day on which the options are approved and given, and both sides know the terms. Later the stock price can go up to $90 or down to $10. As long as nobody changes the terms, Hadlow still uses $11 per option for the expense. So if all four managers finish the work, the total is 132,000.</p>
+<p>For which work does it pay? Three years. Not ten years! The managers may wait until 2036, but they have to <em>work</em> only three years for the options. This time is the <strong>service period</strong>. After it the options are <strong>vested</strong>: now the right really belongs to the employee.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 15-3 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 190" role="img" aria-label="Time line. November 15, 2026: the plan is approved, no entry. January 1, 2027: grant date, measure 132,000, no entry. End of 2027, 2028 and 2029: expense of 44,000 each. After the end of 2029 the options are vested and can be used until December 31, 2036.">
+<path class="ax" d="M20 100 H704"/>
+<rect class="blue" x="130" y="90" width="300" height="20"/><text class="w m" x="280" y="105">service period: 3 years</text>
+<rect class="green" x="430" y="90" width="250" height="20"/><text class="w m" x="555" y="105">vested: can be used</text>
+<path class="ax" d="M44 92 V108 M130 84 V116 M230 110 V120 M330 110 V120 M430 84 V116 M680 84 V116"/>
+<text class="s m" x="44" y="134">11/15/26</text><text class="s m" x="44" y="152">plan approved</text><text class="s m" x="44" y="170">no entry</text>
+<text class="b m" x="130" y="36">grant date</text><text class="s m" x="130" y="54">measure 132,000</text><text class="s m" x="130" y="72">no entry</text><text class="s m" x="136" y="134">1/1/27</text>
+<text class="s m" x="230" y="134">12/31/27</text><text class="b m" x="230" y="152">44,000</text>
+<text class="s m" x="330" y="134">12/31/28</text><text class="b m" x="330" y="152">44,000</text>
+<text class="s m" x="430" y="134">12/31/29</text><text class="b m" x="430" y="152">44,000</text>
+<text class="s m" x="680" y="134">12/31/36</text><text class="s m" x="680" y="152">expire</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 15-3. The important days for the options of Hadlow Games (not to scale)</figcaption></figure>
+<h3 class="subsection-title">6.3 The Expense of Each Year</h3>
+<p>Do we need an entry on the grant date? No. Nobody has worked for the options yet. But the day is important, because it gives us the number. When do we need an entry? At the end of each year of the service period. If nobody leaves, each year gets the same part: 132,000 ÷ 3 = <strong>44,000</strong>.</p>
+<table class="je"><caption>December 31, 2027, and the same entry in 2028 and 2029</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Compensation Expense <small>(132,000 ÷ 3)</small></td><td class="n">44,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Paid-in Capital–Stock Options</td><td class="n"></td><td class="n">44,000</td></tr>
+</tbody></table>
+<p>Nothing difficult, right? You need only two things: the fair value on the grant date, and the number of years until the options vest.</p>
+<p>But read the problem carefully. Suppose that options are given in February, and the problem says that they are for work done <em>equally</em> in two years. Do you multiply the first year by 11/12? No. The problem tells you how to spread the work, so each year gets one half.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>What did this entry do to equity? The expense lowers net income, and so <strong>retained earnings</strong>, by 44,000. And <strong>paid-in capital</strong> goes up by 44,000. Before taxes, total equity does not change. Does this remind you of something? In Chapter 14, a stock dividend moved an amount from earned capital to contributed capital. We called it the <em>capitalization</em> of retained earnings. Here it is similar. Hadlow does not pay its people with cash. It pays them with a piece of its equity.</p>
+</div>
+<div class="callout quick-check" id="qc-15-08" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 8</div>
+<p class="qc-q">On January 1, 2027, a company grants 20,000 stock options. The strike price is $18, the stock sells for $24, and the fair value of one option is $9. The employees have to work four years. After that they can use the options until the end of 2036. Nobody leaves. What is the compensation expense of 2027?</p>
+<ul class="choices two">
+  <li><b>A.</b> $18,000</li>
+  <li><b>B.</b> $30,000</li>
+  <li class="correct"><b>C.</b> $45,000</li>
+  <li><b>D.</b> $90,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $45,000.</b> 20,000 × $9 = 180,000 for four years of work. 180,000 ÷ 4 = 45,000.</p>
+<ul class="why">
+  <li><b>A.</b> This divides by the ten years until the options expire. The employees work only four years for them.</li>
+  <li><b>B.</b> This takes the intrinsic value of $6. Use the whole fair value of $9. It also contains the time value.</li>
+  <li><b>D.</b> This takes the strike price of $18. That is what the employee pays for a share. It is not what the option is worth.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">6.4 A Manager Uses the Options</h3>
+<p>On March 1, 2030, the stock sells for $60. One of the four managers uses all 3,000 options. What does the company receive? The <em>strike price</em>: 3,000 × $25 = 75,000. Does the $60 matter? Not for the company. It gets $25 per share and issues the shares, whatever they cost in the market. If the manager sells them the next day, that is none of its business.</p>
+<p>Now build the entry. Cash comes in, and common stock is issued, as if new stock were sold. There is only one more line: these options are gone, so a part of Paid-in Capital–Stock Options has to go too. How much? After three years the account has a credit balance of 132,000 for 12,000 options. Suppose that all 12,000 were used. How much should be left in the account? Zero, right? So if 3,000 are used, take out the same part. That is 25%: 25% × 132,000 = <strong>33,000</strong>.</p>
+<table class="je"><caption>March 1, 2030: 3,000 options are used</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Cash <small>(3,000 × $25)</small></td><td class="n">75,000</td><td class="n"></td></tr>
+<tr class="dr"><td>Paid-in Capital–Stock Options <small>(25% × 132,000)</small></td><td class="n">33,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Common Stock <small>(3,000 × $1)</small></td><td class="n"></td><td class="n">3,000</td></tr>
+<tr class="cr"><td>Paid-in Capital in Excess of Par–Common</td><td class="n"></td><td class="n">105,000</td></tr>
+</tbody></table>
+<p>The last line is the plug again: 75,000 + 33,000 − 3,000. There is no gain and no loss. So for each new share Hadlow received $36: $25 in cash and $11 in work.</p>
+<h3 class="subsection-title">6.5 The Rest Expires</h3>
+<p>The other three managers are too late. They never use their 9,000 options, and on December 31, 2036, the right ends. The account still has 132,000 − 33,000 = 99,000. If no options are left, what should the balance be? Zero! So debit 99,000. And what do we credit?</p>
+<p>When you are not sure, look at the accounting equation. Can it be an asset? No, nothing left the company. A liability? No, Hadlow owes nothing to anybody. Is it a gain? A company has no gain from its own stock. So it must be contributed capital. It was contributed capital before, and it still is. Only the name changes.</p>
+<table class="je"><caption>December 31, 2036: 9,000 options expire</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Paid-in Capital–Stock Options</td><td class="n">99,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Paid-in Capital–Expired Stock Options</td><td class="n"></td><td class="n">99,000</td></tr>
+</tbody></table>
+<div class="tacct" role="group" aria-label="T-account: Paid-in Capital–Stock Options"><div class="tname">Paid-in Capital–Stock Options</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>3/1/30 used</span><span>33,000</span></div><div class="trow"><span>12/31/36 expired</span><span>99,000</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>2027</span><span>44,000</span></div><div class="trow"><span>2028</span><span>44,000</span></div><div class="trow"><span>2029</span><span>44,000</span></div><div class="trow bal"><span>Balance</span><span>0</span></div></div></div></div>
+<p>Do we take back the expense? No! The managers did the work. Hadlow got three years of it. That the options brought them nothing in the end does not change this.</p>
+<h3 class="subsection-title">6.6 Leaving Too Early</h3>
+<p>And if a manager leaves <em>before</em> the options vest? Then the story is different. The work is not finished, and the options are lost. We say that they are <strong>forfeited</strong>. Suppose that one of the four managers leaves on January 10, 2029. For this manager’s options, worth 33,000, Hadlow has already recorded two of the three years: 33,000 × 2/3 = 22,000. Now it takes this back.</p>
+<table class="je"><caption>January 10, 2029: one manager leaves before the options vest</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Paid-in Capital–Stock Options</td><td class="n">22,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Compensation Expense</td><td class="n"></td><td class="n">22,000</td></tr>
+</tbody></table>
+<p>So learn the two words together. <strong>Expired</strong>: the work is done, and the expense stays. <strong>Forfeited</strong>: the work is not finished, and the expense recorded for it is reversed. (A company may also estimate from the start how many people will leave. In our examples we wait until it happens.)</p>
+<div class="callout quick-check" id="qc-15-09" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 9</div>
+<p class="qc-q">In which case does the company take back a compensation expense that it has already recorded?</p>
+<ul class="choices">
+  <li><b>A.</b> The stock price falls far below the strike price.</li>
+  <li><b>B.</b> An employee with vested options lets them expire.</li>
+  <li><b>C.</b> An employee uses the options, and the stock price is very high on this day.</li>
+  <li class="correct"><b>D.</b> An employee leaves before the options vest.</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. An employee leaves before the options vest.</b> The work is not finished, so the options are forfeited. The expense recorded for them is reversed.</p>
+<ul class="why">
+  <li><b>A.</b> The fair value of the grant date stays. A later change of the stock price does not change the expense.</li>
+  <li><b>B.</b> The work was done. Only the name of the paid-in capital account changes.</li>
+  <li><b>C.</b> The company receives the strike price and issues shares. The market price does not matter, and the expense stays.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-restricted">7. Restricted Stock and Stock-Purchase Plans</h2>
+<h3 class="subsection-title">7.1 One Weak Point of the Options</h3>
+<p>Options have a weak point. What do you need to use them? Your own money! The manager of Hadlow normally had to bring $75,000. Some companies do not like this. They give <strong>restricted stock</strong> instead. The employee gets the share itself, normally without paying. But it is <em>restricted</em>: until the service period is over, the employee cannot sell it or give it to anybody else.</p>
+<p>There are two forms, the award and the unit. With a <strong>restricted stock award</strong>, the company issues the shares right away. With a <strong>restricted stock unit (RSU)</strong>, it only promises them.</p>
+<h3 class="subsection-title">7.2 The Award: Shares on the First Day</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Marlby Clinics gives restricted stock to its CEO</div>
+<p>On January 1, 2027, Marlby Clinics issues <strong>2,500</strong> shares of restricted stock to its CEO. The stock has a par value of $2 and a fair value of <strong>$36</strong> per share on this day. The shares vest if the CEO stays for <strong>three years</strong>. If not, Marlby gets all of them back.</p>
+</div>
+<p>For the options we did not need an entry on the grant date. Here we do, because shares are really issued. The credit side looks like any issue of stock: 5,000 of par value, and 85,000 of paid-in capital in excess of par. But what is the debit? No cash came in. The CEO will pay with three years of work, and this work has not started yet. So the debit is <strong>Unearned Compensation</strong>.</p>
+<table class="je"><caption>January 1, 2027: the grant</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Unearned Compensation <small>(2,500 × $36)</small></td><td class="n">90,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Common Stock <small>(2,500 × $2)</small></td><td class="n"></td><td class="n">5,000</td></tr>
+<tr class="cr"><td>Paid-in Capital in Excess of Par–Common</td><td class="n"></td><td class="n">85,000</td></tr>
+</tbody></table>
+<p>What kind of account is this? It has a debit balance. Is it an asset? No, Marlby cannot own the future work of its CEO. Is it a liability? It sounds like unearned revenue, but a liability has a credit balance. So it belongs to stockholders’ equity, and it makes equity smaller. It is a <strong>contra equity</strong> account, like treasury stock. On the grant date, total equity does not change: 5,000 + 85,000 − 90,000 = 0.</p>
+<p>Then the work begins. 90,000 ÷ 3 = 30,000 each year.</p>
+<table class="je"><caption>December 31, 2027, and the same entry in 2028 and 2029</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Compensation Expense</td><td class="n">30,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Unearned Compensation</td><td class="n"></td><td class="n">30,000</td></tr>
+</tbody></table>
+<p>After three years, Unearned Compensation is zero, and the CEO can sell the shares.</p>
+<p>(This is the method of most textbooks. The standard describes a shorter way: no separate account for the unearned part. The company debits Compensation Expense and credits paid-in capital while the CEO works. Both ways give the same expense and the same total equity.)</p>
+<h3 class="subsection-title">7.3 The CEO Leaves Too Early</h3>
+<p>Suppose that the CEO quits on February 5, 2029, in the third year, before any expense of 2029 is recorded. The three years are not finished. So the CEO has to give back <em>all</em> the shares, not only a part of them. What do you do? Get rid of everything.</p>
+<table class="je"><caption>February 5, 2029: the award is forfeited</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Common Stock</td><td class="n">5,000</td><td class="n"></td></tr>
+<tr class="dr"><td>Paid-in Capital in Excess of Par–Common</td><td class="n">85,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Compensation Expense <small>(2 × 30,000)</small></td><td class="n"></td><td class="n">60,000</td></tr>
+<tr class="cr"><td>Unearned Compensation</td><td class="n"></td><td class="n">30,000</td></tr>
+</tbody></table>
+<p>Where do the numbers come from? The two debits take out the shares. Unearned Compensation started with 90,000, and 60,000 is already gone, so take out the 30,000 that is left. And the 60,000 of expense? Why did we record it in the first two years? Because we expected that the CEO would stay for three. This did not happen, so we reverse it, in 2029.</p>
+<h3 class="subsection-title">7.4 The Unit: Only a Promise</h3>
+<p>Now suppose that Marlby gives its CEO 2,500 <em>units</em>, one share each, with the same numbers. This is a mix of the two plans. As with options, there is no entry on the grant date, because no share is issued. As with the award, there is no strike price, and we use the fair value of each unit on the grant date. Here it is also $36.</p>
+<table class="je"><caption>The same facts with restricted stock units</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">At the end of each year</td></tr>
+<tr class="dr"><td>Compensation Expense</td><td class="n">30,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Paid-in Capital–Restricted Stock Units</td><td class="n"></td><td class="n">30,000</td></tr>
+<tr class="why"><td colspan="3">If the CEO stays for three years: now the shares are issued</td></tr>
+<tr class="dr"><td>Paid-in Capital–Restricted Stock Units</td><td class="n">90,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Common Stock</td><td class="n"></td><td class="n">5,000</td></tr>
+<tr class="cr"><td>Paid-in Capital in Excess of Par–Common</td><td class="n"></td><td class="n">85,000</td></tr>
+<tr class="why"><td colspan="3">If the CEO leaves after two years: just turn it around</td></tr>
+<tr class="dr"><td>Paid-in Capital–Restricted Stock Units</td><td class="n">60,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Compensation Expense</td><td class="n"></td><td class="n">60,000</td></tr>
+</tbody></table>
+<p>No common stock in the last entry! Nothing was issued, so there is nothing to take back. (These units are paid in shares. Units that the company has to pay in cash are a liability.)</p>
+<h3 class="subsection-title">7.5 Three Plans Side by Side</h3>
+<div class="tscroll" tabindex="0" role="region" aria-label="Options, awards, and units"><table class="data"><caption>Options, awards, and units</caption>
+<thead><tr><th scope="col">Question</th><th scope="col">Stock options</th><th scope="col">Restricted stock award</th><th scope="col">Restricted stock units</th></tr></thead><tbody>
+<tr><td>What do you get first?</td><td>A right to buy shares</td><td>Shares that you cannot sell yet</td><td>A promise of shares</td></tr>
+<tr><td>Do you pay for the shares?</td><td>Yes, the strike price</td><td>Normally no</td><td>Normally no</td></tr>
+<tr><td>Entry on the grant date?</td><td>No</td><td>Yes, with Unearned Compensation</td><td>No</td></tr>
+<tr><td>Each year: debit Compensation Expense, credit …</td><td>Paid-in Capital–Stock Options</td><td>Unearned Compensation</td><td>Paid-in Capital–Restricted Stock Units</td></tr>
+<tr><td>You leave before vesting</td><td>Reverse the expense</td><td>Reverse the expense, and take out the shares</td><td>Reverse the expense</td></tr>
+</tbody></table></div>
+<div class="callout quick-check" id="qc-15-10" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 10</div>
+<p class="qc-q">On January 1, 2027, a company issues 1,600 shares of restricted stock ($1 par, fair value $25) to a manager. The shares vest after four years of service. The manager leaves on January 20, 2030. The expense was recorded at the end of 2027, 2028, and 2029. How much compensation expense does the company reverse?</p>
+<ul class="choices two">
+  <li><b>A.</b> $10,000</li>
+  <li class="correct"><b>B.</b> $30,000</li>
+  <li><b>C.</b> $38,400</li>
+  <li><b>D.</b> $40,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. $30,000.</b> The award is 1,600 × $25 = 40,000, or 10,000 a year. Three years are recorded, and all three are reversed.</p>
+<ul class="why">
+  <li><b>A.</b> This is what is left in Unearned Compensation, or the expense of one year.</li>
+  <li><b>C.</b> This is the paid-in capital in excess of par that goes out: 1,600 × $24. It is another line of the same entry.</li>
+  <li><b>D.</b> This is the whole award. But 10,000 of it never became an expense.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">7.6 Every Employee Can Buy Shares</h3>
+<p>Many companies have an <strong>employee stock-purchase plan</strong>. The employees can buy the stock of the company a little cheaper, for a short time. Is this pay too? It depends. The three plans above bring the employee a real benefit. We call them <strong>compensatory</strong> plans, and they bring an expense. A purchase plan is <strong>noncompensatory</strong> only if it meets <em>all three</em> conditions:</p>
+<ol>
+  <li>Nearly all employees who meet simple conditions, such as a full-time job, can join, on fair terms.</li>
+  <li>The discount is small. It is not more than what the company would pay per share to sell stock to the public. (A discount of 5% or less passes without any further proof.) Or the employees get no better terms than all the other holders of this stock.</li>
+  <li>There is no option hidden in the plan. (The rule allows only very small ones, such as a few weeks to sign up.) An example of a hidden option: you may wait, and then pay the <em>lower</em> of two prices.</li>
+</ol>
+<p>If all three hold, the company just sells shares to its employees. There is no compensation expense. If only one of them fails, the plan is a part of the pay. Read the conditions with the word <em>and</em> between them, not <em>or</em>.</p>
+<div class="callout quick-check" id="qc-15-11" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 11</div>
+<p class="qc-q">Four companies let employees buy stock during two weeks. Each one has 1,000 full-time employees, and 20 of them are managers. Everybody who can join gets the same terms. Other stockholders do not get this offer, and no company can show that selling stock to the public would cost more than 5% of the price. Which plan brings no compensation expense?</p>
+<ul class="choices">
+  <li><b>A.</b> Only the managers can join. They pay 3% less than the market price on the day of the purchase.</li>
+  <li><b>B.</b> All full-time employees can join. They pay 12% less than the market price on the day of the purchase.</li>
+  <li><b>C.</b> All full-time employees can join. They pay 5% less than the price on January 1 or on the day of the purchase, whichever is lower.</li>
+  <li class="correct"><b>D.</b> All full-time employees can join. They pay 5% less than the market price on the day of the purchase.</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. All full-time employees can join. They pay 5% less than the market price on the day of the purchase.</b> Everybody can join, the discount is not more than 5%, and there is no hidden option. All three conditions hold.</p>
+<ul class="why">
+  <li><b>A.</b> The discount is small, but only 20 of the 1,000 employees can join.</li>
+  <li><b>B.</b> Everybody can join, but the discount is too large.</li>
+  <li><b>C.</b> The employee can choose the lower of two prices. This works like an option, and an option has a value.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-basic">8. Basic EPS: The Top</h2>
+<h3 class="subsection-title">8.1 Only for Common Stock</h3>
+<p>You know now which securities can dilute EPS. The second step is <strong>basic EPS</strong>. It is a fraction, so it has two parts. This section is about the top, and Section 9 is about the bottom.</p>
+<p>The word <em>share</em> in “earnings per share” means one share of common stock. So at the top we need the income that belongs to the common stockholders: net income − preferred dividends. Some people call it the <strong>income applicable to common stockholders</strong>, or <strong>IAC</strong>.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
+<p><strong>Simple capital structure</strong> – The company has common stock and nothing that could dilute EPS. It can also have preferred stock, but not convertible. It reports basic EPS.</p>
+<p><strong>Complex capital structure</strong> – The company also has securities that can dilute EPS, such as convertibles, options, or warrants. It reports basic EPS <em>and</em> diluted EPS.</p>
+</div>
+<p>(Not every company has to report EPS. In general, the rule is for companies whose common stock, or something that can become common stock, is traded in a public market. It is also for companies that have filed, or are filing, to sell such securities there. In our examples, the preferred stock gets its fixed dividend and nothing more.)</p>
+<h3 class="subsection-title">8.2 Which Preferred Dividend Do We Subtract?</h3>
+<p>First, how much is the preferred dividend of one year? There are two ways, and it depends on what the problem gives you. A percentage? Multiply it by the total <em>par value</em>. An amount in dollars per share? Multiply it by the number of preferred shares that are <em>outstanding</em>. The number of authorized shares does not matter here.</p>
+<p>Now two questions decide what you subtract. Is the stock cumulative? Did the board declare the dividend?</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="What do we subtract for the basic EPS of this year?"><table class="data"><caption>What do we subtract for the basic EPS of this year?</caption>
+<thead><tr><th scope="col">Preferred stock</th><th scope="col">Not declared this year</th><th scope="col">Declared this year</th></tr></thead><tbody>
+<tr><td>Noncumulative</td><td>Nothing. This dividend is lost, and nobody has to pay it later</td><td>The dividend that was declared this year</td></tr>
+<tr><td>Cumulative</td><td>The dividend of this year. It has to be paid before the common stockholders can get anything</td><td>The dividend of this year, and <em>only</em> of this year</td></tr>
+</tbody></table></div>
+<p>Look at the last box. A company has cumulative preferred stock with a dividend of $60,000 a year. In 2026 and 2027 the board declared nothing, so $120,000 is in arrears. In 2028 the board declares $180,000: the arrears and the dividend of 2028. How much do you subtract in 2028? 60,000, 120,000, or 180,000?</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Each year gets one preferred dividend"><table class="data"><caption>Each year gets one preferred dividend</caption>
+<thead><tr><th scope="col">Year</th><th class="n" scope="col">Declared</th><th class="n" scope="col">Subtracted for basic EPS</th></tr></thead><tbody>
+<tr><td>2026</td><td class="n">0</td><td class="n">60,000</td></tr>
+<tr><td>2027</td><td class="n">0</td><td class="n">60,000</td></tr>
+<tr><td>2028</td><td class="n">180,000</td><td class="n">60,000</td></tr>
+<tr class="tot"><td>Three years</td><td class="n">180,000</td><td class="n">180,000</td></tr>
+</tbody></table></div>
+<p>The answer is <strong>60,000</strong>. Why? Because the stock is cumulative, you already subtracted 60,000 in 2026 and 60,000 in 2027, even though nothing was declared. If you subtract the whole 180,000 now, you subtract the same money twice. So for cumulative stock it is always the same: one year, one dividend.</p>
+<div class="callout quick-check" id="qc-15-12" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 12</div>
+<p class="qc-q">A company has net income of $500,000 and 100,000 common shares outstanding all year. It also has 6% <em>noncumulative</em> preferred stock with a total par value of $1,000,000. Last year the board declared no preferred dividend. This year it declared only $25,000. What is basic EPS of this year?</p>
+<ul class="choices two">
+  <li><b>A.</b> $4.15</li>
+  <li><b>B.</b> $4.40</li>
+  <li class="correct"><b>C.</b> $4.75</li>
+  <li><b>D.</b> $5.00</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $4.75.</b> The stock is noncumulative, so subtract only what was declared: (500,000 − 25,000) ÷ 100,000 = $4.75.</p>
+<ul class="why">
+  <li><b>A.</b> This subtracts the full 60,000 and also the 25,000.</li>
+  <li><b>B.</b> This subtracts 6% of the par value, 60,000. That would be right for cumulative stock.</li>
+  <li><b>D.</b> This subtracts nothing. But 25,000 was declared for the preferred stockholders.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">8.3 One Income Statement, Three Lines of EPS</h3>
+<p>Some income statements have a part for <strong>discontinued operations</strong>: a major part of the business that the company sold or closed, or that counts as “held for sale,” if this is a big change in its strategy. Then EPS is shown for each part.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Trelawn Foods has three lines</div>
+<p>In 2028, Trelawn Foods has income from continuing operations of $900,000 and a loss from discontinued operations of $150,000, net of tax. Net income is $750,000. The preferred dividends of the year are $120,000, and 200,000 common shares were outstanding all year.</p>
+</div>
+<p>Between these lines, where do you subtract the preferred dividends? From income from continuing operations, or from the loss? If you think about it, they have nothing to do with the discontinued part. So subtract them at the top, from <strong>income from continuing operations</strong>. Then they are also subtracted in net income. The line in the middle stays as it is.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Trelawn’s earnings per share (200,000 shares)"><table class="data"><caption>Trelawn’s earnings per share (200,000 shares)</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">Amount</th><th scope="col">Preferred dividends</th><th class="n" scope="col">For common stock</th><th class="n" scope="col">Basic EPS</th></tr></thead><tbody>
+<tr><td>Income from continuing operations</td><td class="n">900,000</td><td>(120,000)</td><td class="n">780,000</td><td class="n">$3.90</td></tr>
+<tr><td>Loss from discontinued operations, net of tax</td><td class="n">(150,000)</td><td>none</td><td class="n">(150,000)</td><td class="n">(0.75)</td></tr>
+<tr class="tot"><td>Net income</td><td class="n">750,000</td><td>(120,000)</td><td class="n">630,000</td><td class="n">$3.15</td></tr>
+</tbody></table></div>
+<p>Be careful when you read a real income statement. Under the heading “Earnings per share” you see only the words “Net income … $3.15.” It looks like plain net income. But read the heading! It is the amount <em>per common share</em>, and the preferred dividends are already out.</p>
+<div class="callout quick-check" id="qc-15-13" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 13</div>
+<p class="qc-q">A company reports income from continuing operations of $640,000, a gain from discontinued operations of $80,000 (net of tax), and net income of $720,000. The preferred dividends of the year are $40,000, and 100,000 common shares were outstanding all year. What is basic EPS for income from continuing operations?</p>
+<ul class="choices two">
+  <li class="correct"><b>A.</b> $6.00</li>
+  <li><b>B.</b> $6.40</li>
+  <li><b>C.</b> $6.80</li>
+  <li><b>D.</b> $7.20</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. $6.00.</b> (640,000 − 40,000) ÷ 100,000 = $6.00. The preferred dividends come off in this line already.</p>
+<ul class="why">
+  <li><b>B.</b> This forgets the preferred dividends.</li>
+  <li><b>C.</b> This is the EPS for net income: (720,000 − 40,000) ÷ 100,000.</li>
+  <li><b>D.</b> This divides net income and forgets the preferred dividends.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-wavg">9. Basic EPS: The Weighted-Average Number of Shares</h2>
+<h3 class="subsection-title">9.1 One Number for the Whole Year</h3>
+<p>The income is earned during the whole year. But the number of shares can change many times in a year. So which number do we put at the bottom?</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Eastleigh Paints, 2028</div>
+<p>Eastleigh Paints has <strong>60,000</strong> common shares outstanding on January 1. On April 1 it issues <strong>24,000</strong> shares for cash. On September 1 it buys back <strong>18,000</strong> shares and keeps them as treasury stock. On December 1 it issues <strong>12,000</strong> shares for cash.</p>
+</div>
+<p>On December 31 there are 78,000 shares. But these 78,000 shares were there for only one month. We need one number that stands for the whole year. Draw the year. Each time the number changes, a new rectangle begins. The height is the number of shares, and the width is the time.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 15-4 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 262" role="img" aria-label="Four rectangles. January to March: 60,000 shares. April to August: 84,000. September to November: 66,000. December: 78,000. A dashed line at 73,000 shows the weighted average.">
+<path class="ax" d="M60 220 H676"/>
+<rect class="blue" x="60" y="112.9" width="149" height="107.1"/><rect class="blue" x="210" y="70" width="249" height="150"/><rect class="blue" x="460" y="102.1" width="149" height="117.9"/><rect class="blue" x="610" y="80.7" width="50" height="139.3"/>
+<text class="w m" x="135" y="160">60,000</text><text class="w m" x="135" y="180">3 months</text>
+<text class="w m" x="335" y="160">84,000</text><text class="w m" x="335" y="180">5 months</text>
+<text class="w m" x="535" y="160">66,000</text><text class="w m" x="535" y="180">3 months</text>
+<text class="b m" x="635" y="44">78,000</text><text class="s m" x="635" y="62">1 month</text>
+<path d="M60 89.6 H660" stroke="#eb6834" stroke-width="3" stroke-dasharray="8 5" fill="none"/>
+<text class="b m" x="135" y="66">average: 73,000</text>
+<text class="s m" x="60" y="240">Jan. 1</text><text class="s m" x="210" y="240">Apr. 1</text><text class="s m" x="460" y="240">Sept. 1</text><text class="s m" x="610" y="240">Dec. 1</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 15-4. Eastleigh Paints in 2028. The dashed line is the weighted average: one rectangle over the whole year with the same area as the four rectangles together.</figcaption></figure>
+<p>So the <strong>weighted average</strong> is the height of one big rectangle with the same area. There are two ways to find it. Both give the same answer.</p>
+<p>(Treasury shares do not count, because they are not outstanding. Restricted shares that the employee can still lose do not count in basic EPS either. And we count whole months here. A company can count days.)</p>
+<h3 class="subsection-title">9.2 The Table Method</h3>
+<p>The first way is to calculate each rectangle and add them up.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Eastleigh’s weighted average, piece by piece"><table class="data"><caption>Eastleigh’s weighted average, piece by piece</caption>
+<thead><tr><th scope="col">Piece of the year</th><th class="n" scope="col">Shares outstanding</th><th scope="col">Part of the year</th><th class="n" scope="col">Shares × part</th></tr></thead><tbody>
+<tr><td>January to March</td><td class="n">60,000</td><td>3/12</td><td class="n">15,000</td></tr>
+<tr><td>April to August</td><td class="n">84,000</td><td>5/12</td><td class="n">35,000</td></tr>
+<tr><td>September to November</td><td class="n">66,000</td><td>3/12</td><td class="n">16,500</td></tr>
+<tr><td>December</td><td class="n">78,000</td><td>1/12</td><td class="n">6,500</td></tr>
+<tr class="tot"><td>Weighted average</td><td class="n"></td><td>12/12</td><td class="n">73,000</td></tr>
+</tbody></table></div>
+<p>This is correct. But I do not like it very much. You have to find the total number of shares after each change, and you have to draw a table each time.</p>
+<h3 class="subsection-title">9.3 The Incremental Method</h3>
+<p>The second way is faster. Suppose first that nothing changes. Then the 60,000 shares of January 1 live for the whole year: 60,000 × 12/12. Now go through the year from left to right, and look only at the <em>changes</em>. On April 1, 24,000 shares come in. How many months are left from here to the end of the year? Nine. So add 24,000 × 9/12. On September 1, 18,000 shares go away, and four months are left. So subtract 18,000 × 4/12. And so on.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Eastleigh’s weighted average, change by change</div>
+<p class="eq">60,000 × 12/12 + 24,000 × 9/12 − 18,000 × 4/12 + 12,000 × 1/12<br>= 60,000 + 18,000 − 6,000 + 1,000 = <strong>73,000</strong></p>
+</div>
+<p>It is the same 73,000. In the figure, you start with one long rectangle of 60,000. Then you add a piece, cut off a piece, and add a piece. The shape at the end is the same.</p>
+<p>Please do not use the two methods at the same time. The fractions mean different things, and you will be confused. In the table method, the fraction says how long the number of shares stays the same (April 1: 5/12). In the incremental method, it is the time from the change <em>to the end of the year</em> (April 1: 9/12). Choose one. I recommend the incremental method.</p>
+<div class="callout quick-check" id="qc-15-14" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 14</div>
+<p class="qc-q">A company has 150,000 common shares outstanding on January 1. It issues 36,000 shares for cash on March 1 and buys back 24,000 shares on November 1. What is the weighted-average number of shares for the year?</p>
+<ul class="choices two">
+  <li><b>A.</b> 136,000</li>
+  <li><b>B.</b> 156,000</li>
+  <li><b>C.</b> 162,000</li>
+  <li class="correct"><b>D.</b> 176,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. 176,000.</b> 150,000 + 36,000 × 10/12 − 24,000 × 2/12 = 150,000 + 30,000 − 4,000 = 176,000.</p>
+<ul class="why">
+  <li><b>A.</b> This counts the months <em>before</em> each change: 36,000 × 2/12 and 24,000 × 10/12. Count the months from the change to the end of the year.</li>
+  <li><b>B.</b> This is the simple average of the first and the last number, 150,000 and 162,000. The time is missing.</li>
+  <li><b>C.</b> This is the number of shares on December 31.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">9.4 A Stock Split or a Stock Dividend</h3>
+<p>What if there is a stock split during the year? Take a very simple case. A company starts the year with 5,000 shares, $6 par. Sometime during the year it makes a 3-for-1 split. Now it has 15,000 shares, $2 par. Nothing else happens. What is the weighted average?</p>
+<p>Did the company get any new money? No. You remember it from Chapter 14: it is the same company, only cut into more pieces. If you had one share, you have three now, and you own exactly the same part as before. So there is nothing to weigh. We act as if the split had happened at the <em>beginning of the year</em>. The weighted average is <strong>15,000</strong>, whatever the date of the split. A stock dividend works in the same way.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Restate the shares</strong> – Multiply all shares <em>before</em> a stock split or a stock dividend by its factor, as if it had happened at the beginning of the year. 2-for-1 split: × 2. 50% stock dividend: × 1.5. 10% stock dividend: × 1.1.</p>
+</div>
+<p>With the incremental method this is easy. Go from left to right. When the split or the stock dividend comes, put brackets around everything that you have so far, and multiply.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Sorrel Valley Coffee, 2028</div>
+<p>Sorrel Valley Coffee has <strong>80,000</strong> common shares on January 1. On May 1 it issues <strong>30,000</strong> shares for cash. On July 1 it distributes a <strong>20% stock dividend</strong>: 22,000 new shares. On October 1 it buys back <strong>12,000</strong> shares.</p>
+<p class="eq">(80,000 × 12/12 + 30,000 × 8/12) <strong>× 1.2</strong> − 12,000 × 3/12<br>= 100,000 × 1.2 − 3,000 = <strong>117,000</strong></p>
+</div>
+<p>Two warnings. First, do not add the 22,000 shares with 6/12, as if they were sold on July 1. They are already in the 1.2. Second, do not multiply the 12,000 shares of October 1. They were bought <em>after</em> the stock dividend, so they are new, smaller pieces already.</p>
+<p>And read the words. Does a problem say that a number is “adjusted for the split”? Then somebody did this work for you already. Do not multiply it again!</p>
+<p>What about the table method? It works too, if you first restate all shares before July 1. January to April: 80,000 × 1.2 = 96,000, four months. May and June: 110,000 × 1.2 = 132,000. And from July to September there were really 132,000 shares. See it? The two rectangles have the same height, so they are one piece of five months. Then come 120,000 for three months. The result is the same 117,000. Try it. The best way to believe it is to calculate it.</p>
+<div class="tryit" id="try-split">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Does the date of the split matter?</div>
+<p>A company has 40,000 common shares on January 1. During the year it issues 12,000 shares for cash on the first day of a month. It also makes a 2-for-1 split on the 15th of a month. Move the two dates. When does the weighted average change, and when not?</p>
+<div class="ctl"><label for="sp-i">12,000 shares issued on the 1st of</label><input type="range" id="sp-i" min="2" max="12" step="1" value="7"><output id="sp-io" for="sp-i">July</output></div>
+<div class="ctl"><label for="sp-s">2-for-1 split on the 15th of</label><input type="range" id="sp-s" min="1" max="12" step="1" value="3"><output id="sp-so" for="sp-s">March</output></div>
+<table><thead><tr><th scope="col">Calculation</th><th scope="col" class="n">Weighted average</th><th scope="col" class="n">Shares on December 31</th></tr></thead>
+<tbody><tr><td id="sp-c">40,000 × 2 + 12,000 × 6/12</td><td class="n" id="sp-w">86,000</td><td class="n" id="sp-e">92,000</td></tr></tbody></table>
+<p class="say" id="sp-t" aria-live="polite">The 12,000 shares come after the split. They are new shares already, so do not multiply them.</p>
+</div>
+<p>Now we can put the top and the bottom together. Suppose that Sorrel Valley Coffee has net income of $398,000 in 2028 and preferred dividends of $47,000. Basic EPS is (398,000 − 47,000) ÷ 117,000 = 351,000 ÷ 117,000 = <strong>$3.00</strong>.</p>
+<p>(If the company shows the EPS of earlier years next to it, it restates them for the split or the stock dividend too, basic and diluted. Otherwise you could not compare the years. And it does the same if the split or the stock dividend comes after the end of the year, but before the financial statements are issued.)</p>
+<div class="callout quick-check" id="qc-15-15" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 15</div>
+<p class="qc-q">A company has 40,000 common shares outstanding on January 1. June 1: it issues 12,000 shares for cash. August 1: a 50% stock dividend. December 1: it issues 6,000 shares for cash. What is the weighted-average number of shares for the year?</p>
+<ul class="choices two">
+  <li><b>A.</b> 58,333</li>
+  <li class="correct"><b>B.</b> 71,000</li>
+  <li><b>C.</b> 71,250</li>
+  <li><b>D.</b> 84,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. 71,000.</b> (40,000 + 12,000 × 7/12) × 1.5 + 6,000 × 1/12 = 47,000 × 1.5 + 500 = 71,000.</p>
+<ul class="why">
+  <li><b>A.</b> This treats the 26,000 shares of the stock dividend as if they were sold on August 1. Restate the shares from the beginning of the year.</li>
+  <li><b>C.</b> This multiplies the shares of December 1 by 1.5 too. They were issued after the stock dividend.</li>
+  <li><b>D.</b> This is the number of shares on December 31.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-idea">10. Diluted EPS: The Idea</h2>
+<h3 class="subsection-title">10.1 A Ticking Time Bomb</h3>
+<p>Now the third step. It is the end of 2028, and the company has convertible bonds. Think about the stockholders of today. For them, these bonds are like a ticking time bomb. Nothing has happened yet. But one day the holders may convert, and then more shares will divide the income and the company. So the investors ask: how bad can it be?</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Diluted EPS</strong> – The EPS of this year <em>as if</em> the dilutive securities had been common stock already.</p>
+</div>
+<p>It is only a “what if.” Nobody converted anything. But the investors can see how low EPS would be. And because it is a warning, we put in only the bad news. If a security makes EPS go down, it is <strong>dilutive</strong>, and we include it. If it makes EPS go <em>up</em>, it is <strong>antidilutive</strong>, and we leave it out.</p>
+<h3 class="subsection-title">10.2 From Which Day Do We Pretend?</h3>
+<p>We pretend that the conversion happened at the beginning of the year. But what if the bond was issued on May 1 of this year? On January 1 there was no bond! Nobody can convert something that does not exist. So here is the rule: <strong>the beginning of the year or the day of the issue, whichever is later</strong>.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 15-5 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 168" role="img" aria-label="Two bars for the year 2028. Bonds issued in 2026 count from January 1 to December 31, 12 of 12 months. Bonds issued on May 1, 2028 count from May 1 to December 31, 8 of 12 months.">
+<text class="b" x="10" y="48">Issued in 2026</text><text class="b" x="10" y="106">Issued May 1, 2028</text>
+<rect class="green" x="170" y="26" width="528" height="34" rx="3"/><text class="w m" x="434" y="48">12 of 12 months</text>
+<rect class="grey" x="170" y="84" width="176" height="34" rx="3"/><text class="m" x="258" y="106">no bonds yet</text>
+<rect class="green" x="346" y="84" width="352" height="34" rx="3"/><text class="w m" x="522" y="106">8 of 12 months</text>
+<path class="ax" d="M170 18 V126 M346 78 V126 M698 18 V126"/>
+<text class="s m" x="180" y="148">Jan. 1</text><text class="s m" x="346" y="148">May 1</text><text class="s m" x="686" y="148">Dec. 31</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 15-5. We pretend that the bonds were converted on this day. The green part counts.</figcaption></figure>
+<p>The same rule holds for convertible preferred stock, options, and warrants. (In our examples, all of them are still there at the end of the year. If holders really convert during the year, their new shares count in basic EPS from that day. Then diluted EPS pretends only for the months before.)</p>
+<h3 class="subsection-title">10.3 Always Two Effects</h3>
+<p>When you pretend that something was converted, there are always <em>two</em> sides. I call them the <strong>numerator effect</strong> and the <strong>denominator effect</strong>: what changes at the top, and what changes at the bottom.</p>
+<p>Start with convertible preferred stock. Write down the formula of basic EPS first. If the preferred stock had been converted on January 1, what would be different? There would be no preferred stock. So there would be no preferred dividend to subtract! This much we would save: the top goes up. And the holders would have new common shares: the bottom goes up too.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Convertible preferred stock</div>
+<p class="eq">Basic EPS = <span class="frac"><span>Net income − Preferred dividends</span><span>Common shares</span></span></p>
+<p class="eq">If converted = <span class="frac"><span>Net income − Preferred dividends <strong>+ Preferred dividends</strong></span><span>Common shares <strong>+ New common shares</strong></span></span></p>
+</div>
+<p>How much do you add back? Exactly what you subtracted for these preferred shares in basic EPS. If you subtracted nothing, you add back nothing.</p>
+<p>So if you add back a dividend, both the top and the bottom go up. Does EPS go up or down? You cannot see it at once. We need a test.</p>
+<h3 class="subsection-title">10.4 The Per Share Effect, and the Test</h3>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Per share effect of a security</div>
+<p class="eq"><span class="frac"><span>What changes at the top</span><span>What changes at the bottom</span></span></p>
+</div>
+<p>Calculate this fraction for each security, and compare it with basic EPS. (If there are discontinued operations, take the basic EPS of income from continuing operations. See Section 13.5.) Suppose that the income for common stock is $200,000, and there are 100,000 shares. Basic EPS is $2.00.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Two securities, each tested alone"><table class="data"><caption>Two securities, each tested alone</caption>
+<thead><tr><th scope="col">Security</th><th class="n" scope="col">Top</th><th class="n" scope="col">Bottom</th><th class="n" scope="col">Per share effect</th><th scope="col">EPS with it</th><th scope="col">Result</th></tr></thead><tbody>
+<tr><td>X</td><td class="n">+30,000</td><td class="n">+25,000</td><td class="n">$1.20</td><td>230,000 ÷ 125,000 = $1.84</td><td>Below $2.00: dilutive</td></tr>
+<tr><td>Y</td><td class="n">+75,000</td><td class="n">+25,000</td><td class="n">$3.00</td><td>275,000 ÷ 125,000 = $2.20</td><td>Above $2.00: antidilutive</td></tr>
+</tbody></table></div>
+<p>Why does this test work? Think about your average grade. Your average is 80. A new grade of 70 pulls it down. A new grade of 95 pulls it up. You do not have to calculate the new average to know the direction. EPS is an average too. A security with an effect <em>below</em> EPS pulls it down. A security with an effect <em>above</em> EPS pulls it up.</p>
+<p>Now we only need the top and the bottom for each kind of security. There are two methods. Convertibles need the <strong>if-converted method</strong>. Options and warrants need the <strong>treasury stock method</strong>.</p>
+
+<h2 class="section-title" id="sec-ifconv">11. The If-Converted Method</h2>
+<p>The name says it all. <em>What if</em> it is converted?</p>
+<h3 class="subsection-title">11.1 What Do You Really Save?</h3>
+<p>Take a convertible bond. If it had been converted on January 1, what would the company not have to pay? The interest. So the top goes up by the interest. But wait. There is one little detail: the tax.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="A company with a tax rate of 25%"><table class="data"><caption>A company with a tax rate of 25%</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">With the bonds</th><th class="n" scope="col">As if converted</th><th class="n" scope="col">Difference</th></tr></thead><tbody>
+<tr><td>Income before interest and tax</td><td class="n">2,000</td><td class="n">2,000</td><td class="n"></td></tr>
+<tr><td>Interest expense</td><td class="n">(500)</td><td class="n">0</td><td class="n">+500</td></tr>
+<tr><td>Income before tax</td><td class="n">1,500</td><td class="n">2,000</td><td class="n">+500</td></tr>
+<tr><td>Income tax, 25%</td><td class="n">(375)</td><td class="n">(500)</td><td class="n">−125</td></tr>
+<tr class="tot"><td>Net income</td><td class="n">1,125</td><td class="n">1,500</td><td class="n">+375</td></tr>
+</tbody></table></div>
+<p>You save 500 of interest. So you expect 500 more net income, right? But it is only 375! Why? Interest is an expense, and it lowers the tax. Without the interest, you lose this advantage, and you pay 125 more tax. So what you really save is the interest <em>after tax</em>: 500 × (1 − 25%) = 375.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Per share effect of a convertible bond</div>
+<p class="eq"><span class="frac"><span>Interest expense × (1 − Tax rate)</span><span>New common shares</span></span></p>
+</div>
+<p>Two small points. Our bonds are sold at face value and without issue costs, so the interest expense is simply face value × coupon rate. If there is a discount, a premium, or an issue cost, use the interest <em>expense</em> with the amortization, not the cash. And this formula is for bonds that are converted only into shares. If the company has to pay the principal in cash, the interest is not added back.</p>
+<h3 class="subsection-title">11.2 One Bond of 2026, One Bond of This Year</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Winterbourne Boats, 2028</div>
+<p>Winterbourne Boats has net income of <strong>$480,000</strong> and a weighted average of <strong>150,000</strong> common shares. There is no preferred stock. The tax rate is 25%. Basic EPS is 480,000 ÷ 150,000 = <strong>$3.20</strong>. Two issues of convertible bonds are outstanding. Both were sold at face value.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The two bond issues"><table class="data"><caption>The two bond issues</caption>
+<thead><tr><th scope="col">Fact</th><th scope="col">4% bonds</th><th scope="col">8% bonds</th></tr></thead><tbody>
+<tr><td>Total face value</td><td>$2,000,000</td><td>$1,500,000</td></tr>
+<tr><td>Issued</td><td>in 2026</td><td>on May 1, 2028</td></tr>
+<tr><td>Interest of a full year</td><td>$80,000</td><td>$120,000</td></tr>
+<tr><td>All bonds can be changed into</td><td>40,000 common shares</td><td>27,000 common shares</td></tr>
+</tbody></table></div>
+</div>
+<p>The 4% bonds were there all year. Their per share effect is easy. And the 8% bonds? They were issued on May 1. So eight months of interest at the top, and shares for eight months at the bottom.</p>
+<p class="eq">4% bonds: <span class="frac"><span>80,000 × (1 − 25%)</span><span>40,000</span></span> = <span class="frac"><span>60,000</span><span>40,000</span></span> = <strong>$1.50</strong></p>
+<p class="eq">8% bonds: <span class="frac"><span>120,000 × 8/12 × (1 − 25%)</span><span>27,000 × 8/12</span></span> = <span class="frac"><span>60,000</span><span>18,000</span></span> = <strong>$3.33</strong></p>
+<p>Compare them with basic EPS of $3.20. $1.50 is lower: dilutive. $3.33 is higher: antidilutive.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>Why do we write 8/12 at the top <em>and</em> at the bottom? They cancel each other! Yes, in this fraction they do. But suppose that these bonds were dilutive. Then you would add the 60,000 at the top of EPS and the 18,000 at the bottom, and there nothing cancels. If you forget the 8/12 now, you will get a wrong answer later. So write it from the start.</p>
+</div>
+<h3 class="subsection-title">11.3 Add, and Stop Before It Ticks Up</h3>
+<p>Start with basic EPS. Add the 4% bonds at the top and at the bottom.</p>
+<p class="eq">Diluted EPS = <span class="frac"><span>480,000 + 60,000</span><span>150,000 + 40,000</span></span> = <span class="frac"><span>540,000</span><span>190,000</span></span> = <strong>$2.84</strong></p>
+<p>What happens if you add the 8% bonds too? (540,000 + 60,000) ÷ (190,000 + 18,000) = 600,000 ÷ 208,000 = $2.88. Somebody could say: “This is fine. $2.88 is still lower than basic EPS of $3.20.” But it is <em>not</em> fine. It went up! Diluted EPS was $2.84, and the 8% bonds pull it up again. They are antidilutive, and the 4% bonds only hide it. So we stop at <strong>$2.84</strong>.</p>
+<p>This is the most important picture of the rest of this chapter. List the securities from the lowest per share effect to the highest. Add them one by one. EPS goes down, and down, and down. And just before it ticks up, you stop.</p>
+<div class="callout quick-check" id="qc-15-16" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 16</div>
+<p class="qc-q">On October 1, 2028, a company issues $800,000 of 6% convertible bonds at face value. All bonds together can be changed into 32,000 common shares. The tax rate is 25%. The bonds are dilutive. What do you add at the top and at the bottom for the diluted EPS of 2028?</p>
+<ul class="choices two">
+  <li><b>A.</b> Top 9,000, bottom 32,000</li>
+  <li class="correct"><b>B.</b> Top 9,000, bottom 8,000</li>
+  <li><b>C.</b> Top 12,000, bottom 8,000</li>
+  <li><b>D.</b> Top 36,000, bottom 32,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. Top 9,000, bottom 8,000.</b> Top: 48,000 × 3/12 × 75% = 9,000. Bottom: 32,000 × 3/12 = 8,000. The bonds existed for three months of 2028.</p>
+<ul class="why">
+  <li><b>A.</b> This uses 3/12 only at the top. The new shares would exist for only three months too.</li>
+  <li><b>C.</b> This forgets the tax: 48,000 × 3/12 = 12,000.</li>
+  <li><b>D.</b> This counts the whole year. But on January 1 there were no bonds to convert.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-15-17" data-min="3">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 17</div>
+<p class="qc-q">A company has net income of $360,000, no preferred stock, and 100,000 common shares outstanding all year. It also had $1,000,000 of 5% convertible bonds outstanding all year, sold at face value. They can be changed into 25,000 common shares. The tax rate is 20%. What is diluted EPS?</p>
+<ul class="choices two">
+  <li><b>A.</b> $2.88</li>
+  <li class="correct"><b>B.</b> $3.20</li>
+  <li><b>C.</b> $3.28</li>
+  <li><b>D.</b> $3.60</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. $3.20.</b> Interest after tax: 50,000 × 80% = 40,000. The effect is 40,000 ÷ 25,000 = $1.60, below basic EPS of $3.60. So diluted EPS is 400,000 ÷ 125,000 = $3.20.</p>
+<ul class="why">
+  <li><b>A.</b> This adds the shares but forgets the interest: 360,000 ÷ 125,000.</li>
+  <li><b>C.</b> This forgets the tax: 410,000 ÷ 125,000.</li>
+  <li><b>D.</b> This is basic EPS. The bonds are dilutive, so they have to go in.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">11.4 Which Conversion Rate?</h3>
+<p>Some contracts promise more shares to a holder who waits. For example: 20 shares for each bond if you convert now, 24 shares from 2031, and 30 shares from 2034. You calculate the diluted EPS of <strong>2028</strong>. Which number do you use?</p>
+<p>Use <strong>30</strong>. Diluted EPS takes the rate that is the best for the holder, because it brings the most dilution. But 2034 is far away! That does not matter. It is a “what if,” and it is a warning. The investors should see the largest number of shares that this contract can bring. (Here the holder only has to wait. If something else has to happen first, there are more rules, and we leave them out.)</p>
+<h3 class="subsection-title">11.5 Convertible Preferred Stock</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Cranmore Skis, 2028</div>
+<p>Cranmore Skis has net income of <strong>$940,000</strong> and <strong>200,000</strong> common shares outstanding all year. It also had 50,000 shares of 8% cumulative preferred stock, $20 par, outstanding all year. Each one can be changed into <strong>2</strong> common shares.</p>
+</div>
+<p>The preferred dividend of the year is 50,000 × $20 × 8% = 80,000. Is there a tax effect this time? No! A dividend is not an expense. It does not lower the tax. So you save the whole 80,000.</p>
+<p class="eq">Basic EPS = <span class="frac"><span>940,000 − 80,000</span><span>200,000</span></span> = <strong>$4.30</strong></p>
+<p class="eq">Per share effect = <span class="frac"><span>80,000</span><span>50,000 × 2</span></span> = <span class="frac"><span>80,000</span><span>100,000</span></span> = <strong>$0.80</strong></p>
+<p class="eq">Diluted EPS = <span class="frac"><span>940,000 − 80,000 + 80,000</span><span>200,000 + 100,000</span></span> = <span class="frac"><span>940,000</span><span>300,000</span></span> = <strong>$3.13</strong></p>
+<p>Look at the top of diluted EPS. −80,000 and +80,000 cancel, and only net income is left. That is why many books say: “For convertible preferred stock, do not subtract the preferred dividends.” The result is right, but the sentence confuses people. They leave out the −80,000, and then they still add the 80,000: 1,020,000 ÷ 300,000 = $3.40. Wrong! So stay with the basics. Write down basic EPS with its −80,000, no matter what. Then add the effects. Do not cancel anything in your head.</p>
+
+<h2 class="section-title" id="sec-tsm">12. Options, Warrants, and Contingent Shares</h2>
+<h3 class="subsection-title">12.1 The Treasury Stock Method</h3>
+<p>Now the options. What do you save at the top when the holders use their options? Is there any interest or any dividend? No. So for options like ours, the numerator effect is <strong>zero</strong>. Only the bottom changes. But by how many shares?</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Idlewood Pens, 2028</div>
+<p>Idlewood Pens has <strong>8,000</strong> stock options outstanding all year. The strike price is <strong>$24</strong>. The average market price of the stock in 2028 is <strong>$40</strong>. Net income is $156,000, there is no preferred stock, and 60,000 common shares were outstanding all year.</p>
+</div>
+<p>You might say 8,000. But think. When the holders use their options, they do not get the shares for free. They <em>pay</em>: 8,000 × $24 = $192,000. The company has this cash now. What can it do with it? Let us pretend that it goes to the market and buys back its own stock. How many shares can it buy? The market price is $40, so 192,000 ÷ 40 = 4,800 shares. These shares become treasury stock. That is where the name of the method comes from.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 15-6 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 176" role="img" aria-label="A bar of 8,000 shares issued to the option holders, with cash of 192,000 dollars coming in. Below it, 4,800 shares are bought back with the same cash at 40 dollars, and 3,200 incremental shares are left.">
+<text class="b" x="10" y="40">1. Issue</text><text class="s" x="10" y="58">$24 per share comes in</text>
+<rect class="blue" x="200" y="24" width="500" height="36" rx="3"/><text class="w m" x="450" y="47">8,000 shares, cash in $192,000</text>
+<text class="b" x="10" y="98">2. Buy back</text><text class="s" x="10" y="116">$40 per share goes out</text>
+<rect class="grey" x="200" y="82" width="300" height="36" rx="3"/><text class="m" x="350" y="105">4,800 shares, cash out $192,000</text>
+<rect class="orange" x="500" y="82" width="200" height="36" rx="3"/><text class="b m" x="600" y="105">3,200 are left</text>
+<path class="hair" d="M500 60 V82 M700 60 V82"/>
+<text class="b" x="10" y="156">3. Incremental shares</text><text class="b m" x="600" y="156">8,000 − 4,800 = 3,200</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 15-6. The treasury stock method for Idlewood Pens</figcaption></figure>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Incremental shares</strong> – The shares issued to the option holders minus the shares that the company could buy back with their cash. This is the denominator effect of options and warrants.</p>
+</div>
+<p>Be careful. If somebody asks you for the incremental shares, the answer is not 8,000, and it is not 4,800. It is the <em>difference</em>, <strong>3,200</strong>.</p>
+<h3 class="subsection-title">12.2 Shares for Nothing</h3>
+<p>Look at what happened to the accounting equation.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="What happens to Idlewood?"><table class="data"><caption>What happens to Idlewood?</caption>
+<thead><tr><th scope="col">Step</th><th class="n" scope="col">Assets</th><th class="n" scope="col">Stockholders’ equity</th><th class="n" scope="col">Common shares</th></tr></thead><tbody>
+<tr><td>The holders pay $24 for each share</td><td class="n">+192,000</td><td class="n">+192,000</td><td class="n">+8,000</td></tr>
+<tr><td>The company buys shares back at $40</td><td class="n">−192,000</td><td class="n">−192,000</td><td class="n">−4,800</td></tr>
+<tr class="tot"><td>Together</td><td class="n">0</td><td class="n">0</td><td class="n">+3,200</td></tr>
+</tbody></table></div>
+<p>In dollars, it looks as if nothing ever happened. But look at the number of shares. It is as if Idlewood issued 3,200 shares for nothing! How is this possible? Because the holders pay $24 for something that costs $40. This is the real dilution.</p>
+<p>And if the strike price is <em>not</em> below the average market price? Then the cash would buy back all the new shares, or even more. There is nothing to add, so leave these options out.</p>
+<div class="tryit" id="try-tsm">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: The price of the stock and the dilution</div>
+<p>Idlewood has 8,000 options with a strike price of $24, so $192,000 would come in. Change the average market price of the stock. What happens to the incremental shares and to diluted EPS?</p>
+<div class="ctl"><label for="ts-p">Average market price</label><input type="range" id="ts-p" min="16" max="64" step="1" value="40"><output id="ts-o" for="ts-p">$40</output></div>
+<div class="hbar" aria-hidden="true"><span class="grey" id="ts-b1" style="width:60%"></span><span class="orange" id="ts-b2" style="width:40%"></span></div>
+<div class="legend"><span><i class="grey"></i>bought back (of the 8,000 new shares)</span><span><i class="orange"></i>incremental shares</span></div>
+<table><thead><tr><th scope="col" class="n">Shares that the cash can buy</th><th scope="col" class="n">Incremental shares</th><th scope="col" class="n">Basic EPS</th><th scope="col" class="n">Diluted EPS</th></tr></thead>
+<tbody><tr><td class="n" id="ts-k">4,800</td><td class="n" id="ts-i">3,200</td><td class="n">$2.60</td><td class="n" id="ts-d">$2.47</td></tr></tbody></table>
+<p class="say" id="ts-s" aria-live="polite">The holders pay $24 for a share that costs $40.</p>
+</div>
+<h3 class="subsection-title">12.3 Diluted EPS with Options</h3>
+<p>Idlewood’s basic EPS is 156,000 ÷ 60,000 = $2.60. The per share effect of the options is 0 ÷ 3,200 = $0. So if EPS from continuing operations is positive, options like these are dilutive. And nothing in our lists is lower than zero, so they come first.</p>
+<p class="eq">Diluted EPS = <span class="frac"><span>156,000 + 0</span><span>60,000 + 3,200</span></span> = <span class="frac"><span>156,000</span><span>63,200</span></span> = <strong>$2.47</strong></p>
+<p>(Two details. We assume that the average market price is the same in each quarter of the year. And what about employees who only have to stay until their options or shares are vested? If these awards bring no dividends before that day, they count from the grant date, with the same method. But then the cash of step 1 also includes the average compensation cost that is not recognized yet. Our examples have none.)</p>
+<div class="callout quick-check" id="qc-15-18" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 18</div>
+<p class="qc-q">A company has 15,000 stock options outstanding all year. The strike price is $28, and the average market price of the stock is $35. How many incremental shares does the treasury stock method give?</p>
+<ul class="choices two">
+  <li class="correct"><b>A.</b> 3,000</li>
+  <li><b>B.</b> 3,750</li>
+  <li><b>C.</b> 12,000</li>
+  <li><b>D.</b> 15,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. 3,000.</b> Cash: 15,000 × $28 = 420,000. Shares bought back: 420,000 ÷ 35 = 12,000. Incremental shares: 15,000 − 12,000 = 3,000.</p>
+<ul class="why">
+  <li><b>B.</b> This divides the gain of the holders, 15,000 × $7, by the strike price. Shares are bought back at the market price.</li>
+  <li><b>C.</b> This is the number of shares bought back. The answer is the difference.</li>
+  <li><b>D.</b> This forgets the cash that comes in.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">12.4 Shares That Depend on a Condition</h3>
+<p>Sometimes a company promises shares, but only if something happens. These are <strong>contingent shares</strong>. You often find them when one company buys another.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Lowick Travel buys Dunster Tours</div>
+<p>On January 1, 2028, Lowick Travel buys Dunster Tours. It pays a price now. And it promises <strong>15,000</strong> more Lowick shares to the old owners if Dunster earns at least <strong>$300,000</strong> in <strong>2029</strong>. In 2028, Dunster earns $340,000. (Its earnings were high enough at the end of every quarter.)</p>
+</div>
+<p>Do the 15,000 shares count in Lowick’s EPS of 2028?</p>
+<ul>
+  <li><strong>Basic EPS: no.</strong> The condition is about 2029. The income can still fall. Basic EPS counts such shares only from the day on which all conditions are met.</li>
+  <li><strong>Diluted EPS: yes, if they are dilutive.</strong> Here we ask one question: what if nothing changes? If Dunster earns $340,000 again in 2029, this is enough for the $300,000. So add 15,000 at the bottom and 0 at the top.</li>
+</ul>
+<p>Look at the question again. It is <em>not</em> “Do you think that they will make it?” Nobody has to guess the future. We only take the income of this year and hold it constant. (A company asks this in every quarter. If the answer is yes in only some quarters, the shares are weighted for these quarters.)</p>
+<p>(And if only time has to pass, and nothing else? Then it is certain that the shares will be issued, and they count in basic EPS at once. We take promised shares that are classified as equity.)</p>
+<div class="callout quick-check" id="qc-15-19" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 19</div>
+<p class="qc-q">On January 1, 2028, a company buys another business and promises its old owners 10,000 more shares if the business earns at least $500,000 in 2029. In 2028 it earns $420,000. (Its earnings were not high enough at the end of any quarter.) The managers are sure that it will earn $600,000 in 2029. Do the 10,000 shares count in the EPS of 2028?</p>
+<ul class="choices">
+  <li><b>A.</b> Yes, in basic and diluted EPS, because the managers are sure.</li>
+  <li><b>B.</b> Only in basic EPS.</li>
+  <li><b>C.</b> Only in diluted EPS, because it is likely that the shares will be issued.</li>
+  <li class="correct"><b>D.</b> No, neither in basic nor in diluted EPS.</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. No, neither in basic nor in diluted EPS.</b> The condition is not met yet, so they are not in basic EPS. And if the income stayed at $420,000, it would not be enough, so they are not in diluted EPS.</p>
+<ul class="why">
+  <li><b>A.</b> What the managers expect does not count. Basic EPS waits until all conditions are met.</li>
+  <li><b>B.</b> This treats the shares as if they were earned already. But the condition is still open, so basic EPS cannot count them.</li>
+  <li><b>C.</b> The question is not what is likely. Hold the income of this year constant: 420,000 is less than 500,000.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-steps">13. Diluted EPS Step by Step</h2>
+<h3 class="subsection-title">13.1 One Company, Four Securities</h3>
+<p>Now everything comes together. You know all the pieces already. But you need a good order, and you have to show each step.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Ravensworth Instruments, 2028</div>
+<p>Net income is <strong>$1,828,000</strong>, and the tax rate is 25%. <strong>400,000</strong> common shares were outstanding all year.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="What can become common stock?"><table class="data"><caption>What can become common stock?</caption>
+<thead><tr><th scope="col">Security</th><th scope="col">Facts</th></tr></thead><tbody>
+<tr><td>9% notes payable, $1,000,000</td><td>Not convertible</td></tr>
+<tr><td>5% convertible bonds, $2,000,000</td><td>Issued in 2027 at face value. Each $1,000 bond can be changed into 30 common shares</td></tr>
+<tr><td>8% convertible bonds, $2,000,000</td><td>Issued in 2027 at face value. Each $1,000 bond can be changed into 25 common shares</td></tr>
+<tr><td>7.6% cumulative convertible preferred stock, $100 par</td><td>50,000 shares authorized, 30,000 shares outstanding all year. Each share can be changed into 2 common shares. No dividend was declared in 2028</td></tr>
+<tr><td>Stock options for 40,000 shares</td><td>From the notes: strike price $30, average market price in 2028 $48, outstanding all year</td></tr>
+</tbody></table></div>
+</div>
+<p>How many securities do we have to test? Four. The 9% notes cannot be converted, so they are out. And do not forget the options. You find them in the notes, not in the list of the bonds.</p>
+<p><strong>Step 1: basic EPS.</strong> The preferred stock is cumulative. So subtract the dividend of 2028, even if nobody declared it. How many shares? The 30,000 <em>outstanding</em> shares. The 50,000 authorized shares mean nothing here. 30,000 × $100 × 7.6% = 228,000.</p>
+<p class="eq">Basic EPS = <span class="frac"><span>1,828,000 − 228,000</span><span>400,000</span></span> = <span class="frac"><span>1,600,000</span><span>400,000</span></span> = <strong>$4.00</strong></p>
+<h3 class="subsection-title">13.2 Find the Four Effects, and Line Them Up</h3>
+<p><strong>Step 2: the per share effect of each security.</strong></p>
+<ul>
+  <li><strong>Options.</strong> Cash: 40,000 × $30 = 1,200,000. Shares bought back: 1,200,000 ÷ 48 = 25,000. Incremental shares: 15,000. The effect is 0 ÷ 15,000 = <strong>$0</strong>.</li>
+  <li><strong>5% bonds.</strong> Interest after tax: 2,000,000 × 5% × 75% = 75,000. Now the shares. The contract says 30 shares <em>for each bond</em>. So first count the bonds: 2,000,000 ÷ 1,000 = 2,000 bonds. 2,000 × 30 = 60,000 shares. The effect is 75,000 ÷ 60,000 = <strong>$1.25</strong>.</li>
+  <li><strong>8% bonds.</strong> 2,000,000 × 8% × 75% = 120,000, and 2,000 × 25 = 50,000 shares. The effect is <strong>$2.40</strong>.</li>
+  <li><strong>Preferred stock.</strong> The whole dividend, without tax: 228,000. And 30,000 × 2 = 60,000 shares. The effect is <strong>$3.80</strong>.</li>
+</ul>
+<p><strong>Step 3: put them in order, from the lowest effect to the highest.</strong></p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Ravensworth’s list"><table class="data"><caption>Ravensworth’s list</caption>
+<thead><tr><th class="n" scope="col">Order</th><th scope="col">Security</th><th class="n" scope="col">Top</th><th class="n" scope="col">Bottom</th><th class="n" scope="col">Per share effect</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>Options</td><td class="n">0</td><td class="n">15,000</td><td class="n">$0</td></tr>
+<tr><td class="n">2</td><td>5% bonds</td><td class="n">75,000</td><td class="n">60,000</td><td class="n">$1.25</td></tr>
+<tr><td class="n">3</td><td>8% bonds</td><td class="n">120,000</td><td class="n">50,000</td><td class="n">$2.40</td></tr>
+<tr><td class="n">4</td><td>7.6% preferred stock</td><td class="n">228,000</td><td class="n">60,000</td><td class="n">$3.80</td></tr>
+</tbody></table></div>
+<p>The order has nothing to do with the kind of security. It is not “bonds before preferred stock.” Only the number in the last column decides. And if an effect is already higher than basic EPS from continuing operations, that security is out at once.</p>
+<h3 class="subsection-title">13.3 Add Them One by One</h3>
+<p><strong>Step 4: add them one by one.</strong> Keep everything from the step before. Before each step, ask one question: <em>is the next effect lower than the EPS that I have so far?</em> Yes: add it. No: stop. (Compare the numbers before you round them.)</p>
+<p>Do you subtract the $1.25 from EPS? No! The $1.25 only tells you <em>whether</em> the 5% bonds go in. If yes, add the 75,000 at the top and the 60,000 at the bottom, and divide again.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Step by step"><table class="data"><caption>Step by step</caption>
+<thead><tr><th scope="col">Next security</th><th scope="col">Its effect and the EPS so far</th><th scope="col">Add it?</th><th class="n" scope="col">Top</th><th class="n" scope="col">Bottom</th><th class="n" scope="col">New EPS</th></tr></thead><tbody>
+<tr><td>Basic EPS</td><td></td><td></td><td class="n">1,600,000</td><td class="n">400,000</td><td class="n">$4.00</td></tr>
+<tr><td>Options</td><td>0 is lower than 4.00</td><td>Yes</td><td class="n">1,600,000</td><td class="n">415,000</td><td class="n">$3.86</td></tr>
+<tr><td>5% bonds</td><td>1.25 is lower than 3.86</td><td>Yes</td><td class="n">1,675,000</td><td class="n">475,000</td><td class="n">$3.53</td></tr>
+<tr class="hi"><td>8% bonds</td><td>2.40 is lower than 3.53</td><td>Yes</td><td class="n">1,795,000</td><td class="n">525,000</td><td class="n">$3.42</td></tr>
+<tr><td>7.6% preferred stock</td><td>3.80 is higher than 3.42</td><td><strong>No: stop</strong></td><td class="n">2,023,000</td><td class="n">585,000</td><td class="n">$3.46</td></tr>
+</tbody></table></div>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 15-7 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 250" role="img" aria-label="Five points. Basic EPS 4.00, with the options 3.86, with the 5 percent bonds 3.53, with the 8 percent bonds 3.42, with the preferred stock 3.46. The lowest point is 3.42.">
+<path class="ax" d="M40 206 H700"/>
+<path class="lblue" d="M90 50 L230 78 L370 144 L510 166"/><path class="lorange" d="M510 166 L650 158" stroke-dasharray="7 5"/>
+<circle class="navy" cx="90" cy="50" r="6"/><circle class="blue" cx="230" cy="78" r="6"/><circle class="blue" cx="370" cy="144" r="6"/><circle class="green" cx="510" cy="166" r="8"/><circle class="orange" cx="650" cy="158" r="6"/>
+<text class="b m" x="90" y="34">$4.00</text><text class="b m" x="230" y="62">$3.86</text><text class="b m" x="370" y="128">$3.53</text><text class="b m" x="510" y="148">$3.42</text><text class="b m" x="650" y="140">$3.46</text>
+<text class="s m" x="510" y="196">stop here</text>
+<text class="s m" x="90" y="224">basic EPS</text><text class="s m" x="230" y="224">+ options</text><text class="s m" x="370" y="224">+ 5% bonds</text><text class="s m" x="510" y="224">+ 8% bonds</text><text class="s m" x="650" y="224">+ preferred</text>
+<text class="b m" x="510" y="243">diluted EPS</text><text class="s m" x="650" y="243">up again: out</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 15-7. Ravensworth’s EPS after each step. Diluted EPS is the lowest point.</figcaption></figure>
+<p>Diluted EPS is 1,795,000 ÷ 525,000 = <strong>$3.42</strong>. The last line of the table is only there to show you how it ticks up. Ravensworth does not report it.</p>
+<h3 class="subsection-title">13.4 Compare with the EPS So Far</h3>
+<p>Look at the preferred stock one more time. Its effect is $3.80. Basic EPS is $4.00. So at first it looked dilutive! If you test each security only against basic EPS, you put all four in, and you get $3.46. That is the mistake. After three steps, EPS is not at $4.00 any more. It is at $3.42, and $3.80 is higher than that. So compare with the <strong>EPS so far</strong>, not with basic EPS.</p>
+<p>And when you hear the first “no,” you are finished. The list is in order, so nothing that comes later can bring EPS down.</p>
+<div class="tryit" id="try-combo">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Find the lowest EPS</div>
+<p>Put in the securities of Ravensworth or take them out, in any order. Diluted EPS is the lowest number that you can find.</p>
+<div class="ctl" role="group" aria-label="Securities">
+<label><input type="checkbox" id="cb-1"> Options (0 ÷ 15,000)</label>
+<label><input type="checkbox" id="cb-2"> 5% bonds (75,000 ÷ 60,000)</label>
+<label><input type="checkbox" id="cb-3"> 8% bonds (120,000 ÷ 50,000)</label>
+<label><input type="checkbox" id="cb-4"> Preferred stock (228,000 ÷ 60,000)</label>
+</div>
+<table><thead><tr><th scope="col" class="n">Top</th><th scope="col" class="n">Bottom</th><th scope="col" class="n">EPS</th></tr></thead>
+<tbody><tr><td class="n" id="cb-n">1,600,000</td><td class="n" id="cb-d">400,000</td><td class="n" id="cb-e">$4.00</td></tr></tbody></table>
+<p class="say" id="cb-s" aria-live="polite">This is basic EPS.</p>
+</div>
+<p>Please write down all the steps in your own work, not only the last number. The process is important. Only then can a reader see why a security is in or out.</p>
+<div class="callout quick-check" id="qc-15-20" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 20</div>
+<p class="qc-q">A company without discontinued operations has basic EPS of $5.00. After its options and one bond issue, EPS is $4.20. Two securities are left: convertible preferred stock with a per share effect of $4.50, and the 7% convertible bonds with an effect of $3.90. Which of these two go into diluted EPS?</p>
+<ul class="choices">
+  <li class="correct"><b>A.</b> Only the 7% bonds</li>
+  <li><b>B.</b> Only the preferred stock</li>
+  <li><b>C.</b> Both, because both effects are lower than $5.00</li>
+  <li><b>D.</b> Neither of them</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. Only the 7% bonds.</b> The lowest effect comes first: 3.90 is lower than 4.20, so add the bonds. Now EPS is below 4.20, and 4.50 is higher. Stop.</p>
+<ul class="why">
+  <li><b>B.</b> This takes the higher effect first. Start with 3.90: it pulls 4.20 down. The 4.50 of the preferred stock would pull EPS up.</li>
+  <li><b>C.</b> Compare with the EPS so far, not with basic EPS. 4.50 is lower than 5.00, but higher than 4.20.</li>
+  <li><b>D.</b> The bonds are still dilutive: 3.90 is lower than 4.20.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">13.5 What Appears on the Income Statement?</h3>
+<p>Both numbers stand at the end of the income statement, and they are equally visible. Ravensworth shows net income of $1,828,000, basic EPS of $4.00, and diluted EPS of $3.42. Net income itself does not change. Nobody converted anything. The notes also tell about the preferred stock that we left out, because it could dilute EPS in a later year.</p>
+<p>What if there are no dilutive securities, or all of them are antidilutive? Then diluted EPS is equal to basic EPS, and one line with the name “basic and diluted” is enough.</p>
+<p>And if there are discontinued operations? Then each line has a basic and a diluted number. (The EPS of the discontinued operations may stand in the notes instead.) Go back to Trelawn Foods of Section 8. Suppose that its options bring 8,000 incremental shares.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Trelawn’s earnings per share, basic and diluted"><table class="data"><caption>Trelawn’s earnings per share, basic and diluted</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">For common stock</th><th class="n" scope="col">Basic: ÷ 200,000</th><th class="n" scope="col">Diluted: ÷ 208,000</th></tr></thead><tbody>
+<tr><td>Income from continuing operations</td><td class="n">780,000</td><td class="n">$3.90</td><td class="n">$3.75</td></tr>
+<tr><td>Loss from discontinued operations, net of tax</td><td class="n">(150,000)</td><td class="n">(0.75)</td><td class="n">(0.72)</td></tr>
+<tr class="tot"><td>Net income</td><td class="n">630,000</td><td class="n">$3.15</td><td class="n">$3.03</td></tr>
+</tbody></table></div>
+<p>Only one line decides which securities are dilutive: <strong>income from continuing operations</strong>, after the preferred dividends. Then the same number of shares is used in all three lines. You can see that the loss per share in the middle became smaller, from 0.75 to 0.72. That does not matter. And what if this first line is a <em>loss</em>? Then securities like ours stay out of all lines, even if net income is positive. And if the first line is positive, but net income is a loss? Then the dilutive ones are in, in all lines.</p>
+<div class="callout quick-check" id="qc-15-21" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 21</div>
+<p class="qc-q">A company without preferred stock has a loss from continuing operations of $300,000, a gain from discontinued operations of $500,000 (net of tax), and net income of $200,000. 100,000 common shares were outstanding all year. Its options would bring 25,000 incremental shares. What is <em>diluted</em> EPS in the line “net income”?</p>
+<ul class="choices two">
+  <li><b>A.</b> −$3.00</li>
+  <li><b>B.</b> $1.60</li>
+  <li class="correct"><b>C.</b> $2.00</li>
+  <li><b>D.</b> $5.00</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $2.00.</b> Continuing operations show a loss, so the options stay out of all lines. 200,000 ÷ 100,000 = $2.00, the same as basic EPS.</p>
+<ul class="why">
+  <li><b>A.</b> This is the line for continuing operations: −300,000 ÷ 100,000.</li>
+  <li><b>B.</b> This adds the 25,000 shares because net income is positive. But net income does not decide. Continuing operations do.</li>
+  <li><b>D.</b> This is the line for discontinued operations: 500,000 ÷ 100,000.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">13.6 Everything in One Table</h3>
+<div class="tscroll" tabindex="0" role="region" aria-label="What do we add, and where?"><table class="data"><caption>What do we add, and where?</caption>
+<thead><tr><th scope="col">Security</th><th scope="col">Method</th><th scope="col">At the top</th><th scope="col">At the bottom</th></tr></thead><tbody>
+<tr><td>Convertible bonds (converted only into shares)</td><td>If-converted</td><td>+ Interest expense × (1 − tax rate)</td><td>+ New common shares</td></tr>
+<tr><td>Convertible preferred stock</td><td>If-converted</td><td>+ The preferred dividend that you subtracted</td><td>+ New common shares</td></tr>
+<tr><td>Options and warrants like ours (equity)</td><td>Treasury stock</td><td>0</td><td>+ Incremental shares</td></tr>
+<tr><td>Contingent shares</td><td>What if nothing changes?</td><td>0</td><td>+ The shares that pass the test and are not in basic EPS yet</td></tr>
+</tbody></table></div>
+<p>From which day? January 1, or the day of the issue or of the agreement, whichever is later, with the same fraction of the year at the top and at the bottom. In which order? From the lowest per share effect to the highest. And where do you stop? When the next effect is not lower than the EPS so far.</p>
+
+<h2 class="section-title" id="sec-practice">14. Practice Problems in the Lecture Slides</h2>
+<p>The lecture slides of the course contain more practice questions, and longer problems with full solutions on these topics:</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Longer problems"><table class="data"><caption>Longer problems</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Where</th></tr></thead><tbody>
+<tr><td>Bonds with a discount are converted</td><td>Lecture 14, slide 36</td></tr>
+<tr><td>Convertible preferred stock, from the issue to the conversion</td><td>Lecture 14, slide 38</td></tr>
+<tr><td>Restricted stock, options, and units in one company</td><td>Lecture 15, slide 39</td></tr>
+<tr><td>An option plan from the first day to the last</td><td>Lecture 17, slide 35</td></tr>
+<tr><td>Two convertible bonds, one issued during the year</td><td>Lecture 16, slide 12</td></tr>
+<tr><td>Diluted EPS with four securities</td><td>Lecture 17, slide 4</td></tr>
+<tr><td>Weighted average with a split, then basic and diluted EPS</td><td>Lecture 17, slide 27</td></tr>
+<tr><td>Diluted EPS in a schedule, with options, preferred stock, and bonds</td><td>Lecture 17, slide 31</td></tr>
+</tbody></table></div>
+<div class="chapter-summary">
+<h2>Chapter Summary</h2>
+<ul>
+<li><strong>Dilution:</strong> convertible bonds, convertible preferred stock, options, and warrants can become common stock. If the income for the common stockholders is positive and stays the same, more shares mean a lower EPS.</li>
+<li><strong>Convertible bonds</strong> are normally recorded like any other bond. The right to convert makes the price higher and the interest cost lower, but it gets no account of its own.</li>
+<li><strong>Conversion, book value method:</strong> take out all accounts of the bond or of the preferred stock, credit Common Stock at par, and plug paid-in capital in excess of par. There is no gain or loss, and the market price does not matter. A <strong>sweetener</strong> for the bondholders is an expense, if the conditions of Section 2.5 are met.</li>
+<li><strong>Detachable warrants</strong> that are equity get their own paid-in capital account. Divide the cash in the proportion of the two fair values. In this book, use the incremental method if only one value can be determined. Bonds Payable stays at face value.</li>
+<li><strong>Fair value of an option = intrinsic value + time value.</strong> The strike price is what you pay for the share, not for the option.</li>
+<li><strong>Stock options for employees:</strong> measure the fair value on the grant date, and spread it over the service period. At the exercise, cash and the paid-in capital of the options become common stock. Expired: the expense stays, and only the name changes. Forfeited: reverse the expense.</li>
+<li><strong>Restricted stock award:</strong> shares and Unearned Compensation (contra equity) on the grant date. <strong>Restricted stock units:</strong> no entry on the grant date. A <strong>stock-purchase plan</strong> brings no expense only if all three conditions hold.</li>
+<li><strong>Basic EPS = (net income − preferred dividends) ÷ weighted-average common shares.</strong> Cumulative preferred stock: one dividend for each year, declared or not. Noncumulative: only what was declared. The preferred dividends come off in income from continuing operations.</li>
+<li><strong>Weighted average:</strong> start with the shares of January 1, and add or subtract each change × the months to the end of the year ÷ 12. At a split or a stock dividend, multiply everything before it.</li>
+<li><strong>Diluted EPS</strong> pretends that the dilutive securities were common stock from January 1, or from the day of the issue or of the agreement, whichever is later.</li>
+<li><strong>Per share effect</strong> = what changes at the top ÷ what changes at the bottom. Below EPS: dilutive. Above EPS: antidilutive.</li>
+<li><strong>If-converted method:</strong> bonds that are converted only into shares add the interest after tax. Preferred stock adds back the dividend that was subtracted. <strong>Treasury stock method:</strong> our options add nothing at the top and the incremental shares at the bottom.</li>
+<li><strong>The order:</strong> from the lowest effect to the highest, one by one. Compare each effect with the EPS so far, and stop when the next one is not lower. If there are discontinued operations, EPS from continuing operations decides.</li>
+</ul>
+</div>
+
+<div class="glossary">
+<h2>Key Terms</h2>
+<dl>
+<dt>Antidilutive</dt><dd>Makes EPS go up. Antidilutive securities are left out of diluted EPS.</dd>
+<dt>Basic EPS</dt><dd>(Net income − preferred dividends) ÷ weighted-average number of common shares outstanding.</dd>
+<dt>Book value method</dt><dd>At a conversion, common stock comes in at the book value of the old security, without a gain or a loss.</dd>
+<dt>Call option, put option</dt><dd>The right to buy a share, or to sell a share, at the strike price.</dd>
+<dt>Compensatory plan</dt><dd>A stock plan that is a part of the pay and brings a compensation expense.</dd>
+<dt>Complex capital structure</dt><dd>The company has securities that can dilute EPS, so it reports basic and diluted EPS.</dd>
+<dt>Contingent shares</dt><dd>Shares that are promised under a condition.</dd>
+<dt>Convertible bond, convertible preferred stock</dt><dd>A bond or a preferred share that the holder may change into common stock.</dd>
+<dt>Detachable warrant</dt><dd>A warrant that can be sold without the bond.</dd>
+<dt>Diluted EPS</dt><dd>EPS as if the dilutive securities had been common stock already.</dd>
+<dt>Dilutive</dt><dd>Makes EPS go down.</dd>
+<dt>Expired, forfeited</dt><dd>An expired option was earned but not used, and the expense stays. A forfeited option was not earned, and its expense is reversed.</dd>
+<dt>Grant date</dt><dd>The day on which the options or the restricted stock are approved and given, and both sides know the terms. The fair value on this day decides the expense.</dd>
+<dt>If-converted method</dt><dd>For diluted EPS, pretend that convertible securities were converted.</dd>
+<dt>Income applicable to common stockholders (IAC)</dt><dd>Net income − preferred dividends.</dd>
+<dt>Incremental shares</dt><dd>The shares issued to the option holders minus the shares that the company could buy back with their cash.</dd>
+<dt>Induced conversion (sweetener)</dt><dd>For a limited time, the company pays something extra so that the bondholders convert. If the conditions are met, the fair value of the extra is an expense.</dd>
+<dt>Intrinsic value</dt><dd>For a call option: market price of the share − strike price, but never below zero.</dd>
+<dt>Per share effect</dt><dd>What a security changes at the top of EPS ÷ what it changes at the bottom.</dd>
+<dt>Restricted stock award</dt><dd>Shares that an employee receives now, but loses if the service period is not finished.</dd>
+<dt>Restricted stock unit (RSU)</dt><dd>A promise to issue shares when the employee has vested.</dd>
+<dt>Service period, vested</dt><dd>The time that the employee has to work for the options or shares. After it they are vested: they belong to the employee.</dd>
+<dt>Stock option</dt><dd>Here: the right of an employee to buy shares of the company at a fixed price.</dd>
+<dt>Strike price (exercise price)</dt><dd>The fixed price that the holder of an option or a warrant pays for the share.</dd>
+<dt>Time value</dt><dd>The fair value of an option minus its intrinsic value.</dd>
+<dt>Treasury stock method</dt><dd>For diluted EPS, pretend that the company uses the cash of the option holders to buy back shares at the average market price.</dd>
+<dt>Unearned Compensation</dt><dd>A contra equity account for restricted stock that the employee has not earned yet.</dd>
+<dt>Warrant</dt><dd>A right to buy the stock of the company at a fixed price during a specified period.</dd>
+<dt>Weighted-average number of shares</dt><dd>The average number of shares outstanding, weighted with the time.</dd>
+</dl>
+</div>
+<script>
+(function () {
+  'use strict';
+  function $(id) { return document.getElementById(id); }
+  function put(id, text) { $(id).textContent = text; }
+  function n0(x) { return Math.round(x).toLocaleString('en-US'); }
+  function n2(x) { return (Math.round(x * 100 + 1e-6) / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function sign(x) { return x > 0 ? '+' + n0(x) : x < 0 ? '−' + n0(-x) : '0'; }
+  function on(ids, f) { ids.forEach(function (id) { $(id).addEventListener('input', f); $(id).addEventListener('change', f); }); f(); }
+  var MONTH = ['', 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+  /* 1. an option that can be used only right now, strike price 25 */
+  on(['op-m', 'op-p'], function () {
+    var m = +$('op-m').value, p = +$('op-p').value, worth = Math.max(m - 25, 0), use = m > 25, left = worth - p;
+    put('op-mo', '$' + m); put('op-po', '$' + p);
+    put('op-a', sign(-p)); put('op-b', use ? '−25' : '–'); put('op-c', use ? '+' + m : '–'); put('op-d', sign(left));
+    put('op-s', m === 25 ? 'The share costs exactly the strike price. Using the option brings you nothing, so you lose the $' + p + ' that you paid for it.' :
+      !use ? 'Nobody pays $25 for a share that costs $' + m + '. You do not use the option, and you lose the $' + p + ' that you paid for it.' :
+      left > 0 ? 'A good deal: the option is worth $' + worth + ' right now, and you pay only $' + p + '.' :
+      left === 0 ? 'It does not matter if you buy it or not. $' + worth + ' is exactly what the option is worth right now.' :
+      'Do not buy it. The option is worth only $' + worth + ' right now, and somebody asks $' + p + ' for it.');
+  });
+
+  /* 2. 40,000 shares on January 1; 12,000 issued on the 1st of a month; a 2-for-1 split on the 15th of a month */
+  on(['sp-i', 'sp-s'], function () {
+    var i = +$('sp-i').value, s = +$('sp-s').value, k = 13 - i, add = 1000 * k, after = s >= i;
+    put('sp-io', MONTH[i]); put('sp-so', MONTH[s]);
+    put('sp-c', after ? '(40,000 + 12,000 × ' + k + '/12) × 2' : '40,000 × 2 + 12,000 × ' + k + '/12');
+    put('sp-w', n0(after ? (40000 + add) * 2 : 80000 + add)); put('sp-e', after ? '104,000' : '92,000');
+    put('sp-t', after ? 'The 12,000 shares come before the split, so they are doubled too. As long as the split comes after the issue, its date does not matter.' :
+      'The 12,000 shares come after the split. They are new shares already, so do not multiply them. As long as the split comes before the issue, its date does not matter.');
+  });
+
+  /* 3. treasury stock method: 8,000 options at 24; income 156,000; 60,000 shares */
+  on(['ts-p'], function () {
+    var p = +$('ts-p').value, back = 192000 / p, inc = p > 24 ? 8000 - back : 0, eps = 156000 / (60000 + inc), part = Math.min(back / 80, 100);
+    put('ts-o', '$' + p); put('ts-k', n0(back)); put('ts-i', p > 24 ? n0(inc) : 'none'); put('ts-d', '$' + n2(eps));
+    $('ts-b1').style.width = part + '%'; $('ts-b2').style.width = (100 - part) + '%';
+    put('ts-s', p < 24 ? 'The strike price is above the market price. The cash could buy back more shares than were issued. Leave the options out: diluted EPS is equal to basic EPS.' :
+      p === 24 ? 'The strike price is equal to the market price. The cash buys back all 8,000 shares, and nothing is left to add.' :
+      'The holders pay $24 for a share that costs $' + p + '. The cash buys back ' + n0(back) + ' shares, and ' + n0(inc) + ' are left. The higher the market price, the more dilution.');
+  });
+
+  /* 4. Ravensworth: any combination of the four securities */
+  var S = [['the options', 0, 15000], ['the 5% bonds', 75000, 60000], ['the 8% bonds', 120000, 50000], ['the preferred stock', 228000, 60000]];
+  on(['cb-1', 'cb-2', 'cb-3', 'cb-4'], function () {
+    var n = 1600000, d = 400000, inn = S.map(function (s, k) { return $('cb-' + (k + 1)).checked; }), tips = [];
+    S.forEach(function (s, k) { if (inn[k]) { n += s[1]; d += s[2]; } });
+    S.forEach(function (s, k) {
+      var a = inn[k] ? (n - s[1]) / (d - s[2]) : (n + s[1]) / (d + s[2]);
+      if (a < n / d - 1e-9) tips.push((inn[k] ? 'take out ' : 'put in ') + s[0] + (n2(a) === n2(n / d) ? ' (by less than one cent)' : ''));
+    });
+    put('cb-n', n0(n)); put('cb-d', n0(d)); put('cb-e', '$' + n2(n / d));
+    put('cb-s', !tips.length ? 'You found it: $3.42 is the lowest EPS. This is diluted EPS. Put in the preferred stock and look: it ticks up.' :
+      (d === 400000 ? 'This is basic EPS. ' : 'This is not the lowest EPS yet. ') + 'Compare each effect with $' + n2(n / d) + '. EPS goes down if you ' + tips.join(', or if you ') + '.');
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>

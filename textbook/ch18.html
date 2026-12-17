@@ -1,0 +1,1486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 18 – Accounting for Income Taxes</title>
+<link rel="stylesheet" href="shared.css">
+<script src="nav.js" defer></script>
+<script src="quiz.js" defer></script>
+</head>
+<body class="has-sidebar">
+<div class="chapter-container">
+
+<header class="chapter-header">
+<div class="chapter-label">Chapter 18</div>
+<h1 class="chapter-title">Accounting for Income Taxes</h1>
+<p class="chapter-subtitle">Two Sets of Rules, One Income Tax Expense</p>
+</header>
+
+<div class="learning-objectives">
+<h2>Learning Objectives</h2>
+<ol>
+<li>Explain why the income in the books and the income on the tax return are normally not the same.</li>
+<li>Compute the current tax expense, and record it with and without estimated payments.</li>
+<li>Name the common permanent differences, and say whether you add or subtract them.</li>
+<li>Show how a temporary difference comes back, and compute the deferred tax asset or liability that it leaves.</li>
+<li>Draw the table of the four patterns from memory, and find the pattern of a new item.</li>
+<li>Compute the effective tax rate, and explain why it can differ from the enacted rate.</li>
+<li>Solve a long problem: from pretax financial income to taxable income, the entries, and net income.</li>
+<li>Handle bad debts, installment sales, and a tax rate that changes.</li>
+<li>Carry a tax loss forward, and record a valuation allowance when the asset is too high.</li>
+<li>Follow one company over two years, when old differences come back and new ones arise.</li>
+</ol>
+</div>
+
+<h2 class="section-title" id="sec-map">1. The Last Line before Net Income</h2>
+<h3 class="subsection-title">1.1 One Line Is Still Missing</h3>
+<p>You know this ladder. You have climbed it many times.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="A simple income statement"><table class="data"><caption>A simple income statement</caption>
+<thead><tr><th scope="col">Line</th><th scope="col">Short name</th></tr></thead><tbody>
+<tr><td>Sales</td><td></td></tr>
+<tr><td>− Cost of goods sold</td><td>CGS</td></tr>
+<tr class="tot"><td>Gross profit</td><td>GP</td></tr>
+<tr><td>− Operating expenses</td><td></td></tr>
+<tr class="tot"><td>Earnings before interest and taxes</td><td>EBIT</td></tr>
+<tr><td>− Interest expense</td><td></td></tr>
+<tr class="tot"><td>Earnings before tax</td><td>EBT, or <strong>pretax financial income</strong></td></tr>
+<tr class="hi"><td>− Income tax expense</td><td>How much?</td></tr>
+<tr class="tot"><td>Net income</td><td>NI</td></tr>
+</tbody></table></div>
+<p>Only one line is still unknown: the income tax expense. So just multiply the earnings before tax by the tax rate, and you are done, right?</p>
+<p>Not so fast. Here is the irony: you cannot get there directly. The government does not tax your earnings before tax. It taxes your <strong>taxable income</strong>, and this is a different number. So we have to leave the income statement, walk over to the taxable income, and come back with the income tax expense. Only then can we write the last two lines.</p>
+<h3 class="subsection-title">1.2 Two Sets of Rules</h3>
+<p>Why is the taxable income a different number? Because there are two sets of rules, and they have two different purposes.</p>
+<p><strong>GAAP</strong> is made for the investors and the creditors. They need useful information, and they need it on time. So we use accrual accounting, and we match the expenses with the revenue that they help to earn.</p>
+<p>The <strong>Internal Revenue Code (IRC)</strong>, the federal tax law, is made to collect the tax. Does it use accrual accounting? Often, yes. But for some items it is much closer to the cash. Did the cash come in? Then you can pay, so you are taxed. Did the cash not go out yet? Then you cannot deduct it yet. And some items follow a special rule of their own.</p>
+<p>So nobody is cheating here. A company can earn 100 in its books and have a taxable income of 80 in the same year. This chapter explains the gap.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERMS</div>
+<p><strong>Pretax financial income</strong> – The income before income tax expense, under GAAP. In a problem, this number is normally given to you.</p>
+<p><strong>Taxable income</strong> – The income on the tax return, under the tax law. In a problem, you normally compute it.</p>
+</div>
+<h3 class="subsection-title">1.3 The Map</h3>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 18-1 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 306" role="img" aria-label="Pretax financial income, adjusted for permanent and temporary differences, gives taxable income. Taxable income times the tax rate of this year gives the current tax expense. The temporary differences give the deferred tax expense. Both together are the income tax expense. Pretax financial income minus income tax expense is net income.">
+<defs><marker id="ar18" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#546e7a"/></marker></defs>
+<rect class="blue" x="14" y="18" width="190" height="56" rx="5"/><text class="w m" x="109" y="51">Pretax financial income</text>
+<rect class="blue" x="516" y="18" width="190" height="56" rx="5"/><text class="w m" x="611" y="51">Taxable income</text>
+<path class="ax" d="M210 46 H508" marker-end="url(#ar18)"/><text class="b m" x="360" y="36">± permanent differences</text><text class="b m" x="360" y="66">± temporary differences</text>
+<path class="ax" d="M611 80 V124" marker-end="url(#ar18)"/><text class="s e" x="602" y="106">× rate of this year</text>
+<path class="ax" d="M360 76 V124" marker-end="url(#ar18)"/>
+<rect class="grey" x="516" y="130" width="190" height="56" rx="5"/><text class="b m" x="611" y="154">ITE–C</text><text class="s m" x="611" y="174">current tax expense</text>
+<rect class="grey" x="265" y="130" width="190" height="56" rx="5"/><text class="b m" x="360" y="154">ITE–D</text><text class="s m" x="360" y="174">deferred tax expense</text>
+<text class="b m" x="486" y="164">+</text>
+<path class="ax" d="M360 192 V230" marker-end="url(#ar18)"/><path class="ax" d="M611 192 V230" marker-end="url(#ar18)"/>
+<rect class="orange" x="265" y="236" width="441" height="56" rx="5"/><text class="b m" x="486" y="269">Income tax expense (ITE)</text>
+<path class="ax" d="M109 80 V230" marker-end="url(#ar18)"/><path class="ax" d="M258 264 H212" marker-end="url(#ar18)"/><text class="b m" x="235" y="252">−</text>
+<rect class="green" x="14" y="236" width="190" height="56" rx="5"/><text class="w m" x="109" y="269">Net income</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 18-1. From pretax financial income to net income</figcaption></figure>
+<p>Start at the top left with the pretax financial income. Adjust it for two kinds of differences, the permanent ones and the temporary ones. Now you have the taxable income. Multiply it by the tax rate of this year. This is the <strong>current tax expense</strong>: the tax bill of this year.</p>
+<p>But on the way you learn something more. The temporary differences tell you what will happen in later years. This gives you the <strong>deferred tax expense</strong>. Add the two parts. That is the income tax expense. Then go back to the pretax financial income, subtract it, and you have the net income.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: The two lines of this chapter</div>
+<p class="eq"><strong>Income tax expense = Current tax expense + Deferred tax expense</strong></p>
+<p class="eq"><strong>Net income = Pretax financial income − Income tax expense</strong></p>
+</div>
+<p>We will write these words very often. So in this book we use short names. <strong>ITE</strong> is income tax expense. <strong><span class="nb">ITE–C</span></strong> is the current part, and <strong><span class="nb">ITE–D</span></strong> is the deferred part. <strong>ITP</strong> is Income Taxes Payable. You will not find <span class="nb">ITE–C</span> and <span class="nb">ITE–D</span> in other books, but they are much more convenient. (We leave out tax credits, discontinued operations, and items in OCI.)</p>
+<div class="callout quick-check" id="qc-18-01" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 1</div>
+<p class="qc-q">A company has pretax financial income of $180,000. One temporary difference brings its taxable income down to $150,000. The tax rate is 20%. The deferred tax expense of the year is $6,000. What is the net income?</p>
+<ul class="choices two">
+  <li><b>A.</b> $114,000</li>
+  <li class="correct"><b>B.</b> $144,000</li>
+  <li><b>C.</b> $150,000</li>
+  <li><b>D.</b> $174,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. $144,000.</b> Current tax: 150,000 × 20% = 30,000. Income tax expense: 30,000 + 6,000 = 36,000. Net income: 180,000 − 36,000 = 144,000.</p>
+<ul class="why">
+  <li><b>A.</b> This starts from the taxable income: 150,000 − 36,000. Always start from the pretax financial income.</li>
+  <li><b>C.</b> This subtracts only the current part: 180,000 − 30,000.</li>
+  <li><b>D.</b> This subtracts only the deferred part: 180,000 − 6,000.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-current">2. The Easy Half: The Tax Bill of This Year</h2>
+<h3 class="subsection-title">2.1 Taxable Income Times the Rate</h3>
+<p>Hartwick Mills has a taxable income of <strong>$640,000</strong> for 2027. Its tax rate is <strong>25%</strong>. So what does it owe for this year? 640,000 × 25% = $160,000. That’s it.</p>
+<table class="je"><caption>Hartwick Mills, December 31, 2027</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Income Tax Expense, Current <small>(<span class="nb">ITE–C</span>)</small></td><td class="n">160,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable <small>(ITP)</small></td><td class="n"></td><td class="n">160,000</td></tr>
+</tbody></table>
+<p>Why 25%? The federal rate for corporations is 21%, and most states add their own income tax. So 25% is not far from real life, and it is easy to compute with. In our examples, one rate stands for everything.</p>
+<h3 class="subsection-title">2.2 What If You Paid Already?</h3>
+<p>Does a company really wait until the end of the year? No. You do not wait either. As soon as you receive your paycheck, a part of it is gone, right? That is the withholding. A corporation does something similar. Normally it makes estimated payments four times a year. You know the entry from Chapter 12: debit Prepaid Income Taxes, credit Cash.</p>
+<p>Suppose that Hartwick paid 4 × $35,000 = <strong>$140,000</strong> during the year. Does this change the current tax expense?</p>
+<p>No! The expense is the tax <em>of this year</em>. It does not matter when you paid it. What changes is the payable. You have paid 140,000 already, so you owe only 20,000 more.</p>
+<table class="je"><caption>Hartwick Mills, December 31, 2027, with estimated payments</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td><span class="nb">ITE–C</span></td><td class="n">160,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Prepaid Income Taxes</td><td class="n"></td><td class="n">140,000</td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">20,000</td></tr>
+</tbody></table>
+<p>And what if you paid too much? Then you have nothing to pay. If you ask for the money back, you have something to receive: debit Income Tax Refund Receivable. The expense is still 160,000. So remember: ITP is not always equal to <span class="nb">ITE–C</span>.</p>
+<div class="callout quick-check" id="qc-18-02" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 2</div>
+<p class="qc-q">A company’s taxable income times its tax rate is $56,000. During the year, it made estimated payments of $62,000 for this tax, and now it asks for the difference back. What does it report?</p>
+<ul class="choices">
+  <li class="correct"><b>A.</b> <span class="nb">ITE–C</span> of $56,000 and a refund receivable of $6,000</li>
+  <li><b>B.</b> <span class="nb">ITE–C</span> of $56,000 and Income Taxes Payable of $6,000</li>
+  <li><b>C.</b> <span class="nb">ITE–C</span> of $62,000, and no receivable</li>
+  <li><b>D.</b> <span class="nb">ITE–C</span> of $56,000 and Income Taxes Payable of $56,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. <span class="nb">ITE–C</span> of $56,000 and a refund receivable of $6,000.</b> The expense is the tax of the year. The company paid 6,000 too much, so it has an asset.</p>
+<ul class="why">
+  <li><b>B.</b> The amount is right, but the company does not owe it. It gets it back.</li>
+  <li><b>C.</b> This takes the cash that went out as the expense. But the expense comes from the taxable income.</li>
+  <li><b>D.</b> This forgets the prepayments. The tax of 56,000 is paid already.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-permanent">3. Differences That Never Come Back</h2>
+<p>Now we walk from the pretax financial income to the taxable income. We meet two types of differences. A <strong>temporary difference</strong> is, literally, temporary: over the long run, it leads to the same result. A <strong>permanent difference</strong> stays a difference forever. An item counts in one of the two incomes, and it never counts in the other one. We start with the permanent ones, because there are not many.</p>
+<h3 class="subsection-title">3.1 Not Taxable: Subtract. Not Deductible: Add Back</h3>
+<p>A state needs money for its work, so it issues a bond. But a state is not like a company. Normally nobody expects that it goes bankrupt. So the interest rate is usually low. Then why should a company buy such a bond? There has to be some incentive. Here it is: in general, the federal tax law does not tax the interest on state and city bonds. We call it <strong>municipal interest</strong>.</p>
+<p>Look at Pellbrook Foods. It borrowed money to buy bonds of a state. This year the bonds bring interest revenue of $600, and the loan costs interest expense of $400. All the other income of Pellbrook is $900.</p>
+<p>So the pretax financial income is 900 + 600 − 400 = $1,100. Both items are already in there. What do we do with them?</p>
+<p><strong>The interest revenue is not taxable.</strong> It was added in the books, but it should not be in the taxable income. So take it out: subtract 600.</p>
+<p><strong>The interest expense is not deductible.</strong> Think about it. If the revenue from these bonds is not taxed, then the cost of getting it should not lower your tax. There is a symmetry. The expense was subtracted in the books, but the tax law says: no, you cannot subtract that. So put it back: add 400.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Pellbrook, from the books to the tax return"><table class="data"><caption>Pellbrook, from the books to the tax return</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">1,100</td></tr>
+<tr><td>Municipal interest: not taxable</td><td class="n">(600)</td></tr>
+<tr><td>Interest on the loan for the bonds: not deductible</td><td class="n">400</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">900</td></tr>
+</tbody></table></div>
+<p>See it? We are back at the 900 of the other income. In this chapter, parentheses in such a table mean: subtract.</p>
+<h3 class="subsection-title">3.2 The Short List</h3>
+<p>Suppose that a company depends on one famous CEO. Then the CEO dies in an accident. You know what can happen: the rumors start, and the stock can crash within a day or two. To soften this shock, a company can buy life insurance on its key people, and the company itself gets the money. This money is not taxable. And now use the symmetry again. If the money that comes in is not taxed, then what about the premiums that go out? They are not deductible.</p>
+<p>Fines are different. They have no partner. A fine that you pay to the government for breaking the law is just not deductible, period. Why not? If a fine lowered your tax, breaking the law would be cheaper! (A payment that only repairs the damage can be different.)</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Items that the books count, but the tax law never counts"><table class="data"><caption>Items that the books count, but the tax law never counts</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">In the books</th><th scope="col">The tax law</th><th scope="col">What you do</th></tr></thead><tbody>
+<tr><td>Interest on tax-exempt state and city bonds</td><td>Revenue</td><td>Not taxable</td><td>Subtract</td></tr>
+<tr><td>Interest on a loan to buy these tax-exempt bonds</td><td>Expense</td><td>Not deductible</td><td>Add</td></tr>
+<tr><td>Life insurance on a key officer: the money from the policy</td><td>Gain</td><td>Not taxable</td><td>Subtract</td></tr>
+<tr><td>Life insurance on a key officer: the premiums</td><td>Expense</td><td>Not deductible</td><td>Add</td></tr>
+<tr><td>Fines paid to a government for breaking the law</td><td>Expense</td><td>Not deductible</td><td>Add</td></tr>
+<tr><td>Business meals, for example with a customer</td><td>Expense, 100%</td><td>Generally 50% deductible</td><td>Add the other 50%</td></tr>
+<tr><td>Entertainment, for example tickets to a game for a customer</td><td>Expense</td><td>Generally not deductible</td><td>Add</td></tr>
+</tbody></table></div>
+<p>(For the life insurance, the company gets the money, the policy has no cash value, and the company followed the rules of the tax law: before the policy was issued, it gave the officer a written notice and got the officer’s written consent. A party mainly for employees who are not highly paid can be 100% deductible.)</p>
+<p>Be careful with the premiums. Many people hear “insurance” and want to subtract. But the premium is an expense, and it is <em>already</em> subtracted in your pretax financial income. You are not allowed to subtract it. So you add it back.</p>
+<h3 class="subsection-title">3.3 Items That Only the Tax Law Counts</h3>
+<p>It also works the other way around. Sometimes the tax law gives you a deduction that the books never show.</p>
+<p><strong>Percentage depletion.</strong> A mine can use up only its cost in the books. For some natural resources, the tax law lets the company deduct a percentage of the gross income from the mine instead, even above the cost. The part above the cost is deductible, but it is never an expense in the books. Deductible means what? Subtract.</p>
+<p><strong>Dividends received deduction.</strong> One corporation owns stock of another one and receives a dividend. Let us follow $100 of profit, with a tax rate of 25%. Company A earns the 100, pays 25 of tax, and pays a dividend of 75 to company B. B pays tax on it and pays a dividend to company C. C pays tax on it again. You know double taxation. Now this is triple taxation, and the owners of C are still waiting for their turn! After three companies, only about 42 of the 100 would be left.</p>
+<p>To take away a part of this, the tax law lets B and C deduct a part of the dividend. The normal deduction is 50%. It is 65% if you own at least 20% of the other corporation, by vote and by value. And it is 100% for qualifying dividends inside an affiliated group (normally at least 80%, again by vote and by value). So if you own 8% of a company and receive a dividend of $3,000, you deduct $1,500. Subtract it. It never comes back. (This is for dividends from taxable U.S. corporations, and there are more conditions. You will see them in a tax course.)</p>
+<h3 class="subsection-title">3.4 Four Phrases, Two Signs</h3>
+<p>You do not have to learn every item with its sign. Just read the phrase, literally.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Read the phrase, and you know the sign"><table class="data"><caption>Read the phrase, and you know the sign</caption>
+<thead><tr><th scope="col">The problem says</th><th scope="col">What you do</th></tr></thead><tbody>
+<tr><td>Not taxable</td><td>Subtract it: the books counted the revenue</td></tr>
+<tr><td>Not deductible</td><td>Add it back: the books subtracted the expense</td></tr>
+<tr><td>Deductible, but not an expense in the books</td><td>Subtract it</td></tr>
+<tr><td>Taxable, but not revenue in the books</td><td>Add it</td></tr>
+</tbody></table></div>
+<p>This works for the temporary differences too. And there is one more point: a permanent difference changes the tax of <em>this</em> year, and that is all. Nothing comes back later. So it never creates a deferred tax.</p>
+<div class="callout quick-check" id="qc-18-03" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 3</div>
+<p class="qc-q">Pretax financial income is $350,000. It includes tax-exempt municipal interest of $24,000, premiums of $7,000 for life insurance on the CEO (the company gets the money), and a fine of $9,000 for breaking a law. There are no other differences. What is the taxable income?</p>
+<ul class="choices two">
+  <li><b>A.</b> $310,000</li>
+  <li><b>B.</b> $326,000</li>
+  <li class="correct"><b>C.</b> $342,000</li>
+  <li><b>D.</b> $358,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $342,000.</b> 350,000 − 24,000 + 7,000 + 9,000 = 342,000. The interest is not taxable: subtract. The premiums and the fine are not deductible: add them back.</p>
+<ul class="why">
+  <li><b>A.</b> This subtracts all three items. But the premiums and the fine are already subtracted in the 350,000.</li>
+  <li><b>B.</b> This subtracts the interest, but it forgets the two expenses.</li>
+  <li><b>D.</b> This has every sign the wrong way around.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-18-04" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 4</div>
+<p class="qc-q">The books show $8,000 for business meals with customers and $5,000 for tickets to a game, also for customers. The general rules of Section 3.2 apply. What do you do on the way to the taxable income?</p>
+<ul class="choices">
+  <li><b>A.</b> Subtract $9,000</li>
+  <li><b>B.</b> Add $4,000</li>
+  <li><b>C.</b> Add $6,500</li>
+  <li class="correct"><b>D.</b> Add $9,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. Add $9,000.</b> Half of the meals is not deductible: 4,000. The tickets are not deductible at all: 5,000. Together 9,000, and it never comes back.</p>
+<ul class="why">
+  <li><b>A.</b> The amount is right, but the sign is wrong. Not deductible means: add it back.</li>
+  <li><b>B.</b> This is only the part for the meals.</li>
+  <li><b>C.</b> This treats the tickets like meals: 13,000 × 50%.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-dta">4. Differences That Come Back: The Deferred Tax Asset</h2>
+<h3 class="subsection-title">4.1 Two Families</h3>
+<p>Now the fun part. A temporary difference comes back. Take a <em>new</em> difference. If you add it this year, you will subtract it in the future. If you subtract it this year, you will add it in the future. It does not have to be next year. It can take ten years, in small steps. But in our examples, at the end everything adds up to zero.</p>
+<p>There are two families: the <strong>deferred tax asset (DTA)</strong> and the <strong>deferred tax liability (DTL)</strong>. For each one, I want you to remember two prime examples:</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Write this down first in every problem"><table class="data"><caption>Write this down first in every problem</caption>
+<thead><tr><th scope="col">DTA</th><th scope="col">DTL</th></tr></thead><tbody>
+<tr><td>Advances</td><td>Installment sales</td></tr>
+<tr><td>Warranties</td><td>Depreciation: faster for tax than in the books</td></tr>
+</tbody></table></div>
+<p>By the end of this chapter, you will be able to draw a much bigger table yourself. But it all starts with these four.</p>
+<div class="callout key-term">
+<div class="callout-label"><span class="icon">&#128273;</span> KEY TERM</div>
+<p><strong>Temporary difference</strong> – The difference between the amount of an asset or a liability in the books and its <strong>tax basis</strong>, the amount that it has under the tax law. It will lead to taxable or deductible amounts in future years.</p>
+</div>
+<p>The first examples are extreme: one item, two years, and nothing else. They are not realistic. But they show you how it works.</p>
+<h3 class="subsection-title">4.2 An Advance</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Saltmarsh Studio gets its money early</div>
+<p>In December of Year 1, a customer pays Saltmarsh Studio <strong>$400</strong> for photos. Saltmarsh will take the photos in Year 2. The tax rate is <strong>25%</strong> in both years. Suppose that the tax law taxes this money when the cash comes in. Nothing else happens in these two years.</p>
+</div>
+<p>What do the books say?</p>
+<table class="je"><caption>Saltmarsh’s books</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">Year 1: the cash comes in</td></tr>
+<tr class="dr"><td>Cash</td><td class="n">400</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Revenue</td><td class="n"></td><td class="n">400</td></tr>
+<tr class="why"><td colspan="3">Year 2: the work is done</td></tr>
+<tr class="dr"><td>Deferred Revenue</td><td class="n">400</td><td class="n"></td></tr>
+<tr class="cr"><td>Revenue</td><td class="n"></td><td class="n">400</td></tr>
+</tbody></table>
+<p>Deferred Revenue is a liability. (It is the same as Unearned Revenue in Chapter 12.) So how much revenue is there in Year 1? None. The pretax financial income is 0. But how much is taxable? 400, because Saltmarsh received the cash. To get from 0 to 400, you have to add 400.</p>
+<p>And in Year 2? Now the revenue of 400 is in the books. But it was taxed already, so it is not taxed again. The taxable income is 0. Subtract 400.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Draw this table for every problem: this year on the left, the future on the right"><table class="data"><caption>Draw this table for every problem: this year on the left, the future on the right</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">Year 1</th><th class="n" scope="col">Future (Year 2)</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">0</td><td class="n">400</td></tr>
+<tr><td>Temporary difference: advance</td><td class="n">400</td><td class="n">(400)</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">400</td><td class="n">0</td></tr>
+</tbody></table></div>
+<p>Now stand at the end of Year 1 and look into the future. You added 400 this year. So you know that there will be a deduction of 400 later. This is a <strong>future deductible amount</strong>.</p>
+<p>Is it good for the company? Look at Year 2. Without the deduction, the taxable income would be 400, and the tax 100. With the deduction, the tax is 0. So how much can you save? 400? No! You save the <em>tax</em> on 400: 400 × 25% = <strong>100</strong>. You do not have to pay this 100 in Year 2, because you already paid it in Year 1. It is like a prepaid expense. Deductible means good for the company. If it is good for you, it is a benefit. And a future benefit is an asset.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: The ending balance of a deferred tax asset</div>
+<p class="eq"><strong>Future deductible amount × Enacted tax rate of the future years</strong></p>
+<p class="eq">400 × 25% = <strong>100</strong></p>
+</div>
+<p>Focus on the words <em>ending balance</em>. At the end of Year 1, 400 is still deductible in the future, so the balance must be 100. At the end of Year 2, is there anything left for the future? Nothing. So the balance must be 0. First find the ending balance. Then make the entry that brings the account there.</p>
+<div class="tacct" role="group" aria-label="T-account: Deferred Tax Asset"><div class="tname">Deferred Tax Asset</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>Entry of Year 1</span><span>100</span></div><div class="trow bal"><span>Balance at the end of Year 2</span><span>0</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>Entry of Year 2</span><span>100</span></div></div></div></div>
+<p>And the other side of the entry? In the entries of this chapter, it is always <span class="nb">ITE–D</span>. So here are all the tax entries of the two years:</p>
+<table class="je"><caption>Saltmarsh’s tax entries</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">Year 1: the current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(400 × 25%)</small></td><td class="n">100</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">100</td></tr>
+<tr class="why"><td colspan="3">Year 1: the asset arises</td></tr>
+<tr class="dr"><td>Deferred Tax Asset</td><td class="n">100</td><td class="n"></td></tr>
+<tr class="cr"><td><span class="nb">ITE–D</span></td><td class="n"></td><td class="n">100</td></tr>
+<tr class="why"><td colspan="3">Year 2: the asset is used up. There is no current tax, because the taxable income is 0.</td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span></td><td class="n">100</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Asset</td><td class="n"></td><td class="n">100</td></tr>
+</tbody></table>
+<p>So what is the income tax expense of Year 1? <span class="nb">ITE–C</span> is a debit of 100. <span class="nb">ITE–D</span> is a <em>credit</em> of 100. Together: zero. And in Year 2? 0 + 100 = 100. Let that sink in. The company pays the tax in Year 1, but the expense is in Year 2. Why?</p>
+<p>Look at the books. In Year 1, the income in the books is 0. So the income tax expense should be 0. In Year 2, the books show an income of 400. So the expense should be 400 × 25% = 100. This is the job of <span class="nb">ITE–D</span>. <span class="nb">ITE–C</span> is the tax under the rules of the tax law. <span class="nb">ITE–D</span> adjusts it, so that the total fits the income in your books.</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>Here is a check in one line: <strong>income tax expense = pretax financial income × tax rate</strong>. You can trust it when all the differences are temporary, the rate is the same in all years, and there is no valuation allowance (Section 11).</p>
+</div>
+<p>(For certain advances for goods and services, a company on the accrual basis may wait until the next year with a part of the tax. We suppose that our companies do not do this. Rent received in advance is generally taxed when it is received. And can the company really use the whole DTA later? For now, we say yes. Section 11 asks what happens if it cannot.)</p>
+<h3 class="subsection-title">4.3 A Warranty</h3>
+<p>The second example looks like the opposite. But watch what happens.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Wetherby Boilers and its warranty</div>
+<p>Wetherby Boilers has an income of <strong>$1,000</strong> before the warranty in each of two years. It sells its boilers in Year 1, and it estimates that the repairs under the warranty will cost <strong>$400</strong>. All the repairs are made and paid in Year 2, and the tax law allows the deduction then. The tax rate is 25% in both years.</p>
+</div>
+<p>The sale is in Year 1. So the expense belongs to Year 1 too, even though no customer has called yet: debit Warranty Expense 400, credit Warranty Liability 400. In Year 2, Wetherby only pays the liability. There is no expense in Year 2.</p>
+<p>So the books show an income of 600 in Year 1. But what does the IRS say? “You have not repaired anything yet. No, you cannot subtract that.” So you have to add the 400 back. In Year 2, Wetherby makes the repairs and pays. This is not an expense of Year 2. But now the tax law says: fine, you may deduct it.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Wetherby, from the books to the tax"><table class="data"><caption>Wetherby, from the books to the tax</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">Year 1</th><th class="n" scope="col">Future (Year 2)</th></tr></thead><tbody>
+<tr><td>Income before the warranty</td><td class="n">1,000</td><td class="n">1,000</td></tr>
+<tr><td>Warranty expense</td><td class="n">(400)</td><td class="n">0</td></tr>
+<tr><td>Pretax financial income</td><td class="n">600</td><td class="n">1,000</td></tr>
+<tr><td>Temporary difference: warranty</td><td class="n">400</td><td class="n">(400)</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">1,000</td><td class="n">600</td></tr>
+<tr><td>Current tax (25%)</td><td class="n">250</td><td class="n">150</td></tr>
+</tbody></table></div>
+<p>Plus 400 now, minus 400 later. It is the same picture as the advance! So it is a DTA too: 400 × 25% = 100 at the end of Year 1, and 0 at the end of Year 2.</p>
+<table class="je"><caption>Wetherby’s tax entries</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">Year 1: the current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(1,000 × 25%)</small></td><td class="n">250</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">250</td></tr>
+<tr class="why"><td colspan="3">Year 1: the asset arises</td></tr>
+<tr class="dr"><td>Deferred Tax Asset <small>(400 × 25%)</small></td><td class="n">100</td><td class="n"></td></tr>
+<tr class="cr"><td><span class="nb">ITE–D</span></td><td class="n"></td><td class="n">100</td></tr>
+<tr class="why"><td colspan="3">Year 2: the current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(600 × 25%)</small></td><td class="n">150</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">150</td></tr>
+<tr class="why"><td colspan="3">Year 2: the asset is used up</td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span></td><td class="n">100</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Asset</td><td class="n"></td><td class="n">100</td></tr>
+</tbody></table>
+<p>Year 1: 250 − 100 = 150. Year 2: 150 + 100 = 250. Now check it with the books: 600 × 25% = 150, and 1,000 × 25% = 250. It fits.</p>
+<p>One question comes up again and again: “If it is an expense, why can I not deduct it?” Because these are two different words. <strong>Expense</strong> is a word of the books. <strong>Deduction</strong> is purely a tax word. An item can be an expense in one year and a deduction in another year. This is exactly why we have this chapter.</p>
+<h3 class="subsection-title">4.4 Make It Automatic</h3>
+<p>An advance is <em>currently taxable</em>. A warranty is <em>currently not deductible</em>. The words are different, but both times you add now. And if you add now, you will subtract later. So:</p>
+<p>For a new difference: <strong>Add now → future deductible amount → deferred tax asset.</strong></p>
+<p>After a few problems, this should be almost mechanical. A new warranty? Add it. DTA. (When an old difference comes back, you do exactly the opposite. Section 13 has both in one year.)</p>
+<div class="callout quick-check" id="qc-18-05" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 5</div>
+<p class="qc-q">In December, a landlord receives $6,000 of rent for next year. The tax law taxes it when it is received, and the books wait until next year. The tax rate is 25% in all years. What does this rent do at the end of this year?</p>
+<ul class="choices">
+  <li class="correct"><b>A.</b> Add $6,000 on the way to the taxable income; a DTA of $1,500</li>
+  <li><b>B.</b> Add $6,000 on the way to the taxable income; a DTA of $6,000</li>
+  <li><b>C.</b> Subtract $6,000 on the way to the taxable income; a DTL of $1,500</li>
+  <li><b>D.</b> Nothing, because the books show no revenue yet</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. Add $6,000 on the way to the taxable income; a DTA of $1,500.</b> Taxable now, but not in the books: add 6,000. It is deductible in the future, so it is an asset: 6,000 × 25% = 1,500.</p>
+<ul class="why">
+  <li><b>B.</b> The company does not save 6,000. It saves the tax on 6,000.</li>
+  <li><b>C.</b> This is the picture of revenue that the books count first and the tax law counts later. Here it is the other way around.</li>
+  <li><b>D.</b> The pretax financial income has no revenue, right. But the taxable income needs the 6,000, so you have to add it.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-dtl">5. The Mirror: The Deferred Tax Liability</h2>
+<h3 class="subsection-title">5.1 Sell Now, Get the Cash Later</h3>
+<p>For the DTL we need an even more extreme example. A company sells for $400 on account in Year 1, and the customer pays in Year 2. Nothing else happens. The tax rate is 25% in both years. Now imagine a world in which the IRS says: “You did not receive any cash yet, so you do not have to pay tax yet.” (The real tax law is different. A company on the accrual basis normally has such a sale in its taxable income right away. We only want to see the idea. The real example comes in Section 9.)</p>
+<p>In Year 1, the books have revenue of 400: debit Accounts Receivable, credit Sales Revenue. So the pretax financial income is 400. But the taxable income in our little world is 0. Subtract 400. In Year 2, the cash comes in. The books have no revenue, but now the tax law wants its part. Add 400.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The sale on account, taxed when the cash comes in"><table class="data"><caption>The sale on account, taxed when the cash comes in</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">Year 1</th><th class="n" scope="col">Future (Year 2)</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">400</td><td class="n">0</td></tr>
+<tr><td>Temporary difference: the sale</td><td class="n">(400)</td><td class="n">400</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">0</td><td class="n">400</td></tr>
+</tbody></table></div>
+<p>At the end of Year 1, you know that 400 will be <em>taxable</em> in the future. Do you owe 400? No. You owe the tax on 400: 400 × 25% = <strong>100</strong>. This is a <strong>deferred tax liability</strong>. It is like a payable. You pay less tax now than your books say, and you pay it later.</p>
+<table class="je"><caption>The tax entries of the sale</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">Year 1: the liability arises. There is no current tax.</td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span> <small>(400 × 25%)</small></td><td class="n">100</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Liability</td><td class="n"></td><td class="n">100</td></tr>
+<tr class="why"><td colspan="3">Year 2: the current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(400 × 25%)</small></td><td class="n">100</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">100</td></tr>
+<tr class="why"><td colspan="3">Year 2: the liability goes back to zero</td></tr>
+<tr class="dr"><td>Deferred Tax Liability</td><td class="n">100</td><td class="n"></td></tr>
+<tr class="cr"><td><span class="nb">ITE–D</span></td><td class="n"></td><td class="n">100</td></tr>
+</tbody></table>
+<p>The income tax expense is 100 in Year 1 and 100 − 100 = 0 in Year 2. It makes sense. The books earned the 400 in Year 1.</p>
+<h3 class="subsection-title">5.2 Pay the Rent One Year Early</h3>
+<p>One pattern is still missing. Suppose that a company has an income of $1,000 before rent in each of two years. In Year 1 it pays the rent of Year 2, $400, in advance. The tax rate is 25% in both years. Again we take a very simple tax law: you may deduct the rent when you pay it. (Under the real tax law, a company on the accrual basis normally deducts the rent over the time in which it has the right to use the property.)</p>
+<p>In the books, this is Prepaid Rent, an asset. The rent expense comes in Year 2. So the pretax financial income is 1,000 in Year 1 and 600 in Year 2. But the cash goes out in Year 1, so the deduction is in Year 1. Subtract 400. In Year 2 there is an expense of 400, but no cash goes out, so you cannot deduct it again. Add it back.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Rent of Year 2, paid and deducted in Year 1"><table class="data"><caption>Rent of Year 2, paid and deducted in Year 1</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">Year 1</th><th class="n" scope="col">Future (Year 2)</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">1,000</td><td class="n">600</td></tr>
+<tr><td>Temporary difference: rent</td><td class="n">(400)</td><td class="n">400</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">600</td><td class="n">1,000</td></tr>
+<tr><td><span class="nb">ITE–C</span> (25%)</td><td class="n">150</td><td class="n">250</td></tr>
+<tr><td><span class="nb">ITE–D</span></td><td class="n">100</td><td class="n">(100)</td></tr>
+<tr class="tot"><td>Income tax expense</td><td class="n">250</td><td class="n">150</td></tr>
+</tbody></table></div>
+<p>400 is taxable in the future. So the DTL is 100 at the end of Year 1, and 0 at the end of Year 2. The <em>deferred</em> tax entries are the same as for the sale. Only the current tax is different here: debit <span class="nb">ITE–C</span> and credit Income Taxes Payable for 150 in Year 1 and 250 in Year 2. And once more the expense fits the books: 1,000 × 25% = 250, and 600 × 25% = 150.</p>
+<p>In real life, depreciation does this. The tax law often lets a company deduct the cost of a machine much faster than the books do. So you deduct now, and the expense comes later. We will use it in Section 8.</p>
+<p>For a new difference: <strong>Subtract now → future taxable amount → deferred tax liability.</strong></p>
+<div class="callout quick-check" id="qc-18-06" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 6</div>
+<p class="qc-q">In its first year, a company has revenue of $70,000 in its books that will not be taxable until next year. The enacted tax rate is 20% for this year and for all later years. There are no other differences. What is in the deferred tax accounts at the end of the year?</p>
+<ul class="choices two">
+  <li><b>A.</b> A DTA of $14,000</li>
+  <li class="correct"><b>B.</b> A DTL of $14,000</li>
+  <li><b>C.</b> A DTL of $56,000</li>
+  <li><b>D.</b> A DTL of $70,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. A DTL of $14,000.</b> Not taxable now: subtract 70,000. It is taxable in the future, so the company owes 70,000 × 20% = 14,000 later.</p>
+<ul class="why">
+  <li><b>A.</b> The amount is right. But a future tax is not a benefit. It is a liability.</li>
+  <li><b>C.</b> This is what is left of the 70,000 after the tax.</li>
+  <li><b>D.</b> The company does not owe the 70,000. It owes the tax on it.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-table">6. One Table That You Can Draw from Memory</h2>
+<h3 class="subsection-title">6.1 Where Is the Cash?</h3>
+<p>Go back to your first accounting course. What is the difference between <em>accrued</em> and <em>deferred</em>? It is all about the cash. <strong>Deferred</strong> means that the cash is first, and the revenue or the expense comes later. <strong>Accrued</strong> means that the cash is later, and the revenue or the expense comes first. So the advance is a deferred revenue, and the warranty is an accrued expense. The sale is an accrued revenue, and the rent is a deferred expense.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 18-2 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 242" role="img" aria-label="Advance: cash in year 1, revenue in year 2, add now, DTA. Warranty: expense in year 1, cash out in year 2, add now, DTA. Sale: revenue in year 1, cash in year 2, subtract now, DTL. Rent paid early: cash out in year 1, expense in year 2, subtract now, DTL.">
+<text class="b m" x="282" y="20">Year 1</text><text class="b m" x="422" y="20">Year 2</text><text class="b" x="510" y="20">What the tax law does</text>
+<path class="hair" d="M10 82 H710 M10 134 H710 M10 186 H710"/>
+<text class="b" x="12" y="52">Advance</text><text class="s" x="12" y="70">deferred revenue</text><rect class="orange" x="222" y="40" width="120" height="28" rx="4"/><text class="b m" x="282" y="59">cash in</text><rect class="blue" x="362" y="40" width="120" height="28" rx="4"/><text class="w m" x="422" y="59">revenue</text><text x="510" y="52">taxed early</text><text class="b" x="510" y="70">add now: DTA</text>
+<text class="b" x="12" y="104">Warranty</text><text class="s" x="12" y="122">accrued expense</text><rect class="blue" x="222" y="92" width="120" height="28" rx="4"/><text class="w m" x="282" y="111">expense</text><rect class="orange" x="362" y="92" width="120" height="28" rx="4"/><text class="b m" x="422" y="111">cash out</text><text x="510" y="104">deducted late</text><text class="b" x="510" y="122">add now: DTA</text>
+<text class="b" x="12" y="156">Sale, cash later</text><text class="s" x="12" y="174">accrued revenue</text><rect class="blue" x="222" y="144" width="120" height="28" rx="4"/><text class="w m" x="282" y="163">revenue</text><rect class="orange" x="362" y="144" width="120" height="28" rx="4"/><text class="b m" x="422" y="163">cash in</text><text x="510" y="156">taxed late</text><text class="b" x="510" y="174">subtract now: DTL</text>
+<text class="b" x="12" y="208">Rent paid early</text><text class="s" x="12" y="226">deferred expense</text><rect class="orange" x="222" y="196" width="120" height="28" rx="4"/><text class="b m" x="282" y="215">cash out</text><rect class="blue" x="362" y="196" width="120" height="28" rx="4"/><text class="w m" x="422" y="215">expense</text><text x="510" y="208">deducted early</text><text class="b" x="510" y="226">subtract now: DTL</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 18-2. Our four examples: the cash (orange) and the books (blue)</figcaption></figure>
+<p>In these examples the tax law follows the cash. In real life it does not always do that. But the question stays the same: <em>in which year do the books count it, and in which year does the tax law count it?</em></p>
+<h3 class="subsection-title">6.2 The Table</h3>
+<p>Now you can understand every cell of this table. Read each column from the top to the bottom. Each one is a short story.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The four patterns"><table class="data"><caption>The four patterns</caption>
+<thead><tr><th scope="col"></th><th scope="col">DTA: deferred revenue</th><th scope="col">DTA: accrued expense</th><th scope="col">DTL: accrued revenue</th><th scope="col">DTL: deferred expense</th></tr></thead><tbody>
+<tr><td>Prime example</td><td>Advances</td><td>Warranties</td><td>Installment sales</td><td>Depreciation, faster for tax</td></tr>
+<tr><td>In the books</td><td>Future revenue</td><td>Current expense</td><td>Current revenue</td><td>Future expense</td></tr>
+<tr><td>In the tax law</td><td>Currently taxable</td><td>Currently not deductible</td><td>Currently not taxable</td><td>Currently deductible</td></tr>
+<tr><td>This year</td><td>Add</td><td>Add</td><td>Subtract</td><td>Subtract</td></tr>
+<tr><td>Later</td><td>Deductible</td><td>Deductible</td><td>Taxable</td><td>Taxable</td></tr>
+<tr><td>Tax now, compared with the books</td><td>More</td><td>More</td><td>Less</td><td>Less</td></tr>
+</tbody></table></div>
+<p>Do not memorize the cells. Memorize the four examples, and find the rest from there. If you cannot draw this table yourself yet, try it again with the numbers of Sections 4 and 5.</p>
+<div class="tryit" id="try-two">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Four patterns, two years</div>
+<p>A company has an income of $1,000 in each of two years, before the one item that you choose. In these simple examples, the tax law follows the cash. Choose the pattern, the amount, and the tax rate. Say first: do you add or subtract in Year 1? DTA or DTL?</p>
+<div class="ctl"><label for="tw-k">Pattern</label><select id="tw-k"><option value="a">Advance: cash now, revenue later</option><option value="w" selected>Warranty: expense now, cash later</option><option value="s">Sale: revenue now, cash later</option><option value="r">Rent paid early: cash now, expense later</option></select></div>
+<div class="ctl"><label for="tw-x">Amount</label><input type="range" id="tw-x" min="100" max="800" step="100" value="400"><output id="tw-xo" for="tw-x">$400</output></div>
+<div class="ctl"><label for="tw-t">Tax rate, both years</label><input type="range" id="tw-t" min="10" max="40" step="5" value="25"><output id="tw-to" for="tw-t">25%</output></div>
+<table><thead><tr><th scope="col">Line</th><th scope="col" class="n">Year 1</th><th scope="col" class="n">Year 2</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n" id="tw-p1">600</td><td class="n" id="tw-p2">1,000</td></tr>
+<tr><td>Temporary difference</td><td class="n" id="tw-d1">400</td><td class="n" id="tw-d2">(400)</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n" id="tw-i1">1,000</td><td class="n" id="tw-i2">600</td></tr>
+<tr><td>ITE–C</td><td class="n" id="tw-c1">250</td><td class="n" id="tw-c2">150</td></tr>
+<tr><td>ITE–D (a credit is in parentheses)</td><td class="n" id="tw-e1">(100)</td><td class="n" id="tw-e2">100</td></tr>
+<tr class="tot"><td>Income tax expense</td><td class="n" id="tw-s1">150</td><td class="n" id="tw-s2">250</td></tr>
+</tbody></table>
+<p class="say" id="tw-s" aria-live="polite">Add 400 now, subtract 400 later. At the end of Year 1 there is a DTA of $100, and at the end of Year 2 it is zero. In both years, the income tax expense is the pretax financial income × 25%.</p>
+</div>
+<h3 class="subsection-title">6.3 The Same Answer from the Balance Sheet</h3>
+<p>There is a second way to find the family, and it needs only the end of Year 1. Remember the definition: a temporary difference is the difference between the amount in the books and the tax basis. So let us look.</p>
+<p>How much is the warranty liability in the books? 400. And its tax basis? Zero, because the tax law does not know this liability yet. How much is the prepaid rent in the books? 400. How much is left to deduct for tax? Nothing. So its tax basis is zero.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The end of Year 1 in our four examples"><table class="data"><caption>The end of Year 1 in our four examples</caption>
+<thead><tr><th scope="col">Account</th><th class="n" scope="col">In the books</th><th class="n" scope="col">Tax basis</th><th scope="col">Deferred tax</th></tr></thead><tbody>
+<tr><td>Deferred Revenue, a liability</td><td class="n">400</td><td class="n">0</td><td>DTA</td></tr>
+<tr><td>Warranty Liability</td><td class="n">400</td><td class="n">0</td><td>DTA</td></tr>
+<tr><td>Accounts Receivable, an asset</td><td class="n">400</td><td class="n">0</td><td>DTL</td></tr>
+<tr><td>Prepaid Rent, an asset</td><td class="n">400</td><td class="n">0</td><td>DTL</td></tr>
+</tbody></table></div>
+<p>A <em>liability</em> that is larger in the books gives you a DTA. An <em>asset</em> that is larger in the books gives you a DTL. Turn the comparison around, and the answer turns around too.</p>
+<h3 class="subsection-title">6.4 A New Item? Find the Pattern</h3>
+<p>There are many other temporary differences. Do not learn a long list. Draw the two families with the four examples, and ask which one looks like your new item.</p>
+<p>Take the <strong>equity method</strong> from Chapter 16. You record your part of the other company’s net income. Does cash come in? No. But you recognize the income. What is this similar to? Income first, cash later: it is an accrued revenue. So it is like an installment sale, a DTL. (Here the tax law waits for the dividend. We ignore the dividends received deduction, because that part would never be taxed.)</p>
+<p>Or take a <strong>pension plan</strong>. You have not learned pensions yet, but you can guess. A company pays more into the plan this year than it shows as pension expense, and it deducts what it pays. Cash first, expense later. It is like faster depreciation, a DTL.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="More items, and the pattern behind them (in the year in which they are new)"><table class="data"><caption>More items, and the pattern behind them (in the year in which they are new)</caption>
+<thead><tr><th scope="col">Item</th><th scope="col">Looks like</th><th scope="col">This year</th><th scope="col">Deferred tax</th></tr></thead><tbody>
+<tr><td>Rent or subscriptions received in advance, taxed when received</td><td>Advance</td><td>Add</td><td>DTA</td></tr>
+<tr><td>A loss from a lawsuit, recorded now and deductible when it is paid</td><td>Warranty</td><td>Add</td><td>DTA</td></tr>
+<tr><td>Restructuring costs, expensed now and deductible later</td><td>Warranty</td><td>Add</td><td>DTA</td></tr>
+<tr><td>An unrealized holding loss on trading bonds, deductible only at the sale</td><td>Warranty: loss now, deduction later</td><td>Add</td><td>DTA</td></tr>
+<tr><td>Income under the equity method, above the dividends</td><td>Installment sale</td><td>Subtract</td><td>DTL</td></tr>
+<tr><td>Long-term construction, if a part of the profit is taxed later</td><td>Installment sale</td><td>Subtract</td><td>DTL</td></tr>
+<tr><td>An unrealized holding gain on trading bonds, taxable only at the sale</td><td>Installment sale: gain now, tax later</td><td>Subtract</td><td>DTL</td></tr>
+<tr><td>Pension contributions above the pension expense, deducted now</td><td>Faster depreciation</td><td>Subtract</td><td>DTL</td></tr>
+</tbody></table></div>
+<p>(What about the unrealized gain of an available-for-sale bond? If the tax law waits for the sale, it is a temporary difference too. But the gain is in OCI, and not in your pretax financial income. So its tax effect goes to OCI as well. That is why Chapter 16 said “before tax.”)</p>
+<div class="callout quick-check" id="qc-18-07" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 7</div>
+<p class="qc-q">You go from pretax financial income to taxable income. All items are new this year, and the tax rules of Sections 3 and 6.4 apply. (The company gets the money from the life insurance. The lawsuit is deductible when it is paid. The rent is taxed when it is received.) In which group do you <em>add</em> all three items?</p>
+<ul class="choices">
+  <li><b>A.</b> Installment sales, a loss from a lawsuit that is not paid yet, estimated warranty costs</li>
+  <li><b>B.</b> Municipal interest, a fine for polluting, rent received in advance</li>
+  <li class="correct"><b>C.</b> Rent received in advance, estimated warranty costs, a fine for polluting</li>
+  <li><b>D.</b> Faster tax depreciation, life insurance premiums on officers, a loss from a lawsuit that is not paid yet</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. Rent received in advance, estimated warranty costs, a fine for polluting.</b> The rent is taxable now, but not in the books yet: add. The warranty costs and the fine are expenses in the books, but not deductible now: add.</p>
+<ul class="why">
+  <li><b>A.</b> The lawsuit and the warranty are added. But the income from installment sales is taxed later: subtract.</li>
+  <li><b>B.</b> The fine and the rent are added. But municipal interest is not taxable: subtract.</li>
+  <li><b>D.</b> The premiums and the lawsuit are added. But the extra depreciation is deductible now: subtract.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">6.5 On the Balance Sheet</h3>
+<p>At the end of the year, a company has two T-accounts in its ledger: a DTA of $90 and a DTL of $150. Do you see both of them on the balance sheet? Normally not. The balance sheet shows only the net amount: a deferred tax liability of <strong>$60</strong>. (If there is a valuation allowance, subtract it from the DTA first. It comes in Section 11.)</p>
+<p>So listen to the question carefully. “What is the DTL of this company?” 150. “What is the DTL on its balance sheet?” 60. The notes still show the totals of both sides.</p>
+<p>And where does it stand? If the balance sheet has a current and a noncurrent part, always in the <strong>noncurrent</strong> part. It does not matter whether the difference comes back next year or in ten years. Years ago, companies had to split it into a current and a noncurrent part. Not anymore.</p>
+<p>There is one limit. You net only what belongs to the same taxpayer and the same government. A DTL for the federal income tax and a DTA for the income tax of a state stay separate.</p>
+<h3 class="subsection-title">6.6 Two Meanings of “Benefit”</h3>
+<p>When a DTA arises, you <em>credit</em> <span class="nb">ITE–D</span>. But what is the normal balance of an expense? A debit. So an expense account on the credit side makes the total expense smaller. That is why many statements call it a <strong>deferred tax benefit</strong>. Later, when the DTA is used up, you debit <span class="nb">ITE–D</span>, and it is a <strong>deferred tax expense</strong>.</p>
+<p>Does this mean that a DTA is a benefit now and a burden later? Only from the point of view of the account <span class="nb">ITE–D</span>. A DTA is an asset because it helps you in the <em>future</em>: less tax to pay. So do not mix up the two questions. “Why is it an asset?” is a question about the future tax. “Debit or credit?” is a question about this year’s entry.</p>
+<p>And the DTL? It is exactly the opposite. When it arises, you debit <span class="nb">ITE–D</span>: an expense. When it goes away, you credit <span class="nb">ITE–D</span>: a benefit. Does this mean that the liability was good for you? No! You are only looking at the expense account.</p>
+<div class="callout quick-check" id="qc-18-08" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 8</div>
+<p class="qc-q">A corporation’s ledger shows these balances at year-end. Federal income tax: a DTA of $80 and a DTL of $200. Income tax of one state: a DTA of $25 and a DTL of $10. There is no valuation allowance. What is on the balance sheet?</p>
+<ul class="choices">
+  <li><b>A.</b> One noncurrent deferred tax liability of $105</li>
+  <li><b>B.</b> A noncurrent deferred tax asset of $105 and a noncurrent deferred tax liability of $210</li>
+  <li><b>C.</b> A noncurrent deferred tax liability of $120 and a current deferred tax asset of $15</li>
+  <li class="correct"><b>D.</b> A noncurrent deferred tax liability of $120 and a noncurrent deferred tax asset of $15</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. A noncurrent deferred tax liability of $120 and a noncurrent deferred tax asset of $15.</b> Federal: 200 − 80 = 120, a liability. State: 25 − 10 = 15, an asset. These are two governments, so the two amounts stay separate.</p>
+<ul class="why">
+  <li><b>A.</b> This nets everything: 210 − 105. But you cannot net federal and state taxes.</li>
+  <li><b>B.</b> This nets nothing.</li>
+  <li><b>C.</b> The amounts are right, but a deferred tax is never current.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-etr">7. The Effective Tax Rate</h2>
+<h3 class="subsection-title">7.1 Only Permanent Differences</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Hexworth Glass</div>
+<p>Pretax financial income for 2027 is <strong>$500,000</strong>. It includes tax-exempt revenue of <strong>$60,000</strong> and nondeductible expenses of <strong>$20,000</strong>. The tax rate is <strong>30%</strong>.</p>
+</div>
+<p>What kind of differences are these? Just interpret the words literally. Tax-exempt: it will never be taxed. Subtract it. Nondeductible: you can never deduct it. Add it back. Both are permanent.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Hexworth Glass, 2027"><table class="data"><caption>Hexworth Glass, 2027</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">Amount</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">500,000</td></tr>
+<tr><td>Permanent: tax-exempt revenue</td><td class="n">(60,000)</td></tr>
+<tr><td>Permanent: nondeductible expenses</td><td class="n">20,000</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">460,000</td></tr>
+<tr><td><span class="nb">ITE–C</span> (460,000 × 30%)</td><td class="n">138,000</td></tr>
+<tr><td><span class="nb">ITE–D</span></td><td class="n">0</td></tr>
+<tr class="tot"><td>Income tax expense</td><td class="n">138,000</td></tr>
+</tbody></table></div>
+<p>There is no deferred tax here. Both differences are permanent, so nothing comes back later. And the net income? Be careful. You do not subtract the 138,000 from the taxable income. You subtract it from the pretax financial income: 500,000 − 138,000 = <strong>$362,000</strong>.</p>
+<p>Now let us introduce one new number.</p>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Effective tax rate</div>
+<p class="eq"><span class="frac"><span>Income tax expense</span><span>Pretax financial income</span></span> = <span class="frac"><span>138,000</span><span>500,000</span></span> = <strong>27.6%</strong></p>
+</div>
+<p>It is easy to put the wrong number on the top. Is it the net income? No. 362,000 ÷ 500,000 is the part that the company <em>keeps</em>. The tax expense goes on the top, and it is the total, not only the current part.</p>
+<p>The tax rate in the law, the <strong>enacted rate</strong>, is 30%. But the income statement shows 27.6%. Why?</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 18-3 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 224" role="img" aria-label="30% of 500,000 is 150,000. The tax-exempt revenue takes away 18,000. The nondeductible expenses add 6,000. The income tax expense is 138,000, which is 27.6% of 500,000.">
+<path class="ax" d="M30 176 H700"/>
+<rect class="grey" x="50" y="46" width="110" height="130"/><rect class="green" x="220" y="46" width="110" height="15.6"/><rect class="orange" x="390" y="56.4" width="110" height="5.2"/><rect class="blue" x="560" y="56.4" width="110" height="119.6"/>
+<path class="hair" d="M160 46 H220 M330 61.6 H390 M500 56.4 H560"/>
+<text class="b m" x="105" y="36">150,000</text><text class="b m" x="275" y="36">−18,000</text><text class="b m" x="445" y="46">+6,000</text><text class="b m" x="615" y="46">138,000</text>
+<text class="s m" x="105" y="196">500,000 × 30%</text><text class="s m" x="275" y="196">tax-exempt revenue</text><text class="s m" x="275" y="214">60,000 × 30%</text><text class="s m" x="445" y="196">nondeductible expenses</text><text class="s m" x="445" y="214">20,000 × 30%</text><text class="s m" x="615" y="196">income tax expense</text><text class="s m" x="615" y="214">27.6% of 500,000</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 18-3. Hexworth: from 30% of the book income to the income tax expense</figcaption></figure>
+<p>Because of the permanent differences! Without them, the taxable income would be 500,000, and the tax would be exactly 30% of it.</p>
+<h3 class="subsection-title">7.2 Only Temporary Differences</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Keldale Software</div>
+<p>Pretax financial income for 2027 is <strong>$600,000</strong>. The tax rate is <strong>30%</strong>, this year and in all later years. There were no deferred taxes before.</p>
+<ol>
+  <li>The income includes revenue of <strong>$70,000</strong> that will not be taxable until a future period.</li>
+  <li>An amount of <strong>$50,000</strong> is deductible this year. It will be expensed in a future period.</li>
+</ol>
+</div>
+<p>Read slowly. The first one is easy. The revenue is in the books, but it is <em>not taxable until later</em>. Subtract 70,000. Is it permanent or temporary? The word “until” tells you. It comes back.</p>
+<p>The second one confuses many people. “Why should I subtract the 50,000? We cannot expense it this year!” Right, but remember: expense and deduction are two different words. <em>Deductible this year</em> means: subtract it this year when you compute the taxable income. <em>Will be expensed</em> means: the books show the expense later. So it is like the rent that you paid early. Do not overcomplicate it. Does it say deductible <em>this year</em>? Then subtract it this year.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Keldale Software, 2027"><table class="data"><caption>Keldale Software, 2027</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">This year</th><th class="n" scope="col">Future</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">600,000</td><td class="n"></td></tr>
+<tr><td>Temporary: revenue that is taxable later</td><td class="n">(70,000)</td><td class="n">70,000</td></tr>
+<tr><td>Temporary: deductible now, expensed later</td><td class="n">(50,000)</td><td class="n">50,000</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">480,000</td><td class="n"></td></tr>
+<tr><td>Future taxable amount</td><td class="n"></td><td class="n">120,000</td></tr>
+</tbody></table></div>
+<p>When you write (70,000) on the left, write 70,000 on the right <em>at once</em>. Then you cannot forget the deferred tax. The ending balance of the DTL is 120,000 × 30% = 36,000, and the account starts at zero.</p>
+<table class="je"><caption>Keldale Software, December 31, 2027</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(480,000 × 30%)</small></td><td class="n">144,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">144,000</td></tr>
+<tr class="why"><td colspan="3">The deferred tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span> <small>(120,000 × 30%)</small></td><td class="n">36,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Liability</td><td class="n"></td><td class="n">36,000</td></tr>
+</tbody></table>
+<p>The income tax expense is 144,000 + 36,000 = 180,000. The net income is 600,000 − 180,000 = <strong>$420,000</strong>. And the effective tax rate? 180,000 ÷ 600,000 = <strong>30%</strong>. Does this number ring a bell? It is the enacted rate!</p>
+<h3 class="subsection-title">7.3 Which Difference Changes the Rate?</h3>
+<p>Suppose that the tax rate stays the same and no valuation allowance changes. Then a temporary difference only moves tax between <span class="nb">ITE–C</span> and <span class="nb">ITE–D</span>. You pay less now? Then the deferred part goes up. You pay more now? Then the deferred part goes down. The total stays the same. A permanent difference is different. The tax-exempt revenue is never taxed, not now and not later. Nothing makes up for it. So the total changes.</p>
+<p><strong>If the effective rate is not the enacted rate, look for the permanent differences first.</strong> (Other things can do it too: a change of the tax rate, a change of the valuation allowance, or a tax credit. The first two come later in this chapter.)</p>
+<div class="tryit" id="try-etr">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Move the differences, watch the rate</div>
+<p>Pretax financial income is $200,000. The enacted rate is 25% in all years, and there were no deferred taxes before. Move one slider at a time. Which one changes the effective tax rate? (No valuation allowance, no tax credits.)</p>
+<div class="ctl"><label for="et-p">Permanent differences</label><input type="range" id="et-p" min="-60000" max="60000" step="10000" value="-20000"><output id="et-po" for="et-p">subtract 20,000</output></div>
+<div class="ctl"><label for="et-t">New temporary differences</label><input type="range" id="et-t" min="-60000" max="60000" step="10000" value="-40000"><output id="et-to" for="et-t">subtract 40,000</output></div>
+<table><tbody>
+<tr><td>Taxable income</td><td class="n" id="et-i">140,000</td></tr>
+<tr><td>ITE–C</td><td class="n" id="et-c">35,000</td></tr>
+<tr><td>ITE–D (a credit is in parentheses)</td><td class="n" id="et-d">10,000</td></tr>
+<tr class="tot"><td>Income tax expense</td><td class="n" id="et-e">45,000</td></tr>
+<tr><td>Net income</td><td class="n" id="et-n">155,000</td></tr>
+<tr class="tot"><td>Effective tax rate</td><td class="n" id="et-r">22.5%</td></tr>
+</tbody></table>
+<p class="say" id="et-s" aria-live="polite">The permanent differences make the effective rate lower than 25%. The temporary differences only move tax between ITE–C and ITE–D.</p>
+</div>
+<div class="callout quick-check" id="qc-18-09" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 9</div>
+<p class="qc-q">Pretax financial income is $150,000, after a fine of $30,000 that is not deductible. There are no other differences. The enacted tax rate is 20%. What is the effective tax rate?</p>
+<ul class="choices two">
+  <li><b>A.</b> 16%</li>
+  <li><b>B.</b> 20%</li>
+  <li class="correct"><b>C.</b> 24%</li>
+  <li><b>D.</b> 76%</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. 24%.</b> Taxable income: 150,000 + 30,000 = 180,000. Tax: 180,000 × 20% = 36,000. Effective rate: 36,000 ÷ 150,000 = 24%.</p>
+<ul class="why">
+  <li><b>A.</b> This subtracts the fine: 120,000 × 20% = 24,000, and 24,000 ÷ 150,000 = 16%.</li>
+  <li><b>B.</b> This divides by the taxable income: 36,000 ÷ 180,000. Here that always gives you back the enacted rate.</li>
+  <li><b>D.</b> This puts the net income on the top: 114,000 ÷ 150,000.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-18-10" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 10</div>
+<p class="qc-q">Pretax financial income is $400,000. It includes tax-exempt municipal interest of $40,000. The depreciation for tax is $60,000 higher than in the books, and this will come back later. The tax rate is 25% in all years, and there were no deferred taxes before. What is the effective tax rate?</p>
+<ul class="choices two">
+  <li><b>A.</b> 18.75%</li>
+  <li class="correct"><b>B.</b> 22.5%</li>
+  <li><b>C.</b> 25%</li>
+  <li><b>D.</b> 30%</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. 22.5%.</b> Taxable income: 400,000 − 40,000 − 60,000 = 300,000, so <span class="nb">ITE–C</span> is 75,000. <span class="nb">ITE–D</span> is 60,000 × 25% = 15,000. Together 90,000, and 90,000 ÷ 400,000 = 22.5%.</p>
+<ul class="why">
+  <li><b>A.</b> This takes only the current part: 75,000 ÷ 400,000.</li>
+  <li><b>C.</b> This forgets that the interest is never taxed.</li>
+  <li><b>D.</b> This divides by the taxable income: 90,000 ÷ 300,000.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-long">8. A Long Problem Is Many Short Ones</h2>
+<h3 class="subsection-title">8.1 Make the Table</h3>
+<p>In real life a company has many differences in one year. Do the problems get harder? Not really. They only get longer. Have the habit of making the table. If you cannot make the table, the problem is very hard. If you can, it is almost mechanical.</p>
+<ol>
+  <li>Write the pretax financial income. Draw one column for this year and one for the future. Then take one item after the other.</li>
+  <li>Add everything up. This is the taxable income. Multiply it by the rate of <em>this year</em>: <span class="nb">ITE–C</span>.</li>
+  <li>Collect the future taxable amounts and the future deductible amounts, in two groups. Multiply them by the enacted rate of the <em>future</em>. These are the ending balances of the DTL and the DTA.</li>
+  <li>Ending balance − beginning balance = the entry to each account.</li>
+  <li><span class="nb">ITE–D</span> is the number that is missing in this entry.</li>
+</ol>
+<p>For every item, ask two questions. Permanent or temporary? Add or subtract?</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Garsdale Motors, first year of operations</div>
+<p>Pretax financial income for 2027 is <strong>$250,000</strong>. The tax rate is <strong>30%</strong>, this year and in all later years. These items are in the records of 2027:</p>
+<ol>
+  <li>Interest on tax-exempt bonds, $18,000</li>
+  <li>A fine for breaking a law, $5,000</li>
+  <li>Warranty expense of $38,000 in the books. Repairs of $12,000 were made and paid, and only these are deductible this year.</li>
+  <li>Income from installment sales: $44,000 more in the books than on the tax return</li>
+  <li>Premiums for life insurance on officers, $8,000 (the company gets the money)</li>
+  <li>Depreciation: $60,000 in the books, $96,000 for tax</li>
+  <li>A loss of $24,000 from a lawsuit, recorded but not paid yet. It is deductible when it is paid.</li>
+</ol>
+</div>
+<p>Try it alone first. Then compare.</p>
+<p><strong>Item 3.</strong> In Section 4, one year had the whole expense, and the other year had the whole cash. In real life both happen every year. So it is always the <em>difference</em> that counts. The books subtracted 38,000. The tax law allows 12,000. So 26,000 was subtracted too much. Add it back.</p>
+<p><strong>Item 6.</strong> The same idea. Do you subtract 96,000? No! The books have already subtracted 60,000. The tax law wants to subtract 96,000. So subtract only 36,000 more.</p>
+<p><strong>Item 7.</strong> A lawsuit is like a warranty. You recognize the loss before you pay. The same mechanics: add it, DTA.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Garsdale Motors, 2027"><table class="data"><caption>Garsdale Motors, 2027</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">This year</th><th class="n" scope="col">Future</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">250,000</td><td class="n"></td></tr>
+<tr><td>Permanent: tax-exempt interest</td><td class="n">(18,000)</td><td class="n"></td></tr>
+<tr><td>Permanent: fine</td><td class="n">5,000</td><td class="n"></td></tr>
+<tr><td>Temporary: warranty (38,000 − 12,000)</td><td class="n">26,000</td><td class="n">(26,000)</td></tr>
+<tr><td>Temporary: installment sales</td><td class="n">(44,000)</td><td class="n">44,000</td></tr>
+<tr><td>Permanent: life insurance premiums</td><td class="n">8,000</td><td class="n"></td></tr>
+<tr><td>Temporary: depreciation (96,000 − 60,000)</td><td class="n">(36,000)</td><td class="n">36,000</td></tr>
+<tr><td>Temporary: lawsuit</td><td class="n">24,000</td><td class="n">(24,000)</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">215,000</td><td class="n"></td></tr>
+</tbody></table></div>
+<p>Look at the right column. The permanent differences have nothing there, because nothing comes back. The others fall into two groups. Do not mix them.</p>
+<ul>
+  <li>Future deductible: 26,000 + 24,000 = 50,000. DTA: 50,000 × 30% = <strong>15,000</strong>.</li>
+  <li>Future taxable: 44,000 + 36,000 = 80,000. DTL: 80,000 × 30% = <strong>24,000</strong>.</li>
+</ul>
+<h3 class="subsection-title">8.2 One Entry for Both</h3>
+<p>Why does the problem say “first year of operations”? Because then both accounts start at zero, and the ending balance is the whole entry. Always look for these words! Write down the DTA and the DTL first. Then plug the number that is missing.</p>
+<table class="je"><caption>Garsdale Motors, December 31, 2027</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(215,000 × 30%)</small></td><td class="n">64,500</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">64,500</td></tr>
+<tr class="why"><td colspan="3">The deferred tax</td></tr>
+<tr class="dr"><td>Deferred Tax Asset</td><td class="n">15,000</td><td class="n"></td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span> <small>(the plug)</small></td><td class="n">9,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Liability</td><td class="n"></td><td class="n">24,000</td></tr>
+</tbody></table>
+<p>Both parts are debits, so add them: 64,500 + 9,000 = 73,500. If <span class="nb">ITE–D</span> is on the credit side, subtract it. The net income is 250,000 − 73,500 = <strong>$176,500</strong>.</p>
+<p>Many books put the two entries into one, with only one account, Income Tax Expense. It is not wrong. But practice with two entries. Sooner or later you need the current part and the deferred part separately.</p>
+<p>Now check it. The rate is the same in all years. So take the pretax financial income, adjust it for the permanent differences only, and multiply: (250,000 − 18,000 + 5,000 + 8,000) × 30% = 245,000 × 30% = 73,500. It fits!</p>
+<p>Do you want to see this table in real life? Open the tax return of a corporation, Form 1120. <strong>Schedule M-1</strong> walks from the net income in the books to the taxable income (before the loss deduction and the special deductions). A corporation with total assets of $10 million or more generally uses a longer version, Schedule M-3.</p>
+<div class="callout quick-check" id="qc-18-11" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 11</div>
+<p class="qc-q">This year, a company buys a machine. Its cost is the same in the books and for tax. The depreciation of the first year is $48,000 in the books, but only $30,000 for tax. The other $18,000 is deductible later. What do you do on the way to the taxable income, and what do you get?</p>
+<ul class="choices">
+  <li><b>A.</b> Subtract $18,000; a DTL</li>
+  <li><b>B.</b> Subtract $30,000; a DTL</li>
+  <li class="correct"><b>C.</b> Add $18,000; a DTA</li>
+  <li><b>D.</b> Add $48,000; a DTA</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. Add $18,000; a DTA.</b> The books subtracted 18,000 too much for this year. Add it back. It is deductible in the future, so it is a DTA.</p>
+<ul class="why">
+  <li><b>A.</b> This would be right if the <em>tax</em> depreciation were higher. So do not learn “depreciation is a DTL.” Look at which number is bigger.</li>
+  <li><b>B.</b> This subtracts the 30,000 a second time. It is inside the 48,000 already.</li>
+  <li><b>D.</b> This adds back everything and forgets that 30,000 is deductible now.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">8.3 What If the Rate Changes Next Year?</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Linfield Clinics, first year of operations</div>
+<p>Pretax financial income for 2027 is <strong>$600,000</strong>. The tax rate is <strong>20%</strong> for 2027. A law that is already enacted sets it at <strong>25%</strong> for 2028 and all later years. The records show:</p>
+<ul>
+  <li>Business meals with partners, $14,000 (50% deductible)</li>
+  <li>Tax depreciation that is $40,000 higher than the depreciation in the books</li>
+  <li>Interest on a tax-exempt municipal bond, $9,000</li>
+  <li>Rent of $12,000 received from a tenant for 2028. The tax law taxes it when it is received.</li>
+</ul>
+<p>Linfield made estimated tax payments of <strong>$90,000</strong> for 2027.</p>
+</div>
+<div class="tscroll" tabindex="0" role="region" aria-label="Linfield Clinics, 2027"><table class="data"><caption>Linfield Clinics, 2027</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">2027 (20%)</th><th class="n" scope="col">Future (25%)</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">600,000</td><td class="n"></td></tr>
+<tr><td>Permanent: meals (50% of 14,000)</td><td class="n">7,000</td><td class="n"></td></tr>
+<tr><td>Temporary: depreciation</td><td class="n">(40,000)</td><td class="n">40,000</td></tr>
+<tr><td>Permanent: municipal interest</td><td class="n">(9,000)</td><td class="n"></td></tr>
+<tr><td>Temporary: rent received in advance</td><td class="n">12,000</td><td class="n">(12,000)</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">570,000</td><td class="n"></td></tr>
+</tbody></table></div>
+<p>The current tax is easy: 570,000 × 20% = 114,000. Now the deferred tax. Do you multiply by 20%? You cannot! The right column is the <em>future</em>. The 40,000 will be taxed in a year with a rate of 25%. So the company will really pay 10,000 for it, not 8,000. Each column has its own rate.</p>
+<table class="je"><caption>Linfield Clinics, December 31, 2027</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(570,000 × 20%)</small></td><td class="n">114,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Prepaid Income Taxes</td><td class="n"></td><td class="n">90,000</td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">24,000</td></tr>
+<tr class="why"><td colspan="3">The deferred tax</td></tr>
+<tr class="dr"><td>Deferred Tax Asset <small>(12,000 × 25%)</small></td><td class="n">3,000</td><td class="n"></td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span> <small>(the plug)</small></td><td class="n">7,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Liability <small>(40,000 × 25%)</small></td><td class="n"></td><td class="n">10,000</td></tr>
+</tbody></table>
+<p>The income tax expense is 114,000 + 7,000 = 121,000, and the net income is 600,000 − 121,000 = <strong>$479,000</strong>. Do not add the 24,000. This is only what Linfield still owes.</p>
+<p>And the check? (600,000 + 7,000 − 9,000) × 20% = 119,600. It is off by 1,400! Is this a mistake? No. The net amount of 40,000 − 12,000 = 28,000 is taxed later, at a rate that is 5 points higher: 28,000 × 5% = 1,400. So the simple check is safe only if the rate stays the same.</p>
+<p>Which future rate do you take? The <strong>enacted</strong> one. This means that the law is made, even if it starts later. A plan or a proposal is not enough. And by the way, we never discount a deferred tax to its present value, even if it comes back in ten years.</p>
+<div class="callout quick-check" id="qc-18-12" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 12</div>
+<p class="qc-q">At the end of this year, a company has a future taxable amount of $80,000. It will be taxed in two years. This year’s tax rate is 20%. A law enacted this year sets the rate at 24% for all later years. Some politicians want 30%. What is the DTL?</p>
+<ul class="choices two">
+  <li><b>A.</b> $16,000</li>
+  <li class="correct"><b>B.</b> $19,200</li>
+  <li><b>C.</b> $24,000</li>
+  <li><b>D.</b> $80,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. $19,200.</b> 80,000 × 24% = 19,200. This is the enacted rate of the year in which the amount will be taxed.</p>
+<ul class="why">
+  <li><b>A.</b> This uses this year’s rate. But the 80,000 is not taxed this year.</li>
+  <li><b>C.</b> This uses a rate that is only a proposal.</li>
+  <li><b>D.</b> This forgets the rate.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-difference">9. Only the Difference Counts: Bad Debts and Installment Sales</h2>
+<h3 class="subsection-title">9.1 Bad Debts</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Farnley Supply, first year</div>
+<p>Farnley sells goods for <strong>$50,000</strong> on account. (To keep it short, we leave out the cost of the goods and all other costs.) It estimates bad debts of <strong>$4,000</strong>. During the year it writes off <strong>$2,800</strong>, and it collects $41,000.</p>
+</div>
+<p>Put the four entries in order.</p>
+<table class="je"><caption>Farnley Supply, the whole year</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The sales</td></tr>
+<tr class="dr"><td>Accounts Receivable</td><td class="n">50,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Sales Revenue</td><td class="n"></td><td class="n">50,000</td></tr>
+<tr class="why"><td colspan="3">The estimate</td></tr>
+<tr class="dr"><td>Bad Debt Expense</td><td class="n">4,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Allowance for Doubtful Accounts</td><td class="n"></td><td class="n">4,000</td></tr>
+<tr class="why"><td colspan="3">The write-off</td></tr>
+<tr class="dr"><td>Allowance for Doubtful Accounts</td><td class="n">2,800</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Receivable</td><td class="n"></td><td class="n">2,800</td></tr>
+<tr class="why"><td colspan="3">The cash</td></tr>
+<tr class="dr"><td>Cash</td><td class="n">41,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Accounts Receivable</td><td class="n"></td><td class="n">41,000</td></tr>
+</tbody></table>
+<p>Do not memorize the write-off. Understand it! Why do you debit the allowance? It is the allowance for <em>doubtful</em> accounts. But now the company has given up on this money. It is not doubtful anymore. So it has to leave the account.</p>
+<div class="two-col">
+<div>
+<div class="tacct" role="group" aria-label="T-account: Accounts Receivable"><div class="tname">Accounts Receivable</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>Sales</span><span>50,000</span></div><div class="trow bal"><span>Balance</span><span>6,200</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>Write-off</span><span>2,800</span></div><div class="trow"><span>Cash</span><span>41,000</span></div></div></div></div>
+</div>
+<div>
+<div class="tacct" role="group" aria-label="T-account: Allowance for Doubtful Accounts"><div class="tname">Allowance for Doubtful Accounts</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>Write-off</span><span>2,800</span></div></div><div><span class="tsr">Credit</span><div class="trow"><span>Estimate</span><span>4,000</span></div><div class="trow bal"><span>Balance</span><span>1,200</span></div></div></div></div>
+</div>
+</div>
+<p>Now, what is the pretax financial income? Pick out the income statement accounts. Is Accounts Receivable one of them? No. The allowance? No. Only Sales Revenue and Bad Debt Expense are left: 50,000 − 4,000 = 46,000. And the taxable income? The whole sale is taxed this year. But the IRS does not accept your estimate. Normally it waits until a debt is really worthless. Suppose that this is true for the 2,800, so they are deductible this year: 50,000 − 2,800 = 47,200.</p>
+<p>How do you get from 46,000 to 47,200? Add <strong>1,200</strong>. And what is 1,200? It is the ending balance of the allowance!</p>
+<p>So a problem can show you two numbers, a bad debt expense of 4,000 and an allowance of 1,200. These are not two separate items. Ignore the expense, and take the allowance. The expense is inside the pretax financial income already, and the part that was written off is deductible. Only the rest is still an estimate. Add now, deduct later: a DTA of 1,200 × the tax rate.</p>
+<p>(In a later year, the allowance does not start at zero. Then the adjustment is the <em>change</em> of the allowance during the year. But the DTA still comes from the whole ending balance. This works if the write-offs and the tax deductions are always the same, and nobody pays a debt that was written off.)</p>
+<div class="callout quick-check" id="qc-18-13" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 13</div>
+<p class="qc-q">In its first year, a company has pretax financial income of $90,000. Its bad debt expense is $6,500, and the allowance for doubtful accounts ends with $2,000. The write-offs of the year are deductible. What do you add on the way to the taxable income?</p>
+<ul class="choices two">
+  <li class="correct"><b>A.</b> $2,000</li>
+  <li><b>B.</b> $4,500</li>
+  <li><b>C.</b> $6,500</li>
+  <li><b>D.</b> $8,500</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. $2,000.</b> The allowance is the part of the expense that is still only an estimate. This part is not deductible yet.</p>
+<ul class="why">
+  <li><b>B.</b> These are the write-offs: 6,500 − 2,000. But they are deductible this year, so do not add them back.</li>
+  <li><b>C.</b> This adds back the whole expense and forgets that 4,500 of it is deductible.</li>
+  <li><b>D.</b> This takes the two numbers as two separate items. The 2,000 is inside the 6,500.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">9.2 Installment Sales: Two Rules for One Sale</h3>
+<p>Now to the best example of a DTL. In an <strong>installment sale</strong>, the customer pays later, normally in parts. For tax, it is enough that at least one payment comes after the year of the sale.</p>
+<p>Suppose that you sell land with a gain. The buyer gets control of the land today, and you will probably collect the money. When do you recognize the gain in the books? Today, all of it. You do not wait for the installments. But for certain sales, the tax law has the <strong>installment method</strong>: you recognize the gain <em>in proportion to the cash that you collect</em>.</p>
+<p>It is a tax method. GAAP does not use it. And not every seller can use it. It is for sales of property, and normally not for the inventory of a store. A typical case is land that a company held as an investment.</p>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Coverdale Orchards sells a piece of land</div>
+<p>In 2027, Coverdale sells land that it held as an investment for <strong>$900,000</strong>. The land cost <strong>$540,000</strong>. The buyer pays <strong>$300,000</strong> in 2027 and <strong>$150,000</strong> in each of the years 2028 to 2031. Coverdale expects to collect everything. The tax rate is 25% in all years. There are no selling costs. (The buyer also pays interest. We leave it out.)</p>
+</div>
+<p>In the books, the gain of 2027 is 900,000 − 540,000 = <strong>$360,000</strong>, all of it. How much of it is taxable in 2027?</p>
+<p>Think about the end first. Suppose that the buyer pays the whole 900,000 at once. How much of the gain should be taxed? 100% of it, 360,000. So in every dollar that you collect, there is the same part of gain: 360,000 ÷ 900,000 = <strong>40%</strong>. This is the number that you need.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 18-4 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 168" role="img" aria-label="The price of 900,000 has a cost of 540,000 and a gain of 360,000. The cash of 2027, 300,000, has the same parts: 180,000 cost and 120,000 gain.">
+<text class="b" x="10" y="20">The whole price: 900,000</text><rect class="grey" x="10" y="30" width="360" height="36"/><rect class="blue" x="370" y="30" width="240" height="36"/><text class="b m" x="190" y="53">cost 540,000 (60%)</text><text class="w m" x="490" y="53">gain 360,000 (40%)</text>
+<text class="b" x="10" y="102">The cash of 2027: 300,000</text><rect class="grey" x="10" y="112" width="120" height="36"/><rect class="blue" x="130" y="112" width="80" height="36"/><text class="b m" x="70" y="135">180,000</text><text class="w m" x="170" y="135">120,000</text><text class="b" x="226" y="135">← taxable in 2027</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 18-4. Every dollar of cash has 40 cents of gain in it</figcaption></figure>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: Taxable gain under the installment method</div>
+<p class="eq"><strong>Cash collected × <span class="frac"><span>Gain</span><span>Selling price</span></span></strong> = 300,000 × <span class="frac"><span>360,000</span><span>900,000</span></span> = <strong>120,000</strong></p>
+</div>
+<p>(The tax law divides by the <em>contract price</em>. In our examples, this is the selling price. It can be different, for example when the buyer takes over a loan on the land. In our examples, leave out the interest.)</p>
+<p>(Here the fraction is a nice 40%. If it is 46.666…%, do not round it to 47%. You would tax more gain than there is. Keep the fraction, and round only at the end.)</p>
+<p>The books say 360,000, and the tax law says 120,000. Subtract 240,000. It is taxable in the future: a DTL of 240,000 × 25% = <strong>$60,000</strong>.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Coverdale’s land over five years"><table class="data"><caption>Coverdale’s land over five years</caption>
+<thead><tr><th scope="col">Year</th><th class="n" scope="col">Cash</th><th class="n" scope="col">Gain, books</th><th class="n" scope="col">Gain, tax</th><th class="n" scope="col">Adjustment</th><th class="n" scope="col">Still taxable later</th><th class="n" scope="col">DTL</th></tr></thead><tbody>
+<tr><td>2027</td><td class="n">300,000</td><td class="n">360,000</td><td class="n">120,000</td><td class="n">(240,000)</td><td class="n">240,000</td><td class="n">60,000</td></tr>
+<tr><td>2028</td><td class="n">150,000</td><td class="n">0</td><td class="n">60,000</td><td class="n">60,000</td><td class="n">180,000</td><td class="n">45,000</td></tr>
+<tr><td>2029</td><td class="n">150,000</td><td class="n">0</td><td class="n">60,000</td><td class="n">60,000</td><td class="n">120,000</td><td class="n">30,000</td></tr>
+<tr><td>2030</td><td class="n">150,000</td><td class="n">0</td><td class="n">60,000</td><td class="n">60,000</td><td class="n">60,000</td><td class="n">15,000</td></tr>
+<tr><td>2031</td><td class="n">150,000</td><td class="n">0</td><td class="n">60,000</td><td class="n">60,000</td><td class="n">0</td><td class="n">0</td></tr>
+<tr class="tot"><td>Total</td><td class="n">900,000</td><td class="n">360,000</td><td class="n">360,000</td><td class="n">0</td><td class="n"></td><td class="n"></td></tr>
+</tbody></table></div>
+<p>If you collect everything, the total gain is 360,000 on both sides. Only the years are different.</p>
+<h3 class="subsection-title">9.3 Put It into the Equation</h3>
+<p>You may also see the installment method written as journal entries. These entries are not in the GAAP books. They show how the tax computation thinks.</p>
+<table class="je"><caption>How the tax computation sees the sale in 2027</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">First take the whole gain out</td></tr>
+<tr class="dr"><td>Gain on Sale of Land</td><td class="n">360,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Gross Profit</td><td class="n"></td><td class="n">360,000</td></tr>
+<tr class="why"><td colspan="3">Then bring back the part for the cash of 2027</td></tr>
+<tr class="dr"><td>Deferred Gross Profit</td><td class="n">120,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Realized Gross Profit on Installment Sales</td><td class="n"></td><td class="n">120,000</td></tr>
+</tbody></table>
+<p>What kind of account is <strong>Deferred Gross Profit</strong>? Whenever you see a new entry, put it into the basic accounting equation.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The sale in the equation"><table class="data"><caption>The sale in the equation</caption>
+<thead><tr><th scope="col">Step</th><th scope="col">Assets</th><th class="n" scope="col">Liabilities</th><th class="n" scope="col">Stockholders’ equity</th></tr></thead><tbody>
+<tr><td>The sale in the books</td><td>+900,000 − 540,000 = +360,000</td><td class="n">0</td><td class="n">+360,000</td></tr>
+<tr><td>Take the gain out</td><td>−360,000</td><td class="n">0</td><td class="n">−360,000</td></tr>
+<tr><td>Bring back the part of 2027</td><td>+120,000</td><td class="n">0</td><td class="n">+120,000</td></tr>
+<tr class="tot"><td>Together, as the tax computation sees it</td><td>+120,000</td><td class="n">0</td><td class="n">+120,000</td></tr>
+</tbody></table></div>
+<p>The first entry takes the gain out of equity. To keep the balance, the assets have to go down by 360,000 too. So Deferred Gross Profit is a contra account to the receivable. It holds the profit that you did not collect yet. Every year a part of it becomes <em>realized</em>. (And the cash? One asset goes up, and another asset goes down. Nothing happens to the total.)</p>
+<p>So how much is left in Deferred Gross Profit at the end of 2027? 360,000 − 120,000 = 240,000. Have you seen this number before? It is exactly the gain that is still taxable later! In each of the next four years, another 60,000 becomes realized. Then the account is zero.</p>
+<div class="tryit" id="try-inst">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: How much gain is in the cash?</div>
+<p>Land is sold for $900,000, and at least one payment comes after this year. Choose what the land cost, and how much cash comes in this year. The tax rate is 25% in all years. The books show the whole gain this year, and the installment method is allowed.</p>
+<div class="ctl"><label for="in-c">Cost of the land</label><input type="range" id="in-c" min="270000" max="810000" step="90000" value="540000"><output id="in-co" for="in-c">$540,000</output></div>
+<div class="ctl"><label for="in-h">Cash this year</label><input type="range" id="in-h" min="0" max="850000" step="50000" value="300000"><output id="in-ho" for="in-h">$300,000</output></div>
+<table><tbody>
+<tr><td>Gain in the books, this year</td><td class="n" id="in-g">360,000</td></tr>
+<tr><td>Gain in every dollar of cash</td><td class="n" id="in-r">40%</td></tr>
+<tr><td>Taxable gain, this year</td><td class="n" id="in-t">120,000</td></tr>
+<tr><td>Adjustment on the way to the taxable income</td><td class="n" id="in-a">(240,000)</td></tr>
+<tr class="tot"><td>DTL at the end of the year</td><td class="n" id="in-d">60,000</td></tr>
+</tbody></table>
+<p class="say" id="in-s" aria-live="polite">Of the $300,000, 40% is gain: 120,000 is taxable now. The other 240,000 is taxable when the rest of the cash comes in.</p>
+</div>
+<div class="callout quick-check" id="qc-18-14" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 14</div>
+<p class="qc-q">A company sells land that it held as an investment for $600,000. The land cost $450,000. The buyer pays $200,000 this year and the rest over the next four years. For tax, the company uses the installment method. The tax rate is 20% in all years, and there were no deferred taxes before. What is the DTL at the end of this year? (Ignore interest.)</p>
+<ul class="choices two">
+  <li><b>A.</b> $10,000</li>
+  <li class="correct"><b>B.</b> $20,000</li>
+  <li><b>C.</b> $30,000</li>
+  <li><b>D.</b> $80,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. $20,000.</b> The gain is 150,000, so 25% of every dollar is gain. Taxable now: 200,000 × 25% = 50,000. Taxable later: 100,000. DTL: 100,000 × 20% = 20,000.</p>
+<ul class="why">
+  <li><b>A.</b> This is the tax of <em>this</em> year on the gain: 50,000 × 20%.</li>
+  <li><b>C.</b> This takes the whole gain: 150,000 × 20%. But a part of it is taxed this year.</li>
+  <li><b>D.</b> This takes all the cash that is still missing: 400,000 × 20%. But only 25% of this cash is gain.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-nol">10. A Tax Loss Is Worth Something</h2>
+<h3 class="subsection-title">10.1 A Word of the Tax Law</h3>
+<p>A <strong>net operating loss (NOL)</strong> sounds like a word from the income statement. It is not. It is a word of the tax law. Roughly speaking, the deductions that the tax law allows are higher than the gross income. So simply think of it as a <em>tax loss</em>. A <em>net loss</em> is something else: it stands at the bottom of the income statement.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="From a pretax loss to a tax loss"><table class="data"><caption>From a pretax loss to a tax loss</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">This year</th><th class="n" scope="col">Future</th></tr></thead><tbody>
+<tr><td>Pretax financial income (loss)</td><td class="n">(2,300)</td><td class="n"></td></tr>
+<tr><td>Temporary: subtract now, taxable later</td><td class="n">(400)</td><td class="n">400</td></tr>
+<tr><td>Temporary: add now, deductible later</td><td class="n">700</td><td class="n">(700)</td></tr>
+<tr class="tot"><td>Taxable income (loss): the NOL</td><td class="n">(2,000)</td><td class="n"></td></tr>
+</tbody></table></div>
+<p>What happens with a tax loss? There is no income to tax, so there is no tax this year. And you may carry the loss forward: you deduct it from the taxable income of later years. The rules have changed many times, and for a long time a company could also carry a loss <em>back</em> to earlier years. Today it normally goes only forward, but without a time limit.</p>
+<p>There is one more limit, and it is easy to forget. In one year, the loss can take away at most <strong>80%</strong> of the taxable income. (This is the rule for an ordinary corporation and a loss from after 2017. All the losses in this chapter are from 2027 or later.) So let us see how the 2,000 is used up. In the next three years, the company has taxable income of 500, 1,500, and 2,000 before the loss deduction.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="How a loss of 2,000 is used up"><table class="data"><caption>How a loss of 2,000 is used up</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">Year 1</th><th class="n" scope="col">Year 2</th><th class="n" scope="col">Year 3</th></tr></thead><tbody>
+<tr><td>Taxable income before the loss deduction</td><td class="n">500</td><td class="n">1,500</td><td class="n">2,000</td></tr>
+<tr><td>The limit: 80% of it</td><td class="n">400</td><td class="n">1,200</td><td class="n">1,600</td></tr>
+<tr><td>Loss deduction</td><td class="n">(400)</td><td class="n">(1,200)</td><td class="n">(400)</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">100</td><td class="n">300</td><td class="n">1,600</td></tr>
+<tr><td>Loss that is left</td><td class="n">1,600</td><td class="n">400</td><td class="n">0</td></tr>
+</tbody></table></div>
+<p>In Year 3, the limit is 1,600, but only 400 of the loss is left. So you can use only 400, and you pay tax on 1,600.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 18-5 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 214" role="img" aria-label="Three bars. Year 1: income 500, loss deduction 400, taxed 100. Year 2: income 1,500, loss deduction 1,200, taxed 300. Year 3: income 2,000, loss deduction 400, taxed 1,600.">
+<path class="ax" d="M30 160 H700"/>
+<rect class="grey" x="60" y="134" width="80" height="26"/><rect class="orange" x="60" y="127.5" width="80" height="6.5"/>
+<rect class="grey" x="280" y="82" width="80" height="78"/><rect class="orange" x="280" y="62.5" width="80" height="19.5"/>
+<rect class="grey" x="500" y="134" width="80" height="26"/><rect class="orange" x="500" y="30" width="80" height="104"/>
+<text class="b" x="150" y="130">taxed 100</text><text x="150" y="153">deducted 400</text><text class="b" x="370" y="76">taxed 300</text><text x="370" y="125">deducted 1,200</text><text class="b" x="590" y="86">taxed 1,600</text><text x="590" y="153">deducted 400</text>
+<text class="b m" x="100" y="180">Year 1: 500</text><text class="b m" x="320" y="180">Year 2: 1,500</text><text class="b m" x="540" y="180">Year 3: 2,000</text>
+<text class="s" x="60" y="204">loss left: 1,600</text><text class="s" x="280" y="204">loss left: 400</text><text class="s" x="500" y="204">loss left: 0</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 18-5. The old loss takes away at most 80% of each year’s income</figcaption></figure>
+<p>So a loss that you carry forward is deductible in the future. And what is a future deductible amount? A DTA! A loss carryforward is always in the DTA family.</p>
+<h3 class="subsection-title">10.2 The Year of the Loss</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Birkdale Toys</div>
+<p>In 2027, Birkdale Toys has a loss before income taxes of <strong>$400,000</strong>. The tax loss is the same, because there are no permanent or temporary differences. The enacted tax rate is <strong>25%</strong> for all later years, and Birkdale expects to use the whole loss. In 2028, it has income of <strong>$600,000</strong>, before the loss deduction. There were no deferred taxes before 2027.</p>
+</div>
+<table class="je"><caption>Birkdale Toys, December 31, 2027</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="dr"><td>Deferred Tax Asset <small>(400,000 × 25%)</small></td><td class="n">100,000</td><td class="n"></td></tr>
+<tr class="cr"><td><span class="nb">ITE–D</span></td><td class="n"></td><td class="n">100,000</td></tr>
+</tbody></table>
+<p>Where is Income Taxes Payable? There is none. Remember, you have a tax loss. <span class="nb">ITE–C</span> is zero. So the whole income tax “expense” is the deferred part, and it is on the credit side. The expense is <em>negative</em>. It is a benefit.</p>
+<p>Now watch what happens to the net income. Net income is the pretax financial income minus the income tax expense: −400,000 − (−100,000). Minus minus is plus. So the net loss is only <strong>$300,000</strong>. Normally the tax makes your income smaller. Here it makes your loss smaller.</p>
+<h3 class="subsection-title">10.3 The Year After</h3>
+<p>In 2028, the limit is 600,000 × 80% = 480,000. The loss of 400,000 is below the limit, so Birkdale can use all of it. The taxable income is 600,000 − 400,000 = 200,000.</p>
+<table class="je"><caption>Birkdale Toys, December 31, 2028</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(200,000 × 25%)</small></td><td class="n">50,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">50,000</td></tr>
+<tr class="why"><td colspan="3">The asset is used up</td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span></td><td class="n">100,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Asset</td><td class="n"></td><td class="n">100,000</td></tr>
+</tbody></table>
+<p>The income tax expense is 150,000, and the net income is 600,000 − 150,000 = <strong>$450,000</strong>. Check: 600,000 × 25% = 150,000. It fits. The benefit of the loss was recorded in 2027, so 2028 has the full expense.</p>
+<div class="tryit" id="try-nol">
+<div class="callout-label"><span class="icon">&#127919;</span> TRY IT: Use the old loss</div>
+<p>A corporation carries a tax loss of 2027 forward to 2028. Choose the loss, and choose the taxable income of 2028 before the loss deduction. What stops the deduction: the 80% limit, or the loss itself? (The tax rate is 25% in all years. There is no valuation allowance and no other difference.)</p>
+<div class="ctl"><label for="no-l">Old loss</label><input type="range" id="no-l" min="200000" max="1000000" step="100000" value="600000"><output id="no-lo" for="no-l">$600,000</output></div>
+<div class="ctl"><label for="no-y">Income this year</label><input type="range" id="no-y" min="0" max="1500000" step="50000" value="500000"><output id="no-yo" for="no-y">$500,000</output></div>
+<table><tbody>
+<tr><td>The limit: 80% of the income</td><td class="n" id="no-m">400,000</td></tr>
+<tr><td>Loss deduction</td><td class="n" id="no-d">(400,000)</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n" id="no-t">100,000</td></tr>
+<tr><td>ITE–C</td><td class="n" id="no-c">25,000</td></tr>
+<tr><td>Loss that is left</td><td class="n" id="no-r">200,000</td></tr>
+<tr><td>DTA: from 150,000 to</td><td class="n" id="no-a">50,000</td></tr>
+</tbody></table>
+<p class="say" id="no-s" aria-live="polite">The 80% limit stops the deduction. So 20% of the income is taxed, and 200,000 of the old loss waits for later years.</p>
+</div>
+<div class="callout quick-check" id="qc-18-15" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 15</div>
+<p class="qc-q">A corporation carries a tax loss of $90,000 from 2027 forward to 2028. Its taxable income of 2028 is $100,000 before the loss deduction, and the tax rate is 20%. What is the current tax expense of 2028?</p>
+<ul class="choices two">
+  <li><b>A.</b> $2,000</li>
+  <li class="correct"><b>B.</b> $4,000</li>
+  <li><b>C.</b> $16,000</li>
+  <li><b>D.</b> $20,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>B. $4,000.</b> The limit is 100,000 × 80% = 80,000. So the taxable income is 20,000, and the tax is 4,000. The last 10,000 of the loss waits for a later year.</p>
+<ul class="why">
+  <li><b>A.</b> This deducts the whole loss: 10,000 × 20%. But 90,000 is above the limit.</li>
+  <li><b>C.</b> This is the tax that the company saves: 80,000 × 20%.</li>
+  <li><b>D.</b> This forgets the loss.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-18-16" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 16</div>
+<p class="qc-q">A new company has a tax loss of $500,000 in 2027. The tax rate is 30% for 2027. At the end of 2027, the law already says that the rate is 25% for 2028 and all later years. The company expects to use the whole loss. What does this loss create on December 31, 2027?</p>
+<ul class="choices">
+  <li class="correct"><b>A.</b> A DTA of $125,000</li>
+  <li><b>B.</b> A DTA of $150,000</li>
+  <li><b>C.</b> A DTA of $500,000</li>
+  <li><b>D.</b> A DTL of $125,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. A DTA of $125,000.</b> A loss carryforward is deductible in the future: an asset. It will save tax at the future rate: 500,000 × 25%.</p>
+<ul class="why">
+  <li><b>B.</b> This uses the rate of 2027. But nothing is taxed in 2027, so nobody needs the 30%. You do not know the income of 2028 yet. But you know the rate, because it is in the law.</li>
+  <li><b>C.</b> This forgets the rate.</li>
+  <li><b>D.</b> The amount is right, but a loss that you can deduct later is good for you. It is an asset.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-allowance">11. When the Asset Is Too High: The Valuation Allowance</h2>
+<h3 class="subsection-title">11.1 An Allowance Is Only for Assets</h3>
+<p>An asset should bring a benefit in the future. The DTA of a loss brings a benefit only if the company has enough taxable income later. What if it does not? Then the asset is overstated, and you need an adjustment.</p>
+<p>You know this idea from accounts receivable. There, you have the Allowance for Doubtful Accounts. Here, you have the <strong>valuation allowance</strong>, a contra account to the DTA. (It also has a terribly long name: Allowance to Reduce Deferred Tax Asset to Expected Realizable Value. We just call it the allowance.)</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The same idea twice"><table class="data"><caption>The same idea twice</caption>
+<thead><tr><th scope="col"></th><th scope="col">Receivables</th><th scope="col">Deferred tax asset</th></tr></thead><tbody>
+<tr><td>The asset</td><td>Accounts Receivable</td><td>Deferred Tax Asset</td></tr>
+<tr><td>The contra account</td><td>Allowance for Doubtful Accounts</td><td>Valuation Allowance</td></tr>
+<tr><td>Net</td><td>What you expect to collect</td><td>What you expect to use</td></tr>
+</tbody></table></div>
+<p>When do you need it? The test has a special wording: if it is <strong>more likely than not</strong> that some part of the DTA, or all of it, will not be realized. More likely than not means a chance of more than 50%. The allowance covers this part.</p>
+<p>And for the DTL? There is no such allowance. Think about why. If companies could have an allowance against their own liabilities, they would love to have a huge one!</p>
+<h3 class="subsection-title">11.2 Birkdale Again, without Hope</h3>
+<p>Take the same loss of $400,000. But now, at the end of 2027, it is more likely than not that Birkdale will never use any of it.</p>
+<table class="je"><caption>Birkdale Toys, December 31, 2027, with an allowance</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The loss carryforward</td></tr>
+<tr class="dr"><td>Deferred Tax Asset</td><td class="n">100,000</td><td class="n"></td></tr>
+<tr class="cr"><td><span class="nb">ITE–D</span></td><td class="n"></td><td class="n">100,000</td></tr>
+<tr class="why"><td colspan="3">The allowance</td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span></td><td class="n">100,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Valuation Allowance</td><td class="n"></td><td class="n">100,000</td></tr>
+</tbody></table>
+<p>The second entry takes the benefit away again. <span class="nb">ITE–D</span> is 0, so the net loss is $400,000, the same as the loss before taxes. The <strong>net DTA</strong> is 100,000 − 100,000 = 0.</p>
+<p>Why don’t we just remove the DTA? Because the right to use the loss is still there. The balance sheet shows the net amount of zero, but the ledger keeps both accounts. Things can change.</p>
+<p>And in 2028 they do. Birkdale earns $600,000! So it can use the whole loss after all, and the allowance is not needed anymore. You need three entries:</p>
+<table class="je"><caption>Birkdale Toys, December 31, 2028, with the old allowance</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(200,000 × 25%)</small></td><td class="n">50,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">50,000</td></tr>
+<tr class="why"><td colspan="3">Take the allowance away</td></tr>
+<tr class="dr"><td>Valuation Allowance</td><td class="n">100,000</td><td class="n"></td></tr>
+<tr class="cr"><td><span class="nb">ITE–D</span></td><td class="n"></td><td class="n">100,000</td></tr>
+<tr class="why"><td colspan="3">Use the asset</td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span></td><td class="n">100,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Asset</td><td class="n"></td><td class="n">100,000</td></tr>
+</tbody></table>
+<p>Why does the allowance go first? Look at the net DTA: it starts at 0. If you use the asset first, the net amount is <em>minus</em> 100,000 for a moment. An asset below zero? That does not make sense. If you take the allowance away first, the net amount goes from 0 up to 100,000, and then down to 0. The result is the same. But this order tells the better story.</p>
+<p>The two <span class="nb">ITE–D</span> entries cancel each other out. So only the current tax is left, and the net income of 2028 is 600,000 − 50,000 = <strong>$550,000</strong>.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="With or without the allowance"><table class="data"><caption>With or without the allowance</caption>
+<thead><tr><th scope="col">Net income (loss)</th><th class="n" scope="col">Without an allowance</th><th class="n" scope="col">With an allowance in 2027</th></tr></thead><tbody>
+<tr><td>2027</td><td class="n">(300,000)</td><td class="n">(400,000)</td></tr>
+<tr><td>2028</td><td class="n">450,000</td><td class="n">550,000</td></tr>
+<tr class="tot"><td>Both years</td><td class="n">150,000</td><td class="n">150,000</td></tr>
+</tbody></table></div>
+<p>In the end, the company used the whole loss. So only the year of the benefit is different.</p>
+<h3 class="subsection-title">11.3 What Does Management Think Now?</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Selborne Robotics, a new company</div>
+<p>2027 is the first year of Selborne Robotics. It has a loss before income taxes and a tax loss of <strong>$600,000</strong>. The tax rate is <strong>25%</strong> in all years. At the end of 2027, it is more likely than not that nothing of the loss will ever be used. So there is a DTA of $150,000 and an allowance of $150,000.</p>
+<p>In 2028, against all expectations, Selborne has income of <strong>$200,000</strong> before the loss deduction. There are no permanent or other temporary differences.</p>
+</div>
+<p>Stand at the end of 2027 first. Do you know the income of 2028? No. Do you know the tax rate? Yes, it is in the law. So you use the rate that you know, and you judge the allowance with all the evidence about the conditions <em>at the end of 2027</em>.</p>
+<p>Now move to 2028. How much of the loss can it use? The limit is 200,000 × 80% = 160,000. So the taxable income is 40,000, and the current tax is 10,000. The loss that is left is 600,000 − 160,000 = 440,000. So the DTA goes from 150,000 down to 440,000 × 25% = <strong>$110,000</strong>. Selborne used 40,000 of it.</p>
+<p>And the allowance? It depends on the <em>rest</em>. At every balance sheet date, management has to ask again: is it more likely than not that some part of the 110,000 will not be used?</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Selborne on December 31, 2028: two possible answers"><table class="data"><caption>Selborne on December 31, 2028: two possible answers</caption>
+<thead><tr><th scope="col">Line</th><th scope="col">“More likely than not, we will use all of the rest”</th><th scope="col">“More likely than not, we will use none of it”</th></tr></thead><tbody>
+<tr><td>Deferred Tax Asset</td><td>110,000</td><td>110,000</td></tr>
+<tr><td>Valuation Allowance</td><td>0</td><td>(110,000)</td></tr>
+<tr class="tot"><td>Net DTA</td><td>110,000</td><td>0</td></tr>
+<tr><td>The entry to the allowance</td><td>debit 150,000</td><td>debit 40,000</td></tr>
+<tr><td><span class="nb">ITE–C</span></td><td>10,000</td><td>10,000</td></tr>
+<tr><td><span class="nb">ITE–D</span></td><td>40,000 − 150,000 = (110,000)</td><td>40,000 − 40,000 = 0</td></tr>
+<tr class="tot"><td>Net income</td><td>300,000</td><td>190,000</td></tr>
+</tbody></table></div>
+<p>(The first answer needs strong new evidence, for example signed contracts for the next years. One lucky year alone is normally not enough.)</p>
+<p>Look at the first answer. The income before taxes is 200,000, and the net income is 300,000. The net income is <em>higher</em>! Strange, right? But it is correct. In 2027 nobody expected that the company could ever use the loss, so the net benefit was zero. Now the whole benefit comes at once.</p>
+<p>In the second answer, the allowance has to cover the 110,000 that is left, and not more. If you left it at 150,000, the net DTA would be negative.</p>
+<h3 class="subsection-title">11.4 Is There Enough Income Ahead?</h3>
+<p>How can management know the future? It cannot. It has to look at all the evidence, good and bad.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Evidence for the decision"><table class="data"><caption>Evidence for the decision</caption>
+<thead><tr><th scope="col">Perhaps you need an allowance</th><th scope="col">Perhaps you do not</th></tr></thead><tbody>
+<tr><td>Losses in the last years, added up</td><td>Strong earnings in the past, and one unusual loss</td></tr>
+<tr><td>Old losses expired before they were used</td><td>Contracts or firm orders that will bring enough income</td></tr>
+<tr><td>Losses are expected in the next years</td><td>Assets that are worth much more than their tax basis</td></tr>
+</tbody></table></div>
+<p>Does all the evidence count the same? No. The easier it is to check, the more it counts. A signed order tells you more than “I think next year will be better.”</p>
+<p>The taxable income can come from several places: from your own DTL items when they come back, from future profits, or from sensible tax planning. It has to be income of the right kind, and it has to come in time. But if a company has lost money in the last years, taken together, it is very hard to say, “We do not need an allowance.”</p>
+<div class="callout quick-check" id="qc-18-17" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 17</div>
+<p class="qc-q">A company has a loss before income taxes of $240,000. The tax loss is the same, and the company carries it forward. The enacted tax rate is 25% this year and in all later years. It is more likely than not that 40% of the DTA will not be realized. There were no deferred taxes before. What is the net loss?</p>
+<ul class="choices two">
+  <li><b>A.</b> $36,000</li>
+  <li><b>B.</b> $180,000</li>
+  <li class="correct"><b>C.</b> $204,000</li>
+  <li><b>D.</b> $216,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $204,000.</b> DTA: 240,000 × 25% = 60,000. Allowance: 60,000 × 40% = 24,000. Tax benefit: 36,000. Net loss: 240,000 − 36,000 = 204,000.</p>
+<ul class="why">
+  <li><b>A.</b> This is only the tax benefit. It makes the loss of 240,000 smaller.</li>
+  <li><b>B.</b> This has no allowance: 240,000 − 60,000.</li>
+  <li><b>D.</b> This takes the allowance as the benefit: 240,000 − 24,000.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-18-18" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 18</div>
+<p class="qc-q">At the beginning of the year, a company has a DTA of $90,000 from an old loss, and a valuation allowance of $90,000. During the year it uses a part of the loss, and the DTA falls to $70,000. At year-end it is still more likely than not that nothing of the rest will be realized. The tax rate did not change. What happens to the allowance?</p>
+<ul class="choices">
+  <li><b>A.</b> A credit of $70,000</li>
+  <li><b>B.</b> A debit of $90,000</li>
+  <li><b>C.</b> Nothing. It stays at $90,000.</li>
+  <li class="correct"><b>D.</b> A debit of $20,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. A debit of $20,000.</b> The allowance must cover the DTA that is left: 70,000. It starts at 90,000, so debit it by 20,000 and credit <span class="nb">ITE–D</span>.</p>
+<ul class="why">
+  <li><b>A.</b> This adds the new balance to the old one. But the entry is the ending balance minus the beginning balance.</li>
+  <li><b>B.</b> This takes the whole allowance away. It would be right if the company now expected to use the rest.</li>
+  <li><b>C.</b> Then the net DTA would be 70,000 − 90,000, a negative asset.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-rate">12. When the Tax Rate Changes</h2>
+<h3 class="subsection-title">12.1 A Balance Is Not the Change of the Year</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Roxwell Printing</div>
+<p>On January 2, 2027, its first day of operations, Roxwell Printing buys a machine for $360,000. The books use the straight-line method over three years, $120,000 a year. The tax deductions are faster: $180,000, $120,000, and $60,000. This is the only difference. At first, the enacted tax rate is <strong>20%</strong> for all years.</p>
+</div>
+<div class="tscroll" tabindex="0" role="region" aria-label="The two incomes of Roxwell"><table class="data"><caption>The two incomes of Roxwell</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">2027</th><th class="n" scope="col">2028</th><th class="n" scope="col">2029</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">320,000</td><td class="n">360,000</td><td class="n">400,000</td></tr>
+<tr><td>Temporary difference: depreciation</td><td class="n">(60,000)</td><td class="n">0</td><td class="n">60,000</td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">260,000</td><td class="n">360,000</td><td class="n">460,000</td></tr>
+</tbody></table></div>
+<p>2027 is easy. 60,000 is taxable in the future, so the DTL is 60,000 × 20% = 12,000. Now comes 2028. The two incomes are the same. So is the DTL zero?</p>
+<p>No! Look into the future from the end of 2028. The 60,000 did not come back yet. It comes back in 2029. So the ending balance is still 12,000. It started with 12,000, and it ends with 12,000. There is no entry, but there is a balance. In 2029 the difference comes back, and the balance goes to zero.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Roxwell’s DTL at 20%"><table class="data"><caption>Roxwell’s DTL at 20%</caption>
+<thead><tr><th scope="col">Line</th><th scope="col">2027</th><th scope="col">2028</th><th scope="col">2029</th></tr></thead><tbody>
+<tr><td>Still taxable later, at the end of the year</td><td>60,000</td><td>60,000</td><td>0</td></tr>
+<tr><td>Ending balance (× 20%)</td><td>12,000</td><td>12,000</td><td>0</td></tr>
+<tr><td>Beginning balance</td><td>0</td><td>12,000</td><td>12,000</td></tr>
+<tr class="tot"><td>The entry</td><td>credit 12,000</td><td>none</td><td>debit 12,000</td></tr>
+</tbody></table></div>
+<h3 class="subsection-title">12.2 Congress Raises the Rate</h3>
+<p>Now change one fact. In the middle of 2028, Congress raises the tax rate to <strong>25%</strong>. The new law counts from the beginning of 2028.</p>
+<p>What happens to the entries of 2027? Nothing. At the end of 2027 the law said 20%, so 20% was right. But 2028 changes twice. First, the current tax is now 360,000 × 25% = 90,000. And second, the old liability has to be measured again. The 60,000 is the same 60,000. But now it will be taxed at 25%.</p>
+<figure class="figure"><div class="figscroll" tabindex="0" role="region" aria-label="Figure 18-6 (scrolls sideways on a narrow screen)">
+<svg class="fg" viewBox="0 0 720 128" role="img" aria-label="End of 2027: 60,000 times 20% is 12,000. End of 2028: 60,000 times 25% is 15,000. The balance grows by 3,000.">
+<text class="b" x="10" y="38">End of 2027: 60,000 × 20%</text><rect class="blue" x="250" y="18" width="288" height="32"/><text class="w m" x="394" y="39">12,000</text>
+<text class="b" x="10" y="94">End of 2028: 60,000 × 25%</text><rect class="blue" x="250" y="74" width="288" height="32"/><rect class="orange" x="538" y="74" width="72" height="32"/><text class="w m" x="394" y="95">12,000</text><text class="b m" x="574" y="95">+3,000</text><text class="b" x="620" y="95">= 15,000</text>
+</svg>
+</div><figcaption class="figure-caption">Figure 18-6. The same 60,000, at a new price</figcaption></figure>
+<p>So there is a deferred tax entry in 2028, although no temporary difference changed. You measure the old balance again when the new law is enacted, and the change goes to <span class="nb">ITE–D</span> of that period, in the income from continuing operations. You do not go back and change 2027.</p>
+<table class="je"><caption>Roxwell Printing, with the new rate</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">2028: the current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(360,000 × 25%)</small></td><td class="n">90,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">90,000</td></tr>
+<tr class="why"><td colspan="3">2028: the old liability at the new rate</td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span> <small>(15,000 − 12,000)</small></td><td class="n">3,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Liability</td><td class="n"></td><td class="n">3,000</td></tr>
+<tr class="why"><td colspan="3">2029: the current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(460,000 × 25%)</small></td><td class="n">115,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">115,000</td></tr>
+<tr class="why"><td colspan="3">2029: the difference comes back</td></tr>
+<tr class="dr"><td>Deferred Tax Liability</td><td class="n">15,000</td><td class="n"></td></tr>
+<tr class="cr"><td><span class="nb">ITE–D</span></td><td class="n"></td><td class="n">15,000</td></tr>
+</tbody></table>
+<p>In 2028, the income tax expense is 93,000. This is 93,000 ÷ 360,000 = 25.8% of the pretax financial income, although the rate is 25% and there is no permanent difference. Now you have seen another reason why the effective rate can be different.</p>
+<p>So use the T-account again. The new rate changes the ending balance. That’s it.</p>
+<div class="callout quick-check" id="qc-18-19" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 19</div>
+<p class="qc-q">A company has a future taxable amount of $200,000 and a future deductible amount of $60,000. Both were measured at 30%. Now a new law lowers the enacted rate to 25% for all future years. The two amounts did not change, all earlier changes went through <span class="nb">ITE–D</span>, and no valuation allowance is needed. What is the effect on <span class="nb">ITE–D</span>?</p>
+<ul class="choices">
+  <li class="correct"><b>A.</b> A benefit of $7,000</li>
+  <li><b>B.</b> An expense of $7,000</li>
+  <li><b>C.</b> A benefit of $10,000</li>
+  <li><b>D.</b> A benefit of $13,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>A. A benefit of $7,000.</b> The DTL falls from 60,000 to 50,000: a debit of 10,000. The DTA falls from 18,000 to 15,000: a credit of 3,000. The plug is a credit of 7,000 to <span class="nb">ITE–D</span>.</p>
+<ul class="why">
+  <li><b>B.</b> The amount is right, but the side is wrong. The company owes less than before, and this is good for it.</li>
+  <li><b>C.</b> This forgets the DTA. The asset is worth less at a lower rate.</li>
+  <li><b>D.</b> This adds the two changes: 10,000 + 3,000. But a smaller liability helps you, and a smaller asset hurts you.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-two">13. One Company, Two Years, Everything Together</h2>
+<h3 class="subsection-title">13.1 One Formula for the Whole Expense</h3>
+<p>In the first year, everything starts at zero. In the second year, it does not. So let us write down what we have done all the time. Call the change of an account Δ (delta): ending balance minus beginning balance.</p>
+<ul>
+  <li>Let the DTL go from 0 to 100. You credit the DTL. What is the other side? A debit of 100 to <span class="nb">ITE–D</span>. So the expense goes <em>up</em> by 100.</li>
+  <li>Let the DTA go from 0 to 100. You debit the DTA. What is the other side? A credit of 100 to <span class="nb">ITE–D</span>. So the expense goes <em>down</em> by 100.</li>
+</ul>
+<div class="callout formula">
+<div class="callout-label"><span class="icon">&#128208;</span> FORMULA: The income tax expense in one line</div>
+<p class="eq"><strong>ITE = ITE–C + ΔDTL − ΔDTA</strong></p>
+</div>
+<p>(If there is an allowance, take the net DTA. And all the changes have to go through <span class="nb">ITE–D</span>, as in our examples.)</p>
+<h3 class="subsection-title">13.2 The First Year</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Merrivale Marine, 2027</div>
+<p>Merrivale Marine begins its operations in 2027. It repairs ships. Pretax financial income for 2027 is <strong>$500,000</strong>.</p>
+<ul>
+  <li><strong>Contracts.</strong> It finishes five contracts, each with a gross profit of $60,000. The customers pay one fourth in the year of completion and one fourth in each of the next three years. The books recognize the whole gross profit in 2027. For this exercise, suppose that the gross profit is taxed as in the installment method. (The real method is for sales of property, not for repairs.)</li>
+  <li><strong>Depreciation.</strong> The equipment cost $300,000. Books: straight-line over six years. Tax: see the table below.</li>
+  <li><strong>Warranty.</strong> The expense is $120,000. Repairs of $30,000 were made and paid, and only these are deductible in 2027. The rest is expected in 2028 ($40,000) and 2029 ($50,000).</li>
+  <li><strong>Other items.</strong> Tax-exempt municipal interest of $15,000, and a fine of $10,000.</li>
+</ul>
+<p>The tax rate is <strong>25%</strong> for 2027 and <strong>20%</strong> for 2028 and all later years. All this is enacted before the end of 2027. No valuation allowance is needed.</p>
+</div>
+<p><strong>The contracts.</strong> Take one contract first. How much of the 60,000 is taxable this year? 20,000, because there are three more payments? No! There are <em>four</em> payments, one now and three later. So one fourth, 15,000. Subtract 45,000 now, and add 15,000 in each of the next three years.</p>
+<p>Stay with this one contract for a moment. How much is still taxable later? At the end of 2027: 45,000. At the end of 2028: 30,000. At the end of 2029: 15,000. And at the end of 2030: nothing. Every time you move one year, the future moves with you.</p>
+<p>Now all five contracts: subtract 225,000, and add 75,000 a year.</p>
+<p><strong>The depreciation.</strong> The tax law uses <strong>MACRS</strong>, the Modified Accelerated Cost Recovery System. You do not need to know how to calculate it. You will learn it in your tax course. (In real life, a company can often deduct even the whole cost of new equipment in the first year. We suppose that Merrivale does not do this.) Here are the numbers:</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="The depreciation schedule"><table class="data"><caption>The depreciation schedule</caption>
+<thead><tr><th scope="col">Year</th><th class="n" scope="col">Books</th><th class="n" scope="col">Tax (MACRS)</th><th class="n" scope="col">Adjustment</th></tr></thead><tbody>
+<tr><td>2027</td><td class="n">50,000</td><td class="n">60,000</td><td class="n">(10,000)</td></tr>
+<tr><td>2028</td><td class="n">50,000</td><td class="n">96,000</td><td class="n">(46,000)</td></tr>
+<tr><td>2029</td><td class="n">50,000</td><td class="n">57,600</td><td class="n">(7,600)</td></tr>
+<tr><td>2030</td><td class="n">50,000</td><td class="n">34,560</td><td class="n">15,440</td></tr>
+<tr><td>2031</td><td class="n">50,000</td><td class="n">34,560</td><td class="n">15,440</td></tr>
+<tr><td>2032</td><td class="n">50,000</td><td class="n">17,280</td><td class="n">32,720</td></tr>
+<tr class="tot"><td>Total</td><td class="n">300,000</td><td class="n">300,000</td><td class="n">0</td></tr>
+</tbody></table></div>
+<p>You are at the end of 2027. How much is taxable in the future? You can add up the five numbers that are still to come: −46,000 − 7,600 + 15,440 + 15,440 + 32,720 = 10,000. But there is a much easier way. All the adjustments together are zero. So do not look into the future. Look into the <em>past</em>, and flip the sign. The past is only −10,000. So the future is +10,000.</p>
+<p><strong>What is left for the future = all the adjustments so far, added up, with the other sign.</strong></p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrivale Marine at the end of 2027"><table class="data"><caption>Merrivale Marine at the end of 2027</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">2027</th><th class="n" scope="col">2028</th><th class="n" scope="col">2029</th><th class="n" scope="col">2030</th><th class="n" scope="col">2031</th><th class="n" scope="col">2032</th><th class="n" scope="col">Future, total</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">500,000</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td></tr>
+<tr><td>Contracts</td><td class="n">(225,000)</td><td class="n">75,000</td><td class="n">75,000</td><td class="n">75,000</td><td class="n"></td><td class="n"></td><td class="n">225,000</td></tr>
+<tr><td>Depreciation</td><td class="n">(10,000)</td><td class="n">(46,000)</td><td class="n">(7,600)</td><td class="n">15,440</td><td class="n">15,440</td><td class="n">32,720</td><td class="n">10,000</td></tr>
+<tr><td>Warranty</td><td class="n">90,000</td><td class="n">(40,000)</td><td class="n">(50,000)</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n">(90,000)</td></tr>
+<tr><td>Permanent: interest</td><td class="n">(15,000)</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td></tr>
+<tr><td>Permanent: fine</td><td class="n">10,000</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">350,000</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td></tr>
+</tbody></table></div>
+<p>The current tax uses 25%: 87,500. All the differences come back in years with 20%. So the DTL is (225,000 + 10,000) × 20% = 47,000, and the DTA is 90,000 × 20% = 18,000.</p>
+<table class="je"><caption>Merrivale Marine, December 31, 2027</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(350,000 × 25%)</small></td><td class="n">87,500</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">87,500</td></tr>
+<tr class="why"><td colspan="3">The deferred tax</td></tr>
+<tr class="dr"><td>Deferred Tax Asset</td><td class="n">18,000</td><td class="n"></td></tr>
+<tr class="dr"><td><span class="nb">ITE–D</span> <small>(the plug)</small></td><td class="n">29,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Liability</td><td class="n"></td><td class="n">47,000</td></tr>
+</tbody></table>
+<p>The income tax expense is 116,500, and the net income is 500,000 − 116,500 = <strong>$383,500</strong>. Write down the 18,000 and the 47,000 somewhere. You will need them in a minute.</p>
+<h3 class="subsection-title">13.3 The Second Year</h3>
+<div class="callout example">
+<div class="callout-label"><span class="icon">&#9998;</span> EXAMPLE: Merrivale Marine, 2028</div>
+<p>Pretax financial income for 2028 is <strong>$620,000</strong>. The tax rate is 20% in 2028 and in all later years.</p>
+<ul>
+  <li><strong>Old contracts.</strong> The customers of 2027 paid their second fourth, as expected.</li>
+  <li><strong>New contracts.</strong> Four contracts with a gross profit of $280,000 together. Again the customers pay one fourth now and one fourth in each of the next three years.</li>
+  <li><strong>Depreciation.</strong> It follows the schedule.</li>
+  <li><strong>Old warranty.</strong> Repairs of $40,000 for the contracts of 2027. The expense was recorded in 2027.</li>
+  <li><strong>New warranty.</strong> An expense of $140,000 for the contracts of 2028. Repairs of $60,000 were made and paid. The rest is expected in 2029 ($45,000) and 2030 ($35,000).</li>
+  <li><strong>Lawsuit.</strong> A loss of $170,000 is recorded. It is deductible when it is paid, probably in 2031.</li>
+  <li><strong>Municipal interest.</strong> $19,000, tax-exempt.</li>
+</ul>
+</div>
+<p>Old differences come back, and new ones arise. Start with the old ones. Did we earn the 75,000 again in 2028? No! We earned it in 2027. But now it is taxable. So add 75,000. And the 40,000 of old repairs? Did we record the expense again? No. It was in 2027. But now we can deduct it. So subtract 40,000. You see that the signs turn around. This is why each year of contracts gets its own line, and each year of warranty too.</p>
+<p>Now the new ones. The new contracts: 70,000 is taxable now, so subtract 210,000, and add 70,000 in each of the next three years. The new warranty: the books subtracted 140,000, the tax law allows 60,000, so add 80,000.</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Merrivale Marine at the end of 2028"><table class="data"><caption>Merrivale Marine at the end of 2028</caption>
+<thead><tr><th scope="col">Line</th><th class="n" scope="col">2027</th><th class="n" scope="col">2028</th><th class="n" scope="col">2029</th><th class="n" scope="col">2030</th><th class="n" scope="col">2031</th><th class="n" scope="col">2032</th><th class="n" scope="col">Left after 2028</th></tr></thead><tbody>
+<tr><td>Pretax financial income</td><td class="n">500,000</td><td class="n">620,000</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td></tr>
+<tr><td>Contracts of 2027</td><td class="n">(225,000)</td><td class="n">75,000</td><td class="n">75,000</td><td class="n">75,000</td><td class="n"></td><td class="n"></td><td class="n">150,000</td></tr>
+<tr><td>Depreciation</td><td class="n">(10,000)</td><td class="n">(46,000)</td><td class="n">(7,600)</td><td class="n">15,440</td><td class="n">15,440</td><td class="n">32,720</td><td class="n">56,000</td></tr>
+<tr><td>Warranty of 2027</td><td class="n">90,000</td><td class="n">(40,000)</td><td class="n">(50,000)</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n">(50,000)</td></tr>
+<tr><td>Contracts of 2028</td><td class="n"></td><td class="n">(210,000)</td><td class="n">70,000</td><td class="n">70,000</td><td class="n">70,000</td><td class="n"></td><td class="n">210,000</td></tr>
+<tr><td>Warranty of 2028</td><td class="n"></td><td class="n">80,000</td><td class="n">(45,000)</td><td class="n">(35,000)</td><td class="n"></td><td class="n"></td><td class="n">(80,000)</td></tr>
+<tr><td>Lawsuit</td><td class="n"></td><td class="n">170,000</td><td class="n"></td><td class="n"></td><td class="n">(170,000)</td><td class="n"></td><td class="n">(170,000)</td></tr>
+<tr><td>Permanent differences</td><td class="n">(5,000)</td><td class="n">(19,000)</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td></tr>
+<tr class="tot"><td>Taxable income</td><td class="n">350,000</td><td class="n">630,000</td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td><td class="n"></td></tr>
+</tbody></table></div>
+<p>Now we are at the end of 2028, not 2027 anymore. So the future begins with 2029. Look at the last column. For the depreciation, use the trick: −10,000 − 46,000 = −56,000. Flip the sign: 56,000.</p>
+<ul>
+  <li>Future taxable: 150,000 + 56,000 + 210,000 = 416,000. Ending DTL: 416,000 × 20% = <strong>83,200</strong>.</li>
+  <li>Future deductible: 50,000 + 80,000 + 170,000 = 300,000. Ending DTA: 300,000 × 20% = <strong>60,000</strong>.</li>
+</ul>
+<p>Is this the entry? No! These are the <em>ending balances</em>. This time the accounts do not start at zero.</p>
+<div class="two-col">
+<div>
+<div class="tacct" role="group" aria-label="T-account: Deferred Tax Asset"><div class="tname">Deferred Tax Asset</div><div class="tbody"><div><span class="tsr">Debit</span><div class="trow"><span>Beginning</span><span>18,000</span></div><div class="trow"><span>Entry of 2028</span><span>42,000</span></div><div class="trow bal"><span>Balance</span><span>60,000</span></div></div><div><span class="tsr">Credit</span></div></div></div>
+</div>
+<div>
+<div class="tacct" role="group" aria-label="T-account: Deferred Tax Liability"><div class="tname">Deferred Tax Liability</div><div class="tbody"><div><span class="tsr">Debit</span></div><div><span class="tsr">Credit</span><div class="trow"><span>Beginning</span><span>47,000</span></div><div class="trow"><span>Entry of 2028</span><span>36,200</span></div><div class="trow bal"><span>Balance</span><span>83,200</span></div></div></div></div>
+</div>
+</div>
+<table class="je"><caption>Merrivale Marine, December 31, 2028</caption>
+<thead><tr><th scope="col">Account titles</th><th class="n" scope="col">Debit</th><th class="n" scope="col">Credit</th></tr></thead><tbody>
+<tr class="why"><td colspan="3">The current tax</td></tr>
+<tr class="dr"><td><span class="nb">ITE–C</span> <small>(630,000 × 20%)</small></td><td class="n">126,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Income Taxes Payable</td><td class="n"></td><td class="n">126,000</td></tr>
+<tr class="why"><td colspan="3">The deferred tax</td></tr>
+<tr class="dr"><td>Deferred Tax Asset</td><td class="n">42,000</td><td class="n"></td></tr>
+<tr class="cr"><td>Deferred Tax Liability</td><td class="n"></td><td class="n">36,200</td></tr>
+<tr class="cr"><td><span class="nb">ITE–D</span> <small>(the plug)</small></td><td class="n"></td><td class="n">5,800</td></tr>
+</tbody></table>
+<p>This time the plug is on the <em>credit</em> side, because the DTA went up by more than the DTL. So the income tax expense is 126,000 − 5,800 = 120,200. With the formula: 126,000 + 36,200 − 42,000 = 120,200. The net income is 620,000 − 120,200 = <strong>$499,800</strong>.</p>
+<p>Does it fit the books? Now the rate is 20% in all the years that count, and the beginning balances were at 20% too. (620,000 − 19,000) × 20% = 120,200. Yes!</p>
+<div class="callout think">
+<div class="callout-label"><span class="icon">&#128161;</span> THINK ABOUT IT</div>
+<p>The table looks big. But every line is a short story that you already know. Draw the table, collect the future amounts, find the ending balances, and compare them with the beginning balances. Then plug <span class="nb">ITE–D</span>. In a long problem, do not start with <span class="nb">ITE–D</span>. Once you have the two changes, it is easy.</p>
+</div>
+<div class="callout quick-check" id="qc-18-20" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 20</div>
+<p class="qc-q">Look at Merrivale’s depreciation schedule again. The adjustments are (10,000), (46,000), (7,600), 15,440, 15,440, and 32,720 for 2027 to 2032. What is the net future taxable amount of the depreciation at the end of <em>2029</em>?</p>
+<ul class="choices two">
+  <li><b>A.</b> $7,600</li>
+  <li><b>B.</b> $48,160</li>
+  <li><b>C.</b> $56,000</li>
+  <li class="correct"><b>D.</b> $63,600</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>D. $63,600.</b> Look back: −10,000 − 46,000 − 7,600 = −63,600. Flip the sign. Check it forward: 15,440 + 15,440 + 32,720 = 63,600.</p>
+<ul class="why">
+  <li><b>A.</b> This takes only the adjustment of 2029. But the older ones did not come back yet.</li>
+  <li><b>B.</b> This goes one year too far: the 15,440 of 2030 has not come yet.</li>
+  <li><b>C.</b> This is the amount at the end of 2028.</li>
+</ul></div>
+</div>
+<div class="callout quick-check" id="qc-18-21" data-min="2">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 21</div>
+<p class="qc-q">The current tax expense of the year is $72,000. During the year, the Deferred Tax Asset goes from $15,000 <em>down</em> to $11,000. The Deferred Tax Liability goes from $24,000 up to $33,000. There is no valuation allowance, and all the changes go through <span class="nb">ITE–D</span>. What is the income tax expense?</p>
+<ul class="choices two">
+  <li><b>A.</b> $59,000</li>
+  <li><b>B.</b> $77,000</li>
+  <li class="correct"><b>C.</b> $85,000</li>
+  <li><b>D.</b> $94,000</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $85,000.</b> ΔDTL is +9,000, and ΔDTA is −4,000. So 72,000 + 9,000 − (−4,000) = 85,000. The asset gets smaller, and that is an expense.</p>
+<ul class="why">
+  <li><b>A.</b> This has both signs the wrong way around: 72,000 − 9,000 − 4,000.</li>
+  <li><b>B.</b> This takes the DTA as if it went up: 72,000 + 9,000 − 4,000.</li>
+  <li><b>D.</b> This uses the ending balances and not the changes: 72,000 + 33,000 − 11,000.</li>
+</ul></div>
+</div>
+<h3 class="subsection-title">13.4 Different Rates in the Future</h3>
+<p>Merrivale was nice to us. All the future years had the same rate, so we could add everything and multiply once. What if the enacted rates are different from year to year? Then the total is not enough. You need to know how much comes back in <em>which year</em>. Multiply each year’s amount by its own rate, and then add.</p>
+<div class="callout quick-check" id="qc-18-22" data-min="1">
+<div class="callout-label"><span class="icon">&#9999;&#65039;</span> Quick Check 22</div>
+<p class="qc-q">A company has future taxable amounts of $50,000 for next year and $30,000 for the year after. The enacted tax rates are 20% for next year and 24% for the year after. What is the DTL now?</p>
+<ul class="choices two">
+  <li><b>A.</b> $10,000</li>
+  <li><b>B.</b> $16,000</li>
+  <li class="correct"><b>C.</b> $17,200</li>
+  <li><b>D.</b> $19,200</li>
+</ul>
+<div class="sol"><span class="lbl">Answer</span>
+<p><b>C. $17,200.</b> Each year with its own rate: 50,000 × 20% + 30,000 × 24% = 10,000 + 7,200.</p>
+<ul class="why">
+  <li><b>A.</b> This takes only next year.</li>
+  <li><b>B.</b> This uses 20% for both years: 80,000 × 20%.</li>
+  <li><b>D.</b> This uses 24% for both years: 80,000 × 24%.</li>
+</ul></div>
+</div>
+
+<h2 class="section-title" id="sec-practice">14. Practice Problems in the Lecture Slides</h2>
+<p>The lecture slides of the course contain more practice questions, and longer problems with full solutions on these topics:</p>
+<div class="tscroll" tabindex="0" role="region" aria-label="Longer problems"><table class="data"><caption>Longer problems</caption>
+<thead><tr><th scope="col">Topic</th><th scope="col">Where</th></tr></thead><tbody>
+<tr><td>Only permanent differences, and the effective tax rate</td><td>Lecture 22, slide 21</td></tr>
+<tr><td>Only temporary differences</td><td>Lecture 22, slide 28</td></tr>
+<tr><td>Seven items in one year</td><td>Lecture 23, slide 4</td></tr>
+<tr><td>Two tax rates, with estimated payments</td><td>Lecture 23, slide 15</td></tr>
+<tr><td>Bad debts</td><td>Lecture 23, slide 28</td></tr>
+<tr><td>An installment sale over five years</td><td>Lecture 23, slide 32</td></tr>
+<tr><td>A loss, without and with an allowance</td><td>Lecture 24, slide 8</td></tr>
+<tr><td>One company over two years</td><td>Lecture 24, slide 23</td></tr>
+<tr><td>A tax rate that changes</td><td>Lecture 25, slide 5</td></tr>
+<tr><td>Classify each difference, and find the DTA or DTL of each temporary one</td><td>Lecture 25, slide 16</td></tr>
+<tr><td>A loss that nobody trusted</td><td>Lecture 25, slide 22</td></tr>
+<tr><td>A schedule of future amounts</td><td>Lecture 25, slide 30</td></tr>
+<tr><td>Everything in one year</td><td>Lecture 25, slide 35</td></tr>
+</tbody></table></div>
+<div class="chapter-summary">
+<h2>Chapter Summary</h2>
+<ul>
+<li><strong>Two sets of rules:</strong> GAAP gives the pretax financial income. The tax law gives the taxable income.</li>
+<li><strong>Income tax expense = current part + deferred part. Net income = pretax financial income − income tax expense.</strong> Never start from the taxable income.</li>
+<li><strong>ITE–C</strong> = taxable income × the rate of this year. With a tax loss, it is zero. Estimated payments change the payable, not the expense.</li>
+<li><strong>Permanent differences</strong> never come back: tax-exempt municipal interest, life insurance on key officers, government fines, half of the business meals, and a few more. No deferred tax.</li>
+<li><strong>Look only at this year.</strong> Revenue only in the books? Subtract. A deduction only on the tax return? Subtract. Revenue only on the tax return? Add. An expense only in the books? Add it back.</li>
+<li><strong>Add now</strong> → future deductible amount → <strong>DTA</strong>: advances, warranties, lawsuits, bad debts. <strong>Subtract now</strong> → future taxable amount → <strong>DTL</strong>: installment sales, faster depreciation for tax. (This is for new temporary differences. When they come back, do the opposite.)</li>
+<li><strong>Ending balance</strong> = future amount × the enacted rate of the year in which it comes back. The entry is the ending balance minus the beginning balance. ITE–D is the plug.</li>
+<li><strong>On the balance sheet:</strong> one net amount (after the allowance) for the same taxpayer and the same government. If there are current and noncurrent parts, it is always noncurrent.</li>
+<li><strong>Effective tax rate</strong> = income tax expense ÷ pretax financial income. Permanent differences can move it away from the enacted rate. Temporary differences alone do not, if the rate stays the same and no allowance changes.</li>
+<li><strong>Only the difference counts.</strong> For bad debts, take the allowance, not the expense. In a later year, take the change of the allowance.</li>
+<li><strong>Installment method</strong> (tax only, and not for every seller): taxable gain = cash collected (without interest) × gain ÷ selling price, if the contract price is the selling price.</li>
+<li><strong>A tax loss</strong> (of an ordinary corporation, after 2017) normally goes only forward, without a time limit. In one year it takes away at most 80% of the taxable income. It is a DTA.</li>
+<li><strong>Valuation allowance:</strong> for the part of the DTA that will more likely than not be lost. Ask again at every year-end.</li>
+<li><strong>A new enacted rate:</strong> measure the old DTA and DTL again. The change goes to ITE–D in the period of the new law.</li>
+<li><strong>What is left for the future?</strong> Add up the adjustments so far, and flip the sign (for a difference that comes back completely).</li>
+</ul>
+</div>
+
+<div class="glossary">
+<h2>Key Terms</h2>
+<dl>
+<dt>Current tax expense (ITE–C)</dt><dd>Taxable income × the tax rate of this year. With a tax loss and no carryback, it is zero.</dd>
+<dt>Deferred tax asset (DTA)</dt><dd>The future tax benefit of amounts that are deductible later, and of losses that are carried forward.</dd>
+<dt>Deferred tax expense or benefit (ITE–D)</dt><dd>The change of the DTL minus the change of the net DTA, when all changes go through the income tax expense. A credit is a benefit.</dd>
+<dt>Deferred tax liability (DTL)</dt><dd>The future tax on amounts that are taxable later.</dd>
+<dt>Dividends received deduction</dt><dd>A corporation may deduct a part of the dividends from another U.S. corporation: normally 50%, 65%, or 100%. A permanent difference.</dd>
+<dt>Effective tax rate</dt><dd>Income tax expense ÷ pretax financial income.</dd>
+<dt>Enacted tax rate</dt><dd>The rate that the law sets for a year, even if the year is still to come. A proposal does not count.</dd>
+<dt>Estimated tax payments</dt><dd>Payments during the year for the tax of this year. They lower Income Taxes Payable, not the expense.</dd>
+<dt>Installment method</dt><dd>A tax method for certain sales of property: the gain is taxed in proportion to the cash that is collected.</dd>
+<dt>MACRS</dt><dd>The Modified Accelerated Cost Recovery System, the normal tax depreciation. For equipment, the deductions of the first years are often larger than in the books.</dd>
+<dt>More likely than not</dt><dd>A chance of more than 50%.</dd>
+<dt>Net operating loss (NOL)</dt><dd>A tax loss. Roughly, the deductions that the tax law allows are higher than the gross income.</dd>
+<dt>Permanent difference</dt><dd>An item counts in the pretax financial income or in the taxable income, and never in the other one.</dd>
+<dt>Pretax financial income</dt><dd>Income before income taxes, under GAAP.</dd>
+<dt>Tax basis</dt><dd>The amount of an asset or a liability under the tax law.</dd>
+<dt>Taxable income</dt><dd>The income on the tax return, under the tax law.</dd>
+<dt>Temporary difference</dt><dd>The difference between the tax basis of an asset or a liability and its amount in the books. It comes back in later years.</dd>
+<dt>Valuation allowance</dt><dd>A contra account to the DTA, for the part that will more likely than not be lost.</dd>
+</dl>
+</div>
+<script>
+(function () {
+  'use strict';
+  function $(id) { return document.getElementById(id); }
+  function put(id, text) { $(id).textContent = text; }
+  function n0(x) { return Math.round(x).toLocaleString('en-US'); }
+  function par(x) { return x < 0 ? '(' + n0(-x) + ')' : n0(Math.abs(x)); }
+  function on(ids, f) { ids.forEach(function (id) { $(id).addEventListener('input', f); $(id).addEventListener('change', f); }); f(); }
+
+  /* 1. four patterns, income of 1,000 a year before the item */
+  on(['tw-k', 'tw-x', 'tw-t'], function () {
+    var k = $('tw-k').value, x = +$('tw-x').value, t = +$('tw-t').value;
+    var p = { a: [1000, 1000 + x], w: [1000 - x, 1000], s: [1000 + x, 1000], r: [1000, 1000 - x] }[k], s = k === 'a' || k === 'w' ? 1 : -1, d = x * t / 100;
+    put('tw-xo', '$' + n0(x)); put('tw-to', t + '%');
+    [1, 2].forEach(function (y) {
+      var adj = y === 1 ? s * x : -s * x, inc = p[y - 1] + adj, c = inc * t / 100, e = y === 1 ? -s * d : s * d;
+      put('tw-p' + y, n0(p[y - 1])); put('tw-d' + y, par(adj)); put('tw-i' + y, n0(inc)); put('tw-c' + y, n0(c)); put('tw-e' + y, par(e)); put('tw-s' + y, n0(c + e));
+    });
+    put('tw-s', (s > 0 ? 'Add ' + n0(x) + ' now, subtract ' + n0(x) + ' later.' : 'Subtract ' + n0(x) + ' now, add ' + n0(x) + ' later.') + ' At the end of Year 1 there is a ' + (s > 0 ? 'DTA' : 'DTL') + ' of $' + n0(d) +
+      ', and at the end of Year 2 it is zero. In both years, the income tax expense is the pretax financial income × ' + t + '%.');
+  });
+
+  /* 2. effective tax rate, pretax financial income 200,000, rate 25% */
+  on(['et-p', 'et-t'], function () {
+    var p = +$('et-p').value, t = +$('et-t').value, i = 200000 + p + t, c = i / 4, d = -t / 4, e = c + d, r = e / 2000;
+    function word(v) { return v > 0 ? 'add ' + n0(v) : v < 0 ? 'subtract ' + n0(-v) : 'none'; }
+    put('et-po', word(p)); put('et-to', word(t)); put('et-i', n0(i)); put('et-c', n0(c)); put('et-d', par(d)); put('et-e', n0(e)); put('et-n', n0(200000 - e));
+    put('et-r', String(Math.round(r * 100) / 100) + '%');
+    put('et-s', (!p ? 'There is no permanent difference, so the effective rate is the enacted 25%.' : 'The permanent differences make the effective rate ' + (p < 0 ? 'lower' : 'higher') + ' than 25%.') +
+      (t ? ' The temporary differences only move tax between ITE–C and ITE–D.' : ' Here there is no temporary difference, so ITE–D is zero.'));
+  });
+
+  /* 3. installment method, selling price 900,000, rate 25% */
+  on(['in-c', 'in-h'], function () {
+    var c = +$('in-c').value, h = +$('in-h').value, g = 900000 - c, q = g / 9000, x = h * q / 100, w = g - x;
+    put('in-co', '$' + n0(c)); put('in-ho', '$' + n0(h)); put('in-g', n0(g)); put('in-r', n0(q) + '%'); put('in-t', n0(x)); put('in-a', par(-w)); put('in-d', n0(w / 4));
+    put('in-s', !h ? 'No cash this year, so no gain is taxable this year. The whole gain of ' + n0(g) + ' waits.' :
+      'Of the $' + n0(h) + ', ' + n0(q) + '% is gain: ' + n0(x) + ' is taxable now. The other ' + n0(w) + ' is taxable when the rest of the cash comes in.');
+  });
+
+  /* 4. an old tax loss, the 80% limit, rate 25% */
+  on(['no-l', 'no-y'], function () {
+    var l = +$('no-l').value, y = +$('no-y').value, m = y * 4 / 5, d = Math.min(l, m), i = y - d, left = l - d;
+    put('no-lo', '$' + n0(l)); put('no-yo', '$' + n0(y)); put('no-m', n0(m)); put('no-d', par(-d)); put('no-t', n0(i)); put('no-c', n0(i / 4)); put('no-r', n0(left)); put('no-a', n0(left / 4));
+    $('no-a').previousElementSibling.textContent = 'DTA: from ' + n0(l / 4) + ' to';
+    put('no-s', !y ? 'There is no income, so there is nothing to deduct from. The whole loss waits for later years, and the DTA does not change.' :
+      l < m ? 'The old loss is smaller than the limit. So the company uses all of it, and the DTA is gone.' :
+      l === m ? 'The loss is exactly as big as the limit. The company uses all of it, and 20% of the income is still taxed.' :
+      'The 80% limit stops the deduction. So 20% of the income is taxed, and ' + n0(left) + ' of the old loss waits for later years.');
+  });
+})();
+</script>
+
+</div>
+</body>
+</html>
