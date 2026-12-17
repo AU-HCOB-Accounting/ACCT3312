@@ -96,13 +96,6 @@ main>section{padding:52px 0 8px}
 .facts li{border-top:3px solid var(--line);padding-top:12px}
 .facts .must{border-top-color:#c0392b}
 .facts h3{font:700 1.1rem/1.3 var(--book);color:var(--navy);margin-bottom:4px}
-.book{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
-.book a{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 20px;text-decoration:none;color:var(--soft)}
-.book a:hover{border-color:var(--blue)}
-.book b{font-size:.95rem;color:var(--gold-ink)}
-.book strong{font:700 1.15rem/1.35 var(--book);color:var(--navy);margin:2px 0 8px}
-.book a:hover strong{color:var(--blue)}
-.book span{margin-top:auto;font-size:.925rem}
 
 footer{background:var(--ink);color:#c3d0df;margin-top:60px;font-size:.925rem}
 footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 30px;padding-top:30px;padding-bottom:34px}
@@ -117,14 +110,14 @@ footer a{color:#fff;text-underline-offset:3px}
   .wk h3{padding-top:0}
   .wk h3 span{display:inline;margin-left:.4rem}
   .wk>div{grid-template-columns:1fr}
-  .facts,.book{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:600px){
   .in{padding:0 18px}
   .school img{width:196px}
   .entries{grid-template-columns:1fr}
   .entries a{padding:12px 0}
-  .facts,.book{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr}
   .wk{padding:16px 18px}
   .ses li,.dates li{grid-template-columns:1fr}
   .do li{display:block}
@@ -148,7 +141,7 @@ footer a{color:#fff;text-underline-offset:3px}
         <ul class="entries" role="list">
           <li><a href="#schedule"><b>Schedule</b><span>Every class, exam, and due date</span></a></li>
           <li><a href="https://augusta.simplesyllabus.com/en-US/doc/l0e93cizx"><b>Syllabus</b><span>Grading, exams, and policies</span></a></li>
-          <li><a href="#textbook"><b>Interactive Textbook</b><span>Six chapters, with Quick Checks and tools to try</span></a></li>
+          <li><a href="textbook/ch12.html"><b>Interactive Textbook</b><span>Six chapters, with Quick Checks and tools to try</span></a></li>
           <li><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505644"><b>Lecture Notes</b><span>On D2L, all 26 lectures in one ZIP file</span></a></li>
           <li><a href="https://lms.augusta.edu/d2l/le/content/560106/Home?itemIdentifier=D2L.LE.Content.ContentObject.ModuleCO-4505646"><b>In-Class Exercises</b><span>On D2L, one file for each chapter, with answers</span></a></li>
           <li><a href="https://lms.augusta.edu/d2l/home/560106"><b>D2L</b><span>Exams, grades, and announcements</span></a></li>
@@ -207,12 +200,6 @@ footer a{color:#fff;text-underline-offset:3px}
       <li><h3>Class participation</h3><p>Answer the <a href="https://www.socrative.com/">Socrative</a> questions in class: room ACCT3312A, with your Student ID. An answer counts, right or wrong. If you cannot come, e-mail me before class.</p></li>
       <li><h3>The grade you need</h3><p>Accounting majors, accounting minors, and students who plan to take other upper-level accounting courses need a C or better. The last day to withdraw with a W is Wednesday, March 24.</p></li>
     </ul>
-  </div></section>
-
-  <section id="textbook"><div class="in">
-    <h2>Interactive textbook</h2>
-    <p>Six chapters in the order of our classes. Each chapter has Quick Checks with answers and small tools to try.</p>
-    <ul class="book" role="list"><li><a href="textbook/ch12.html"><b>Chapter 12</b><strong>Current Liabilities and Contingencies</strong><span>15 Quick Checks</span></a></li><li><a href="textbook/ch13.html"><b>Chapter 13</b><strong>Long-Term Liabilities</strong><span>18 Quick Checks</span></a></li><li><a href="textbook/ch14.html"><b>Chapter 14</b><strong>Stockholders’ Equity</strong><span>19 Quick Checks</span></a></li><li><a href="textbook/ch15.html"><b>Chapter 15</b><strong>Dilutive Securities and Earnings per Share</strong><span>21 Quick Checks</span></a></li><li><a href="textbook/ch16.html"><b>Chapter 16</b><strong>Investments</strong><span>22 Quick Checks</span></a></li><li><a href="textbook/ch18.html"><b>Chapter 18</b><strong>Accounting for Income Taxes</strong><span>22 Quick Checks</span></a></li></ul>
   </div></section>
 </main>
 <footer><div class="in">
