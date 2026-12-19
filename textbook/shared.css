@@ -819,4 +819,9 @@ table.data tr.hi td { background: var(--bg-key); }
 .vplayer-head button:hover, .vplayer-head button:focus-visible { color: var(--bg-white); background: var(--primary-light); }
 .vplayer iframe { display: block; width: 100%; aspect-ratio: 16 / 10; border: 0; background: #000; }
 .vplayer .vplayer-foot { margin: 0; padding: .45rem .8rem; color: var(--text-secondary); }
-@media print { .vplayer, .vlink { display: none; } }
+.chapter-container .signin-note {
+  font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .88rem; line-height: 1.55; text-align: left; hyphens: manual; color: var(--text-secondary);
+  background: var(--bg-light); border-left: 4px solid var(--primary-light); border-radius: var(--radius); padding: .7rem 1rem; margin: .6rem 0 1.1rem;
+}
+.chapter-container .signin-note a { font-weight: 600; }
+@media print { .vplayer, .vlink, .signin-note { display: none; } }
