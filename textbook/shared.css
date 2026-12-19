@@ -335,7 +335,6 @@ tbody td {
 }
 
 tbody tr:nth-child(even) { background: var(--bg-light); }
-tbody tr:hover { background: #e8eef4; }
 
 .figure {
   margin: 2rem 0;
@@ -683,7 +682,7 @@ table.je caption, table.data caption {
 }
 table.je thead th { background: var(--bg-light); color: var(--text-secondary); padding: .35rem .9rem; font-size: .74rem; }
 table.je tbody td { padding: .3rem .9rem; line-height: 1.5; vertical-align: top; }
-table.je tbody tr, table.je tbody tr:nth-child(even), table.je tbody tr:hover { background: transparent; }
+table.je tbody tr, table.je tbody tr:nth-child(even) { background: transparent; }
 table.je th.n, table.je td.n { text-align: right; width: 6.6rem; white-space: nowrap; }
 table.je td.n { font-weight: 600; }
 table.je tr.cr td:first-child { padding-left: 2.6rem; }
@@ -833,4 +832,15 @@ table.data tr.hi td { background: var(--bg-key); }
 .chapter-container .vproblem li a:hover, .chapter-container .vproblem li a:focus-visible { text-decoration: underline; }
 .chapter-container .vproblem li span { flex: none; width: 2.2em; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
 @media (max-width: 700px) { .chapter-container .vproblem ul { columns: 1; } .chapter-container .vproblem li a { padding: .35rem 0; } }
-@media print { .vplayer, .vlink, .signin-note, .vproblem { display: none; } }
+.chapter-container caption a.vlink {
+  display: inline-block; font-size: .8rem; line-height: 1.5; margin-left: .5em; font-weight: 600;
+  color: var(--primary-light); background: var(--bg-white); border-color: var(--primary-light);
+}
+@media (max-width: 1099px) { #sec-practice { scroll-margin-top: 3.2rem; } }
+.chapter-container .practice-link {
+  font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .88rem; line-height: 1.9; text-align: left; hyphens: manual;
+  border-top: 1px solid var(--border-light); padding-top: .5rem; margin: 1.2rem 0 1.6rem;
+}
+.chapter-container .practice-link a { display: inline-block; }
+.chapter-container .practice-link a.vlink { font-size: .88rem; line-height: 1.5; margin: 0 .4em 0 0; }
+@media print { .vplayer, .vlink, .chapter-container caption a.vlink, .signin-note, .vproblem, .practice-link { display: none; } }
