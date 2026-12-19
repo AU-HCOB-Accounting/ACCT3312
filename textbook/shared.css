@@ -824,4 +824,13 @@ table.data tr.hi td { background: var(--bg-key); }
   background: var(--bg-light); border-left: 4px solid var(--primary-light); border-radius: var(--radius); padding: .7rem 1rem; margin: .6rem 0 1.1rem;
 }
 .chapter-container .signin-note a { font-weight: 600; }
-@media print { .vplayer, .vlink, .signin-note { display: none; } }
+.chapter-container .vproblem { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .88rem; line-height: 1.5; margin: 0 0 1.2rem; }
+.chapter-container .vproblem p { margin: 0 0 .4rem; text-align: left; }
+.chapter-container .vproblem a.vlink { font-size: .88rem; }
+.chapter-container .vproblem ul { list-style: none; margin: 0; padding: 0 0 0 .8rem; columns: 2; column-gap: 2rem; }
+.chapter-container .vproblem li { margin: 0; break-inside: avoid; }
+.chapter-container .vproblem li a { display: flex; gap: .7em; padding: .15rem 0; text-align: left; text-decoration: none; }
+.chapter-container .vproblem li a:hover, .chapter-container .vproblem li a:focus-visible { text-decoration: underline; }
+.chapter-container .vproblem li span { flex: none; width: 2.2em; text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; }
+@media (max-width: 700px) { .chapter-container .vproblem ul { columns: 1; } .chapter-container .vproblem li a { padding: .35rem 0; } }
+@media print { .vplayer, .vlink, .signin-note, .vproblem { display: none; } }
