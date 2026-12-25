@@ -843,4 +843,16 @@ table.data tr.hi td { background: var(--bg-key); }
 }
 .chapter-container .practice-link a { display: inline-block; }
 .chapter-container .practice-link a.vlink { font-size: .88rem; line-height: 1.5; margin: 0 .4em 0 0; }
-@media print { .vplayer, .vlink, .chapter-container caption a.vlink, .signin-note, .vproblem, .practice-link { display: none; } }
+.chapter-container .video-list {
+  font-family: 'Helvetica Neue', Arial, sans-serif; font-size: .92rem; line-height: 1.55; text-align: left; hyphens: manual;
+  background: var(--bg-light); border-left: 4px solid var(--primary-light); border-radius: var(--radius); padding: 1.1rem 1.6rem; margin: 0 0 2.5rem;
+}
+.chapter-container .video-list p { margin: 0 0 .6rem; text-align: left; hyphens: manual; }
+.chapter-container .video-list .video-list-title { font-size: 1.05rem; color: var(--primary); margin-bottom: .4rem; }
+.chapter-container .video-list ol { margin: 0; padding-left: 1.5rem; }
+.chapter-container .video-list li { margin: .25rem 0; }
+.chapter-container .video-list a.vstart { font-weight: 500; overflow-wrap: anywhere; }
+.chapter-container .video-list a.vstart[aria-expanded="true"] { font-weight: 700; }
+.chapter-container .video-list .vlen { color: var(--text-secondary); white-space: nowrap; }
+@media (max-width: 700px) { .chapter-container .video-list { padding: .9rem 1rem; } .chapter-container .video-list li { margin: .45rem 0; } }
+@media print { .vplayer, .vlink, .chapter-container caption a.vlink, .signin-note, .vproblem, .practice-link, .video-list { display: none; } }

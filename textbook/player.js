@@ -5,10 +5,11 @@
 
   function address(link) {
     var u = new URL(location.href), q = u.searchParams;
-    ['video', 'at'].forEach(function (k) { q.delete(k); });
+    ['video', 'at', 'vfrom'].forEach(function (k) { q.delete(k); });
     if (link) {
       q.set('video', link.getAttribute('data-video'));
       q.set('at', link.getAttribute('data-start'));
+      if (link.closest('.video-list')) q.set('vfrom', 'list');
     }
     history.replaceState(history.state, '', u);
   }
@@ -67,7 +68,7 @@
     box.appendChild(head);
     box.appendChild(frame);
     box.appendChild(foot);
-    link.closest('h2, h3').insertAdjacentElement('afterend', box);
+    link.closest('h2, h3, .video-list').insertAdjacentElement('afterend', box);
     link.setAttribute('aria-expanded', 'true');
     address(link);
     box.focus({ preventScroll: true });
@@ -85,9 +86,10 @@
 
   var ask = new URLSearchParams(location.search);
   if (ask.get('video')) {
-    var want = Array.prototype.filter.call(document.querySelectorAll('a[data-video]'), function (a) {
+    var all = Array.prototype.filter.call(document.querySelectorAll('a[data-video]'), function (a) {
       return a.getAttribute('data-video') === ask.get('video') && (!ask.get('at') || a.getAttribute('data-start') === ask.get('at'));
-    })[0];
+    });
+    var want = all.filter(function (a) { return !!a.closest('.video-list') === (ask.get('vfrom') === 'list'); })[0] || all[0];
     if (want) {
       open(want);
       box.scrollIntoView({ block: box.offsetHeight > innerHeight ? 'start' : 'center', behavior: 'instant' });
